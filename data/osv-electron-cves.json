@@ -1,14 +1,43 @@
 {
   "generator": "hunter osv-check 0.2.0",
-  "scan_time": "2026-11-30T17:48:32Z",
+  "scan_time": "2026-12-02T00:45:58Z",
   "source": "inspect-results.json",
-  "total_apps": 0,
-  "with_electron_version": 0,
-  "missing_electron_version": 0,
-  "checked": 0,
+  "total_apps": 6,
+  "with_electron_version": 6,
+  "missing_electron_version": 2,
+  "checked": 4,
   "failed": 0,
   "with_cves": 0,
   "total_cves": 0,
   "severity_counts": {},
-  "apps": []
+  "apps": [
+    {
+      "app_name": "MongoDB Compass",
+      "app_version": "1.53.4",
+      "electron_version": "45.4.1",
+      "total_cves": 0,
+      "cves": []
+    },
+    {
+      "app_name": "MarkText",
+      "app_version": "0.24.0",
+      "electron_version": "45.0.0",
+      "total_cves": 0,
+      "cves": []
+    },
+    {
+      "app_name": "Beekeeper Studio",
+      "app_version": "6.3.4",
+      "electron_version": "44.9.1",
+      "total_cves": 0,
+      "cves": []
+    },
+    {
+      "app_name": "Claude",
+      "app_version": "18.19841.1",
+      "electron_version": "45.4.1",
+      "total_cves": 0,
+      "cves": []
+    }
+  ]
 }
