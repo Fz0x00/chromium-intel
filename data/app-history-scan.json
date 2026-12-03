@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:46:03Z",
+  "generated_at": "2026-12-03T05:56:16Z",
   "observations": [
     {
       "app_name": "Baidu Netdisk",
@@ -948,7 +948,7 @@
       "platform": "linux",
       "source": "inspect-list",
       "first_seen": "2026-09-09T10:26:00Z",
-      "last_seen": "2026-12-02T00:45:58Z"
+      "last_seen": "2026-12-03T05:56:08Z"
     },
     {
       "app_name": "GitHub Desktop",
@@ -2145,6 +2145,16 @@
       "source": "inspect-list",
       "first_seen": "2026-11-25T16:28:54Z",
       "last_seen": "2026-11-25T16:28:54Z"
+    },
+    {
+      "app_name": "VS Code",
+      "app_version": "1.149.0",
+      "electron_version": "43.8.13",
+      "chromium_version": "150.0.7871.250",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-03T05:56:08Z",
+      "last_seen": "2026-12-03T05:56:08Z"
     },
     {
       "app_name": "Yakit",
