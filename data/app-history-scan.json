@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:36:11Z",
+  "generated_at": "2026-12-05T14:56:10Z",
   "observations": [
     {
       "app_name": "Baidu Netdisk",
@@ -190,6 +190,16 @@
       "source": "inspect-list",
       "first_seen": "2026-12-02T00:45:58Z",
       "last_seen": "2026-12-02T00:45:58Z"
+    },
+    {
+      "app_name": "Beekeeper Studio",
+      "app_version": "6.3.5",
+      "electron_version": "44.9.1",
+      "chromium_version": "152.0.7977.167",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-05T14:56:04Z",
+      "last_seen": "2026-12-05T14:56:04Z"
     },
     {
       "app_name": "Bitwarden",
@@ -390,6 +400,16 @@
       "source": "inspect-list",
       "first_seen": "2026-12-04T06:36:07Z",
       "last_seen": "2026-12-04T06:36:07Z"
+    },
+    {
+      "app_name": "Claude",
+      "app_version": "18.35363.2",
+      "electron_version": "45.6.1",
+      "chromium_version": "156.0.8078.129",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-05T14:56:04Z",
+      "last_seen": "2026-12-05T14:56:04Z"
     },
     {
       "app_name": "Claude",
@@ -1061,6 +1081,16 @@
       "last_seen": "2026-11-27T15:51:02Z"
     },
     {
+      "app_name": "GitHub Desktop",
+      "app_version": "3.7.2",
+      "electron_version": "44.11.2",
+      "chromium_version": "152.0.7977.169",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-05T14:56:04Z",
+      "last_seen": "2026-12-05T14:56:04Z"
+    },
+    {
       "app_name": "Insomnia",
       "app_version": "13.3.0",
       "electron_version": "43.2.0",
@@ -1169,6 +1199,16 @@
       "source": "inspect-list",
       "first_seen": "2026-12-04T06:36:07Z",
       "last_seen": "2026-12-04T06:36:07Z"
+    },
+    {
+      "app_name": "Logseq",
+      "app_version": "2.0.4",
+      "electron_version": "42.11.16",
+      "chromium_version": "148.0.7778.280",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-05T14:56:04Z",
+      "last_seen": "2026-12-05T14:56:04Z"
     },
     {
       "app_name": "Mailspring",
@@ -2355,6 +2395,16 @@
       "source": "inspect-list",
       "first_seen": "2026-11-27T15:51:02Z",
       "last_seen": "2026-11-27T15:51:02Z"
+    },
+    {
+      "app_name": "Yakit",
+      "app_version": "1.4.9-1204",
+      "electron_version": "44.11.3",
+      "chromium_version": "152.0.7977.169",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-05T14:56:04Z",
+      "last_seen": "2026-12-05T14:56:04Z"
     },
     {
       "app_name": "Yakit",
