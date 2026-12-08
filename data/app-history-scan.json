@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:56:10Z",
+  "generated_at": "2026-12-08T17:30:39Z",
   "observations": [
     {
       "app_name": "Baidu Netdisk",
@@ -410,6 +410,16 @@
       "source": "inspect-list",
       "first_seen": "2026-12-05T14:56:04Z",
       "last_seen": "2026-12-05T14:56:04Z"
+    },
+    {
+      "app_name": "Claude",
+      "app_version": "18.57950.0",
+      "electron_version": "45.6.1",
+      "chromium_version": "156.0.8078.129",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-08T17:30:34Z",
+      "last_seen": "2026-12-08T17:30:34Z"
     },
     {
       "app_name": "Claude",
@@ -988,7 +998,7 @@
       "platform": "linux",
       "source": "inspect-list",
       "first_seen": "2026-09-09T10:26:00Z",
-      "last_seen": "2026-12-03T05:56:08Z"
+      "last_seen": "2026-12-08T17:30:34Z"
     },
     {
       "app_name": "GitHub Desktop",
@@ -1919,6 +1929,16 @@
       "source": "inspect-list",
       "first_seen": "2026-11-17T15:17:07Z",
       "last_seen": "2026-11-17T15:17:07Z"
+    },
+    {
+      "app_name": "Slack",
+      "app_version": "4.53.304",
+      "electron_version": "45.6.0",
+      "chromium_version": "156.0.8078.114",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-08T17:30:34Z",
+      "last_seen": "2026-12-08T17:30:34Z"
     },
     {
       "app_name": "Spotify",
