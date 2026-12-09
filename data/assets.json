@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-08T17:30:39Z",
+  "scan_time": "2026-12-09T19:50:58Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
@@ -109,15 +109,15 @@
     },
     {
       "app_name": "Claude",
-      "app_version": "18.57950.0",
-      "app_path": "/tmp/hunter-1583980717/extracted/Claude.app",
+      "app_version": "18.57950.1",
+      "app_path": "/tmp/hunter-1801334512/extracted/Claude.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "156.0.8078.129",
       "electron_version": "45.6.1",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-1583980717/extracted/Claude.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-1801334512/extracted/Claude.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "CodeBuddy CN",
@@ -166,8 +166,8 @@
     },
     {
       "app_name": "Doubao",
-      "app_version": "2.38.20",
-      "app_path": "/tmp/hunter-2932690070/extracted/豆包：你的 AI 智能助手/Doubao.app/Contents/Helpers/Doubao Browser.app",
+      "app_version": "2.39.20",
+      "app_path": "/tmp/hunter-3119011668/extracted/豆包：你的 AI 智能助手/Doubao.app/Contents/Helpers/Doubao Browser.app",
       "framework": "electron_fork",
       "framework_name": "Doubao Browser Framework",
       "detection": "combined",
@@ -196,15 +196,15 @@
     },
     {
       "app_name": "GitHub Desktop",
-      "app_version": "3.7.2",
-      "app_path": "/tmp/hunter-910633711/extracted/GitHub Desktop.app",
+      "app_version": "4.0.0",
+      "app_path": "/tmp/hunter-2058158312/extracted/GitHub Desktop.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "152.0.7977.169",
       "electron_version": "44.11.2",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-910633711/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-2058158312/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Insomnia",
@@ -453,12 +453,12 @@
     },
     {
       "app_name": "Spotify",
-      "app_path": "/tmp/hunter-2147577633/extracted/Spotify/Spotify.app",
+      "app_path": "/tmp/hunter-1886013703/extracted/Spotify/Spotify.app",
       "framework": "cef",
       "framework_name": "Chromium Embedded Framework.framework",
       "detection": "directory",
       "extraction_method": "unknown",
-      "binary_path": "/tmp/hunter-2147577633/extracted/Spotify/Spotify.app/Contents/Frameworks/Chromium Embedded Framework.framework/Versions/A/Chromium Embedded Framework"
+      "binary_path": "/tmp/hunter-1886013703/extracted/Spotify/Spotify.app/Contents/Frameworks/Chromium Embedded Framework.framework/Versions/A/Chromium Embedded Framework"
     },
     {
       "app_name": "TRAE SOLO CN",
@@ -530,15 +530,15 @@
     },
     {
       "app_name": "VS Code",
-      "app_version": "1.149.0",
-      "app_path": "/tmp/hunter-2560348894/extracted/Visual Studio Code.app",
+      "app_version": "1.150.0",
+      "app_path": "/tmp/hunter-2338245749/extracted/Visual Studio Code.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "150.0.7871.250",
       "electron_version": "43.8.13",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-2560348894/extracted/Visual Studio Code.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-2338245749/extracted/Visual Studio Code.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Visual Studio Code",
