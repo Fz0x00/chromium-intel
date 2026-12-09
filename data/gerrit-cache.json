@@ -33831,5 +33831,1050 @@
     "cl_number": 8762087,
     "subject": "Roll ANGLE from 29d18232e803 to c966e7527f6c (31 revisions)",
     "commit_message": ""
+  },
+  "578676178": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8834161",
+    "cl_number": 8834161,
+    "subject": "[M150-LTS][ServiceWorker] Check NavigationPreloadRequest lifetime in callbacks",
+    "commit_message": ""
+  },
+  "582279122": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8814397",
+    "cl_number": 8814397,
+    "subject": "[M150-LTS] Handle RenderProcessHost destruction in ChromePluginServiceFilter",
+    "commit_message": ""
+  },
+  "586980309": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8890565",
+    "cl_number": 8890565,
+    "subject": "[M150] Guard against transfer buffer ID wraparound",
+    "commit_message": ""
+  },
+  "584078810": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8821372",
+    "cl_number": 8821372,
+    "subject": "[M150-LTS] Retarget coalesced and predicted PointerEvents across shadow boundaries",
+    "commit_message": ""
+  },
+  "580842459": null,
+  "579210203": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8793128",
+    "cl_number": 8793128,
+    "subject": "Roll Dawn from d9207f9555a0 to 37f80f91a029 (2 revisions)",
+    "commit_message": ""
+  },
+  "585383394": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8849831",
+    "cl_number": 8849831,
+    "subject": "[M150-LTS] Enforce worker script origin match for ServiceWorker clients",
+    "commit_message": ""
+  },
+  "581561827": null,
+  "589815780": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8870385",
+    "cl_number": 8870385,
+    "subject": "[M150-LTS] Evaluate `FontFace` range descriptors once and validate bounds",
+    "commit_message": ""
+  },
+  "589815781": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8867669",
+    "cl_number": 8867669,
+    "subject": "[M156] blink/encryptedmedia: Fix UAF in MediaKeySession::OnSessionKeysChange",
+    "commit_message": ""
+  },
+  "586656231": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8839002",
+    "cl_number": 8839002,
+    "subject": "[M150] Fix synchronous completion in LocalFileStreamReader",
+    "commit_message": ""
+  },
+  "567129575": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8839698",
+    "cl_number": 8839698,
+    "subject": "[M150] Bound mDNS response parsing by received datagram length",
+    "commit_message": ""
+  },
+  "586978794": null,
+  "583479274": null,
+  "589815787": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8890139",
+    "cl_number": 8890139,
+    "subject": "[M150] Skip layout of fieldset children if display-locked.",
+    "commit_message": ""
+  },
+  "583926256": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8862908",
+    "cl_number": 8862908,
+    "subject": "[M150-LTS] Only treat MHTML responses as MHTML for allowed schemes",
+    "commit_message": ""
+  },
+  "581561328": null,
+  "581367285": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8814504",
+    "cl_number": 8814504,
+    "subject": "[M150-LTS] Use one directory database per first-party default bucket",
+    "commit_message": ""
+  },
+  "590586874": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8902545",
+    "cl_number": 8902545,
+    "subject": "[M150-LTS][Blink] Avoid ICU `u_memcasecmp` on strings with unpaired surrogates",
+    "commit_message": ""
+  },
+  "584279551": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8840071",
+    "cl_number": 8840071,
+    "subject": "[M158] [FedCM] Return early in ShowErrorDialog() if the view destroys it",
+    "commit_message": ""
+  },
+  "577353741": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8793170",
+    "cl_number": 8793170,
+    "subject": "[M159] [FSA] Block hidden dot-files and dot-directories under DIR_HOME",
+    "commit_message": ""
+  },
+  "574586896": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8651864",
+    "cl_number": 8651864,
+    "subject": "[SVG] Re-paint when reference filters are added/removed",
+    "commit_message": ""
+  },
+  "497334289": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8668841",
+    "cl_number": 8668841,
+    "subject": "Reject renderer-disallowed transition qualifiers in BeginNavigation",
+    "commit_message": ""
+  },
+  "578117647": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8666758",
+    "cl_number": 8666758,
+    "subject": "[ozone/wayland] Make buffer ID allocation thread-safe",
+    "commit_message": ""
+  },
+  "577339422": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8769377",
+    "cl_number": 8769377,
+    "subject": "[M156] gpu: Reject uncleared SharedImage import when EnsureClear fails",
+    "commit_message": ""
+  },
+  "572921901": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8804522",
+    "cl_number": 8804522,
+    "subject": "[WebMCP] Refactor WebMCP security tests to use helpers.",
+    "commit_message": ""
+  },
+  "578568241": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8749926",
+    "cl_number": 8749926,
+    "subject": "Let RTCRtpScriptTransform attach after short-circuiting started",
+    "commit_message": ""
+  },
+  "580923450": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8695210",
+    "cl_number": 8695210,
+    "subject": "[SAA] Fix permissions policy bypass by compromised renderer",
+    "commit_message": ""
+  },
+  "562225213": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8557819",
+    "cl_number": 8557819,
+    "subject": "[iOS] Pass initiator origin to ImageDataFetcher::FetchImageData()",
+    "commit_message": ""
+  },
+  "502120544": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8675979",
+    "cl_number": 8675979,
+    "subject": "PAC NetworkAnonymizationKey removal, CL 3",
+    "commit_message": ""
+  },
+  "580864107": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8740202",
+    "cl_number": 8740202,
+    "subject": "Post missed BeginFrames in StartObservingBeginFrames()",
+    "commit_message": ""
+  },
+  "577368171": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8713744",
+    "cl_number": 8713744,
+    "subject": "Roll Skia from c34cccf420d6 to c733ad3e37cb (15 revisions)",
+    "commit_message": ""
+  },
+  "568938617": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8671921",
+    "cl_number": 8671921,
+    "subject": "Roll ANGLE from 15d160ac4f94 to 8e1f66fd6676 (4 revisions)",
+    "commit_message": ""
+  },
+  "578795652": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8695043",
+    "cl_number": 8695043,
+    "subject": "Roll Skia from a81d78d7049a to 466994d27b1e (13 revisions)",
+    "commit_message": ""
+  },
+  "562276485": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8657618",
+    "cl_number": 8657618,
+    "subject": "[Password Manager] Skip manual fallback when filling is disabled",
+    "commit_message": ""
+  },
+  "553328778": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8704096",
+    "cl_number": 8704096,
+    "subject": "[DevTools] Harden directory permission dialog against keyjacking",
+    "commit_message": ""
+  },
+  "574304407": null,
+  "577099939": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8669246",
+    "cl_number": 8669246,
+    "subject": "Use SameDomainOrHost in CrossOriginResourcePolicy::ShouldAllowSameSite",
+    "commit_message": ""
+  },
+  "581337258": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8776839",
+    "cl_number": 8776839,
+    "subject": "Avoid UAF in CachedImageFetcher when callbacks destroy the fetcher",
+    "commit_message": ""
+  },
+  "575832235": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8895663",
+    "cl_number": 8895663,
+    "subject": "[M158] [html-in-canvas] Keep drawable subtree flag in SVG hidden containers",
+    "commit_message": ""
+  },
+  "563355824": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8756513",
+    "cl_number": 8756513,
+    "subject": "Roll DevTools Frontend from 795c94fa8482 to 02ccbab1ba79 (13 revisions)",
+    "commit_message": ""
+  },
+  "578048203": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8682610",
+    "cl_number": 8682610,
+    "subject": "[M158] WebXR: Always force layer shared images to clear",
+    "commit_message": ""
+  },
+  "574216398": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8689167",
+    "cl_number": 8689167,
+    "subject": "gpu: Disallow SHARED_IMAGE_USAGE_MIPMAP from client requests",
+    "commit_message": ""
+  },
+  "574513367": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8682521",
+    "cl_number": 8682521,
+    "subject": "Prevent UAF in PrerenderInfo::OnLifecycleStateChanged",
+    "commit_message": ""
+  },
+  "581343457": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8718710",
+    "cl_number": 8718710,
+    "subject": "[Media] Track pending track changes in ffmpeg",
+    "commit_message": ""
+  },
+  "578681060": null,
+  "576950508": null,
+  "574216445": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8671208",
+    "cl_number": 8671208,
+    "subject": "Disallow SharedImage texture redefinition",
+    "commit_message": ""
+  },
+  "576940289": null,
+  "580512003": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8774527",
+    "cl_number": 8774527,
+    "subject": "[DevTools] Write DevToolsActivePort atomically",
+    "commit_message": ""
+  },
+  "573985028": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8680846",
+    "cl_number": 8680846,
+    "subject": "Roll ANGLE from 616dc54104c4 to 34394cfed4d0 (8 revisions)",
+    "commit_message": ""
+  },
+  "580872456": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8778554",
+    "cl_number": 8778554,
+    "subject": "[M156] [headless] Override ContentBrowserClient::IsHandledURL",
+    "commit_message": ""
+  },
+  "581316881": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8718549",
+    "cl_number": 8718549,
+    "subject": "[headless] Check clipboard paste permission in Headless Shell",
+    "commit_message": ""
+  },
+  "518066451": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8715384",
+    "cl_number": 8715384,
+    "subject": "Roll DevTools Frontend from 3284dbc9332b to 6691e3f12ec9 (14 revisions)",
+    "commit_message": ""
+  },
+  "578064662": null,
+  "560259352": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8672381",
+    "cl_number": 8672381,
+    "subject": "Check CSP for appropriate world in WasmCodeGenerationCheckCallback",
+    "commit_message": ""
+  },
+  "585371936": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8870605",
+    "cl_number": 8870605,
+    "subject": "[M150-LTS] Retain transfer buffer in UsbDeviceHandleWin::Request",
+    "commit_message": ""
+  },
+  "574228772": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8614087",
+    "cl_number": 8614087,
+    "subject": "[Battery] Dispatch battery intents on UI thread",
+    "commit_message": ""
+  },
+  "553154859": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8646791",
+    "cl_number": 8646791,
+    "subject": "[ExternalProtocolHandler] Elide full URLs in console messages",
+    "commit_message": ""
+  },
+  "562985267": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8771024",
+    "cl_number": 8771024,
+    "subject": "Roll DevTools Frontend from cfb5dd745311 to 5acd9e843d0d (14 revisions)",
+    "commit_message": ""
+  },
+  "568908087": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8671921",
+    "cl_number": 8671921,
+    "subject": "Roll ANGLE from 15d160ac4f94 to 8e1f66fd6676 (4 revisions)",
+    "commit_message": ""
+  },
+  "576850257": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8828548",
+    "cl_number": 8828548,
+    "subject": "[M156] Snapshot image resource sets before iterating in ResourceFetcher",
+    "commit_message": ""
+  },
+  "580114769": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8785861",
+    "cl_number": 8785861,
+    "subject": "media: Only flush D3D11 context on wrapper recreate when picture buffers exist",
+    "commit_message": ""
+  },
+  "581331296": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8721739",
+    "cl_number": 8721739,
+    "subject": "Validate URL scheme before origin checks in PwcNavigationThrottle",
+    "commit_message": ""
+  },
+  "576328037": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8623654",
+    "cl_number": 8623654,
+    "subject": "Fix SVG filter tainting for :visited colors",
+    "commit_message": ""
+  },
+  "556214641": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8682803",
+    "cl_number": 8682803,
+    "subject": "[macOS] Remove com.apple.cfprefsd mach-lookup permissions from gpu.sb",
+    "commit_message": ""
+  },
+  "577409396": null,
+  "586074490": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8854539",
+    "cl_number": 8854539,
+    "subject": "Roll Skia from 18e5364b172e to a6e3b13dcb97 (6 revisions)",
+    "commit_message": ""
+  },
+  "577399170": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8702983",
+    "cl_number": 8702983,
+    "subject": "Force user-modify:readonly on more placeholder pseudos",
+    "commit_message": ""
+  },
+  "577364358": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8666159",
+    "cl_number": 8666159,
+    "subject": "[Views] Fix UAF when a menu is closed while MenuModelAdapter rebuilds it",
+    "commit_message": ""
+  },
+  "574757259": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8694648",
+    "cl_number": 8694648,
+    "subject": "[remoting] Update CertificateBroker and client cert store comments",
+    "commit_message": ""
+  },
+  "576940427": null,
+  "575525279": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8769397",
+    "cl_number": 8769397,
+    "subject": "[M156] Validate allocated size in ScopedSharedMemoryPtr and transfer cache",
+    "commit_message": ""
+  },
+  "583274916": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8902865",
+    "cl_number": 8902865,
+    "subject": "[M150-LTS] [dns] Keep the dispatcher handle set by a re-entrant Job::Start()",
+    "commit_message": ""
+  },
+  "582531512": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8772594",
+    "cl_number": 8772594,
+    "subject": "Reland \"Roll src/third_party/fontconfig/src/ d416ada7b..f7e719706 (17 commits)\"",
+    "commit_message": ""
+  },
+  "577360319": null,
+  "582347212": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8758275",
+    "cl_number": 8758275,
+    "subject": "[macOS] Disclaim TCC responsibility for CDM utility process",
+    "commit_message": ""
+  },
+  "568906192": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8671921",
+    "cl_number": 8671921,
+    "subject": "Roll ANGLE from 15d160ac4f94 to 8e1f66fd6676 (4 revisions)",
+    "commit_message": ""
+  },
+  "577346013": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8723270",
+    "cl_number": 8723270,
+    "subject": "Roll ANGLE from 6cdc1038ba5b to 60b8a1c2aa98 (2 revisions)",
+    "commit_message": ""
+  },
+  "497279455": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8641600",
+    "cl_number": 8641600,
+    "subject": "Experiment with navigation load flags",
+    "commit_message": ""
+  },
+  "577272290": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8677460",
+    "cl_number": 8677460,
+    "subject": "DocumentPiP: Match PictureInPictureBrowserFrameView LocationBarModelDelegate overrides",
+    "commit_message": ""
+  },
+  "521466339": null,
+  "581341672": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8725691",
+    "cl_number": 8725691,
+    "subject": "[Device Service] Deliver TimeZoneMonitor broadcasts on the UI thread",
+    "commit_message": ""
+  },
+  "574300655": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8868956",
+    "cl_number": 8868956,
+    "subject": "Roll ANGLE from a35430f259e8 to ebb946c7fb06 (110 revisions)",
+    "commit_message": ""
+  },
+  "565504496": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8527126",
+    "cl_number": 8527126,
+    "subject": "[Credential Management] Reject PDF and CPSP unauthorized origins in ContentCredentialManager",
+    "commit_message": ""
+  },
+  "580862454": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8702208",
+    "cl_number": 8702208,
+    "subject": "MediaRecorder: Coarsen time in pause passed to the muxer",
+    "commit_message": ""
+  },
+  "581356023": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8758673",
+    "cl_number": 8758673,
+    "subject": "Mac: Don't forward cut/copy/paste for an inactive browser window",
+    "commit_message": ""
+  },
+  "576610811": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8891934",
+    "cl_number": 8891934,
+    "subject": "[M159] [canvas] Preserve origin tainting across filter resolution",
+    "commit_message": ""
+  },
+  "581374467": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8727212",
+    "cl_number": 8727212,
+    "subject": "Remove obsolete hung-renderer analysis hook on Windows",
+    "commit_message": ""
+  },
+  "502434308": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8675579",
+    "cl_number": 8675579,
+    "subject": "[renderer host] Don't pass render metadata as mojom",
+    "commit_message": ""
+  },
+  "574603822": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8903163",
+    "cl_number": 8903163,
+    "subject": "[M150-LTS] [WebDistiller] Block client redirects and mid-load URL changes",
+    "commit_message": ""
+  },
+  "590484039": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8888297",
+    "cl_number": 8888297,
+    "subject": "[M150-LTS][fonts] Retrieve text intercepts in a single pass",
+    "commit_message": ""
+  },
+  "568965704": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8522145",
+    "cl_number": 8522145,
+    "subject": "Prevent MediaIntegrityService with mismatching origins",
+    "commit_message": ""
+  },
+  "569367111": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8821059",
+    "cl_number": 8821059,
+    "subject": "Roll ANGLE from 5a19a1d4910c to cce5cf7476ef (1 revision)",
+    "commit_message": ""
+  },
+  "511781454": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8153563",
+    "cl_number": 8153563,
+    "subject": "WebViewPrefetch: Add e2e tests for header removal on redirect",
+    "commit_message": ""
+  },
+  "574898795": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8796450",
+    "cl_number": 8796450,
+    "subject": "Fix and re-enable WASAPIAudioInputStreamResampleSmallBuffer",
+    "commit_message": ""
+  },
+  "583152242": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8888730",
+    "cl_number": 8888730,
+    "subject": "Reland \"webaudio: Remove SelfKeepAlive from AudioContext\"",
+    "commit_message": ""
+  },
+  "585798267": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8831463",
+    "cl_number": 8831463,
+    "subject": "[M159] media/gpu: D3D12 video persistently map upload buffers on Intel",
+    "commit_message": ""
+  },
+  "575314556": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8679789",
+    "cl_number": 8679789,
+    "subject": "[remoting] Use WeakPtr for BufferedFileWriter and FileTransferMessageHandler callbacks",
+    "commit_message": ""
+  },
+  "553054858": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8601526",
+    "cl_number": 8601526,
+    "subject": "[Custom Elements] Don't run isolated-world constructors",
+    "commit_message": ""
+  },
+  "569533072": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8680624",
+    "cl_number": 8680624,
+    "subject": "Roll ANGLE from f21f91f952de to 616dc54104c4 (4 revisions)",
+    "commit_message": ""
+  },
+  "573252246": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8563867",
+    "cl_number": 8563867,
+    "subject": "Propagate DedicatedWorkerHost policies to nested workers",
+    "commit_message": ""
+  },
+  "496306856": null,
+  "574208695": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8715094",
+    "cl_number": 8715094,
+    "subject": "Roll ANGLE from 0e07d41394ba to 0c9e4e1e8d83 (19 revisions)",
+    "commit_message": ""
+  },
+  "574790330": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8879067",
+    "cl_number": 8879067,
+    "subject": "[M158] [Offline Pages] Harden redirect URL matching and background auto-fetch",
+    "commit_message": ""
+  },
+  "563813076": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8704398",
+    "cl_number": 8704398,
+    "subject": "Skip CCNS BFCache flush when clearing partitioned cookies only",
+    "commit_message": ""
+  },
+  "571482862": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8676559",
+    "cl_number": 8676559,
+    "subject": "Fix WebView dedicated worker bypassing setAllowFileAccess",
+    "commit_message": ""
+  },
+  "574237429": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8709892",
+    "cl_number": 8709892,
+    "subject": "Measure end-to-end fetch latency and add timeout in NetworkTimeTracker",
+    "commit_message": ""
+  },
+  "588253942": null,
+  "574593785": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8640635",
+    "cl_number": 8640635,
+    "subject": "[chromium-bidi] Only apply frame and session events from their owner",
+    "commit_message": ""
+  },
+  "560147193": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8663844",
+    "cl_number": 8663844,
+    "subject": "Fix issue with PAC execution code and microtasks.",
+    "commit_message": ""
+  },
+  "577334023": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8670522",
+    "cl_number": 8670522,
+    "subject": "Roll Dawn from 0ab7fbf49f61 to 6e24a45e1803 (16 revisions)",
+    "commit_message": ""
+  },
+  "574739217": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8802614",
+    "cl_number": 8802614,
+    "subject": "[content] Fix inaccurate nested-message-loop comments and tests",
+    "commit_message": ""
+  },
+  "568986390": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8523577",
+    "cl_number": 8523577,
+    "subject": "gamepad: Gate user activation on page focus",
+    "commit_message": ""
+  },
+  "565811990": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8747704",
+    "cl_number": 8747704,
+    "subject": "[WPT] Avoid query params on mixed form redirects",
+    "commit_message": ""
+  },
+  "562228017": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8710433",
+    "cl_number": 8710433,
+    "subject": "[Reader Mode] Tighten the chrome-distiller viewer CSP",
+    "commit_message": ""
+  },
+  "580999992": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8722689",
+    "cl_number": 8722689,
+    "subject": "Validate ComputedStyle state during animation keyframe resolution",
+    "commit_message": ""
+  },
+  "569920324": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8661338",
+    "cl_number": 8661338,
+    "subject": "Improve lifetime management for FileSystemAccess permission grants",
+    "commit_message": ""
+  },
+  "578689876": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8678604",
+    "cl_number": 8678604,
+    "subject": "[searchbox] Disallow JS execution in SearchBoxExtension::Install",
+    "commit_message": ""
+  },
+  "575091549": null,
+  "577338208": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8670522",
+    "cl_number": 8670522,
+    "subject": "Roll Dawn from 0ab7fbf49f61 to 6e24a45e1803 (16 revisions)",
+    "commit_message": ""
+  },
+  "589433700": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8902864",
+    "cl_number": 8902864,
+    "subject": "[M150-LTS] Force layout tree reattach when leaving the top layer",
+    "commit_message": ""
+  },
+  "589478757": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8870445",
+    "cl_number": 8870445,
+    "subject": "[M159] [gin] Verify context match in PerContextData::From.",
+    "commit_message": ""
+  },
+  "562953060": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8726088",
+    "cl_number": 8726088,
+    "subject": "[DevTools] Report opaque origins for sandboxed frames in Page.Frame",
+    "commit_message": ""
+  },
+  "589462384": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8891207",
+    "cl_number": 8891207,
+    "subject": "[M160] Resize large images before passing to barcode detector",
+    "commit_message": ""
+  },
+  "579591026": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8758013",
+    "cl_number": 8758013,
+    "subject": "Roll Skia from 86365644e705 to 452b9c1e5db6 (2 revisions)",
+    "commit_message": ""
+  },
+  "499278708": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8873910",
+    "cl_number": 8873910,
+    "subject": "[on_device_model] Only run PreSandboxInit() for OnDeviceModelService",
+    "commit_message": ""
+  },
+  "577264504": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8677460",
+    "cl_number": 8677460,
+    "subject": "DocumentPiP: Match PictureInPictureBrowserFrameView LocationBarModelDelegate overrides",
+    "commit_message": ""
+  },
+  "557480846": null,
+  "517151631": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8430977",
+    "cl_number": 8430977,
+    "subject": "[SxS] Handle popups when opening link as split view",
+    "commit_message": ""
+  },
+  "581364640": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8722196",
+    "cl_number": 8722196,
+    "subject": "[Canvas2D] Flush clear canvas immediately when resizing tainted canvas",
+    "commit_message": ""
+  },
+  "578689969": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8847154",
+    "cl_number": 8847154,
+    "subject": "[M159] [HLS] Disallow all local schemes, not just file",
+    "commit_message": ""
+  },
+  "578667443": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8672514",
+    "cl_number": 8672514,
+    "subject": "[Actor] Resolve validation surfaces within the task's profile",
+    "commit_message": ""
+  },
+  "589323185": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8884190",
+    "cl_number": 8884190,
+    "subject": "Handle NavigationURLLoaderImpl teardown during external protocol calls",
+    "commit_message": ""
+  },
+  "581325761": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8756758",
+    "cl_number": 8756758,
+    "subject": "Preserve attr-tainted state across custom property animations",
+    "commit_message": ""
+  },
+  "590287812": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8886950",
+    "cl_number": 8886950,
+    "subject": "[M150-LTS] Propagate correct initial-letter style to ::first-letter text node",
+    "commit_message": ""
+  },
+  "577706948": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8657558",
+    "cl_number": 8657558,
+    "subject": "Validate non-zero metadata count in LightweightDetectorState",
+    "commit_message": ""
+  },
+  "575200203": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8796813",
+    "cl_number": 8796813,
+    "subject": "[M156] Fix style invalidation for moveBefore into shadow root and/or slot",
+    "commit_message": ""
+  },
+  "576941003": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8723270",
+    "cl_number": 8723270,
+    "subject": "Roll ANGLE from 6cdc1038ba5b to 60b8a1c2aa98 (2 revisions)",
+    "commit_message": ""
+  },
+  "564956118": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8633666",
+    "cl_number": 8633666,
+    "subject": "[WebApp] Reject non-standard and pseudo-MIME types in file_handlers",
+    "commit_message": ""
+  },
+  "589728740": null,
+  "576945136": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8668199",
+    "cl_number": 8668199,
+    "subject": "Roll Skia from 3b51f6ec65fb to 9bed3ec0d408 (11 revisions)",
+    "commit_message": ""
+  },
+  "578671631": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8677560",
+    "cl_number": 8677560,
+    "subject": "Ignore stale CredMan completion callbacks in AndroidAutofillProvider",
+    "commit_message": ""
+  },
+  "504572958": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8879494",
+    "cl_number": 8879494,
+    "subject": "Roll WebRTC from c5d8604d0c61 to af168e84bf68 (2 revisions)",
+    "commit_message": ""
+  },
+  "581323820": null,
+  "577377329": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8873048",
+    "cl_number": 8873048,
+    "subject": "[M156] gpu: Reset ES2 subimage state and cap readback row_bytes",
+    "commit_message": ""
+  },
+  "581889083": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8749926",
+    "cl_number": 8749926,
+    "subject": "Let RTCRtpScriptTransform attach after short-circuiting started",
+    "commit_message": ""
+  },
+  "578659400": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8690506",
+    "cl_number": 8690506,
+    "subject": "[iOS] Fix re-entrancy and UAF in MiniMapTabHelper",
+    "commit_message": ""
+  },
+  "578677832": null,
+  "574757964": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8665141",
+    "cl_number": 8665141,
+    "subject": "Fix corruption due to reentrancy in NodeRareData",
+    "commit_message": ""
+  },
+  "572826714": null,
+  "578677852": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8664375",
+    "cl_number": 8664375,
+    "subject": "Harden network::MojoHostResolverImpl against misbehaving HostResolvers.",
+    "commit_message": ""
+  },
+  "564956274": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8633666",
+    "cl_number": 8633666,
+    "subject": "[WebApp] Reject non-standard and pseudo-MIME types in file_handlers",
+    "commit_message": ""
+  },
+  "579568759": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8688018",
+    "cl_number": 8688018,
+    "subject": "[Blink] Release lock before posting task in WriteToDiskInBackground",
+    "commit_message": ""
+  },
+  "524455043": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8657558",
+    "cl_number": 8657558,
+    "subject": "Validate non-zero metadata count in LightweightDetectorState",
+    "commit_message": ""
+  },
+  "574790796": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8756172",
+    "cl_number": 8756172,
+    "subject": "[M158] Fix BlitRGBAToYUVA() edge coverage on odd-sized subsampled targets",
+    "commit_message": ""
+  },
+  "574903436": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8665240",
+    "cl_number": 8665240,
+    "subject": "[Multibuffer] Retarget normal redirects and skip SW; replay bounces",
+    "commit_message": ""
+  },
+  "576136338": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8796813",
+    "cl_number": 8796813,
+    "subject": "[M156] Fix style invalidation for moveBefore into shadow root and/or slot",
+    "commit_message": ""
+  },
+  "581330087": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8730003",
+    "cl_number": 8730003,
+    "subject": "Cancel composited SVG transform animations on incompatible updates",
+    "commit_message": ""
+  },
+  "579452073": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8719088",
+    "cl_number": 8719088,
+    "subject": "Forward LoadParams on automatic redirect to www. when handling common name mismatch errors",
+    "commit_message": ""
+  },
+  "574377140": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8672038",
+    "cl_number": 8672038,
+    "subject": "Avoid synchronous DrawAndSwap() from OnDisplayDamaged()",
+    "commit_message": ""
+  },
+  "577455288": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8677358",
+    "cl_number": 8677358,
+    "subject": "Disallow cross-origin access for isolated worlds when invoking callbacks",
+    "commit_message": ""
+  },
+  "562973898": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8510122",
+    "cl_number": 8510122,
+    "subject": "[dPWA][WebInstallAPI] Don't show cancelled install dialog",
+    "commit_message": ""
+  },
+  "580877531": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8719211",
+    "cl_number": 8719211,
+    "subject": "Roll Skia from 8c2937c32aa1 to 49ec2655bf51 (7 revisions)",
+    "commit_message": ""
+  },
+  "583183583": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8777253",
+    "cl_number": 8777253,
+    "subject": "[Paint Preview] Set initiator origin for link clicks",
+    "commit_message": ""
+  },
+  "40051990": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8747144",
+    "cl_number": 8747144,
+    "subject": "Add RestrictedCookieManager tests for invalid and public-suffix domains",
+    "commit_message": ""
+  },
+  "535344406": null,
+  "577334550": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8926863",
+    "cl_number": 8926863,
+    "subject": "[M150-LTS] CacheStorage: validate index cache_dir is a lowercase UUID",
+    "commit_message": ""
+  },
+  "533413149": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8085989",
+    "cl_number": 8085989,
+    "subject": "Include unspecified IP addresses in implicit proxy bypass rules",
+    "commit_message": ""
+  },
+  "590513445": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8934831",
+    "cl_number": 8934831,
+    "subject": "[M150] HttpCache::Transaction: reset state on restart and 416",
+    "commit_message": ""
+  },
+  "580846890": null,
+  "577398085": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8653100",
+    "cl_number": 8653100,
+    "subject": "[metrics] Write the clean exit beacon file via temp file + rename()",
+    "commit_message": ""
+  },
+  "578655562": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8666265",
+    "cl_number": 8666265,
+    "subject": "Printing: Adjust PrintJob refs in PrintJobWorkerOop::OnDidCancel()",
+    "commit_message": ""
+  },
+  "577326411": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8885623",
+    "cl_number": 8885623,
+    "subject": "[M158] Fix offline page fragment redirect bypass",
+    "commit_message": ""
+  },
+  "551339340": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8727808",
+    "cl_number": 8727808,
+    "subject": "[M156] Disable SwiftShader by default in headless.",
+    "commit_message": ""
+  },
+  "576441685": null,
+  "568905060": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8676049",
+    "cl_number": 8676049,
+    "subject": "Reject sentinel touch point IDs in CDP and DCHECK in TouchEventManager",
+    "commit_message": ""
+  },
+  "578680171": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8676063",
+    "cl_number": 8676063,
+    "subject": "Move DidChangeVisibleSecurityState close to InternalPageInfoBubbleView",
+    "commit_message": ""
+  },
+  "576941433": null,
+  "577324417": null,
+  "496604554": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8673498",
+    "cl_number": 8673498,
+    "subject": "Roll src/third_party/icu/ 1add19737..3cae385c2 (1 commit)",
+    "commit_message": ""
+  },
+  "577353102": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8701659",
+    "cl_number": 8701659,
+    "subject": "Enable SplitQualifiedNameOnFirstColon by default",
+    "commit_message": ""
+  },
+  "517236121": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8067759",
+    "cl_number": 8067759,
+    "subject": "[Extensions] Isolate <webview> webRequest rules and registry IDs",
+    "commit_message": ""
+  },
+  "563359205": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8667660",
+    "cl_number": 8667660,
+    "subject": "Start pointer lock cooldown when Esc also exits fullscreen",
+    "commit_message": ""
+  },
+  "574469613": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8682825",
+    "cl_number": 8682825,
+    "subject": "Pass offstore extension context by value in ExtensionTelemetryService",
+    "commit_message": ""
+  },
+  "581340668": null,
+  "562990591": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8665240",
+    "cl_number": 8665240,
+    "subject": "[Multibuffer] Retarget normal redirects and skip SW; replay bounces",
+    "commit_message": ""
+  },
+  "577342999": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8676360",
+    "cl_number": 8676360,
+    "subject": "[MultiBuffer] Acquire lock_ when accessing read_op_ in OnRedirected()",
+    "commit_message": ""
+  },
+  "574066210": null,
+  "581297741": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8779732",
+    "cl_number": 8779732,
+    "subject": "[updater] Document Windows Mojo IPC security invariants",
+    "commit_message": ""
+  },
+  "584687193": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8839465",
+    "cl_number": 8839465,
+    "subject": "[M158] Don't initialize the window proxy when adding a named item",
+    "commit_message": ""
+  },
+  "580847195": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8896763",
+    "cl_number": 8896763,
+    "subject": "[M156] Check WebMediaPlayerMS validity during frame copy operations",
+    "commit_message": ""
+  },
+  "562955868": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8621251",
+    "cl_number": 8621251,
+    "subject": "HttpNetworkTransaction: Clear HttpAuthControllers on proxy changes.",
+    "commit_message": ""
+  },
+  "575903327": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8664828",
+    "cl_number": 8664828,
+    "subject": "Roll src/third_party/libvpx/source/libvpx/ fb1279dcc..fb0a26ad9 (13 commits)",
+    "commit_message": ""
+  },
+  "581637734": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8726528",
+    "cl_number": 8726528,
+    "subject": "[iOS] Fix URL escaping in CRWErrorPageHelper",
+    "commit_message": ""
+  },
+  "564586092": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8446531",
+    "cl_number": 8446531,
+    "subject": "[Media Session] Use MediaSessionImpl::GetMediaImageBitmap() on Android",
+    "commit_message": ""
+  },
+  "580617849": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8708812",
+    "cl_number": 8708812,
+    "subject": "Drain SpdySession async when closing the last stream on a stalled pool",
+    "commit_message": ""
+  },
+  "580519552": null,
+  "513746568": null,
+  "576714376": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8821618",
+    "cl_number": 8821618,
+    "subject": "Use opaque origin and StorageKey for CSP-sandboxed ServiceWorkers",
+    "commit_message": ""
   }
 }
