@@ -32906,5 +32906,930 @@
     "cl_number": 8855995,
     "subject": "[M159] Disable VariationsService HTTP fallback by default",
     "commit_message": ""
+  },
+  "586171393": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8859493",
+    "cl_number": 8859493,
+    "subject": "[M150] SchemeHostPort: Reject empty host for non-file SCHEME_WITH_HOST schemes",
+    "commit_message": ""
+  },
+  "584307204": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8839239",
+    "cl_number": 8839239,
+    "subject": "[M150] Block re-entrant navigations during CommitNavigation document abort",
+    "commit_message": ""
+  },
+  "587035145": null,
+  "589449226": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8874986",
+    "cl_number": 8874986,
+    "subject": "[M150-LTS] Catch V8 exceptions in CSS paint and layout worklets",
+    "commit_message": ""
+  },
+  "584330765": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8853653",
+    "cl_number": 8853653,
+    "subject": "[M150-LTS] Don't pause on DOM breakpoints during document lifecycle updates",
+    "commit_message": ""
+  },
+  "590071823": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8903919",
+    "cl_number": 8903919,
+    "subject": "[M150-LTS] [input] Guard InputRouterImpl and queues against re-entrant destruction",
+    "commit_message": ""
+  },
+  "580343312": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8812677",
+    "cl_number": 8812677,
+    "subject": "[M150-LTS] Defer IsolatedSVGDocumentHost::Shutdown() in ~SVGImage()",
+    "commit_message": ""
+  },
+  "584005138": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8833885",
+    "cl_number": 8833885,
+    "subject": "Roll Dawn from d456abb5c70f to c4542f74cde5 (16 revisions)",
+    "commit_message": ""
+  },
+  "584014868": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8831407",
+    "cl_number": 8831407,
+    "subject": "[M159] IDB: enforce transaction scope in browser",
+    "commit_message": ""
+  },
+  "576742430": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8834340",
+    "cl_number": 8834340,
+    "subject": "[M150-LTS] Handle DOM mutations during text replace in editing commands",
+    "commit_message": ""
+  },
+  "569165856": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8762087",
+    "cl_number": 8762087,
+    "subject": "Roll ANGLE from 29d18232e803 to c966e7527f6c (31 revisions)",
+    "commit_message": ""
+  },
+  "569158181": null,
+  "585625640": null,
+  "590109225": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8871320",
+    "cl_number": 8871320,
+    "subject": "[M158] [Reading mode] Validate link nodes in `OnLinkClicked()`",
+    "commit_message": ""
+  },
+  "585625642": null,
+  "586878505": null,
+  "585625644": null,
+  "572139051": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8876768",
+    "cl_number": 8876768,
+    "subject": "[M156] [Media] Fix CueTimeline bugs on synchronous focusout during cue transfer",
+    "commit_message": ""
+  },
+  "586169898": null,
+  "585809454": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8829241",
+    "cl_number": 8829241,
+    "subject": "[M158] [GTK] Fix dangling Asset reference in WindowFrameProviderGtk",
+    "commit_message": ""
+  },
+  "584004657": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8839718",
+    "cl_number": 8839718,
+    "subject": "[M150] [remoting] Handle StreamPacketSocket errors and close events safely",
+    "commit_message": ""
+  },
+  "587263538": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8861793",
+    "cl_number": 8861793,
+    "subject": "[M158] [PageInfo] Close bubble synchronously on WebContents destruction",
+    "commit_message": ""
+  },
+  "580248117": null,
+  "577401909": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8752920",
+    "cl_number": 8752920,
+    "subject": "Roll Skia from a5aacd103e68 to 793b8ac73d4b (14 revisions)",
+    "commit_message": ""
+  },
+  "589812279": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8863228",
+    "cl_number": 8863228,
+    "subject": "[M158] [editing] Skip pseudo-elements in `AbstractLineBox::PositionForPoint`",
+    "commit_message": ""
+  },
+  "586036793": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8835397",
+    "cl_number": 8835397,
+    "subject": "Replace accessTopLayerPixels() with imageInfo() in HasClipOrTransform().",
+    "commit_message": ""
+  },
+  "562796602": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8822219",
+    "cl_number": 8822219,
+    "subject": "[ai] Keep pending sessions in AIContextBoundObjectSet during prefill",
+    "commit_message": ""
+  },
+  "589800510": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8867865",
+    "cl_number": 8867865,
+    "subject": "[M150-LTS] media: Retain decoder ownership in DecoderSelector until delivery runs",
+    "commit_message": ""
+  },
+  "589800513": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8879885",
+    "cl_number": 8879885,
+    "subject": "[M150-LTS] [floats] Avoid mismatched leading floats across ruby columns",
+    "commit_message": ""
+  },
+  "586611778": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8855981",
+    "cl_number": 8855981,
+    "subject": "[M156] Get SharedImageInterface on UI thread in DesktopCaptureDevice",
+    "commit_message": ""
+  },
+  "590077507": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8876008",
+    "cl_number": 8876008,
+    "subject": "[M158] Protect in-flight BFCache restores from cache-size pruning",
+    "commit_message": ""
+  },
+  "583315524": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8899305",
+    "cl_number": 8899305,
+    "subject": "[M150-LTS] [a11y] Validate new root node state in AXTree::Unserialize",
+    "commit_message": ""
+  },
+  "577377858": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8859719",
+    "cl_number": 8859719,
+    "subject": "Plumb UIEvent sourceCapabilities by value until event dispatch",
+    "commit_message": ""
+  },
+  "574762567": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8848948",
+    "cl_number": 8848948,
+    "subject": "[M150-LTS] [FedCM] Return early if closing the pop-up destroys the view or handler",
+    "commit_message": ""
+  },
+  "574609481": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8857739",
+    "cl_number": 8857739,
+    "subject": "[M150] Assure underlying element is of expected type when upgrading a customized element",
+    "commit_message": ""
+  },
+  "577323082": null,
+  "580868681": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8867549",
+    "cl_number": 8867549,
+    "subject": "[M156] Make it harder for page popups to have a dangling opener_web_view_.",
+    "commit_message": ""
+  },
+  "562219084": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8828578",
+    "cl_number": 8828578,
+    "subject": "[M156] [ServiceWorker] Queue startup during network restriction registration",
+    "commit_message": ""
+  },
+  "589800523": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8872787",
+    "cl_number": 8872787,
+    "subject": "[M159] [glic] Avoid member access after TabDataObserver callback",
+    "commit_message": ""
+  },
+  "578659916": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8846746",
+    "cl_number": 8846746,
+    "subject": "[M150-LTS] [webcodecs] Route callbacks to execution context task runners",
+    "commit_message": ""
+  },
+  "579277904": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8840405",
+    "cl_number": 8840405,
+    "subject": "[M150] Defer SyncLoadContext completion while handling redirects",
+    "commit_message": ""
+  },
+  "590484053": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8902923",
+    "cl_number": 8902923,
+    "subject": "[M150-LTS] Prerender: Start pending prerenders asynchronously on visibility change",
+    "commit_message": ""
+  },
+  "584687190": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8854671",
+    "cl_number": 8854671,
+    "subject": "[M150-LTS] Don't run page script during JavaScript framework detection",
+    "commit_message": ""
+  },
+  "580509784": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8840786",
+    "cl_number": 8840786,
+    "subject": "[M150-LTS] Copy-construct AtomicStrings rather than holding references to attribute storage.",
+    "commit_message": ""
+  },
+  "565066840": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8848173",
+    "cl_number": 8848173,
+    "subject": "[M156] views: Fix FOR_DROP menu drag and drop teardown UAF",
+    "commit_message": ""
+  },
+  "574852697": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8814504",
+    "cl_number": 8814504,
+    "subject": "[M150-LTS] Use one directory database per first-party default bucket",
+    "commit_message": ""
+  },
+  "579287132": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8902845",
+    "cl_number": 8902845,
+    "subject": "[M150-LTS] Don't paint selection for replaced elements in resource subtrees",
+    "commit_message": ""
+  },
+  "584687200": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8814978",
+    "cl_number": 8814978,
+    "subject": "[DOM] Enforce SlotAssignmentRecalcForbiddenScope in release builds",
+    "commit_message": ""
+  },
+  "583945831": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8868956",
+    "cl_number": 8868956,
+    "subject": "Roll ANGLE from a35430f259e8 to ebb946c7fb06 (110 revisions)",
+    "commit_message": ""
+  },
+  "581561962": null,
+  "583238766": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8870689",
+    "cl_number": 8870689,
+    "subject": "[M150-LTS] Scope AcceptCHFrameObserver lifetime to the active loader leg",
+    "commit_message": ""
+  },
+  "574044271": null,
+  "561995888": null,
+  "583238770": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8910621",
+    "cl_number": 8910621,
+    "subject": "[M150-LTS] [CacheStorage] Truncate pre-existing entry streams on empty puts",
+    "commit_message": ""
+  },
+  "582865524": null,
+  "580845687": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8738722",
+    "cl_number": 8738722,
+    "subject": "Roll ANGLE from 6ea96bcca6d7 to 97c8eda2b82a (5 revisions)",
+    "commit_message": ""
+  },
+  "589186681": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8856729",
+    "cl_number": 8856729,
+    "subject": "Roll Skia from 31b19bdc8195 to ccbd13cfd46f (1 revision)",
+    "commit_message": ""
+  },
+  "576943225": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8762087",
+    "cl_number": 8762087,
+    "subject": "Roll ANGLE from 29d18232e803 to c966e7527f6c (31 revisions)",
+    "commit_message": ""
+  },
+  "578670204": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8818083",
+    "cl_number": 8818083,
+    "subject": "[M158] Prevent CacheStorageSideDataWriter leak to sandboxed workers",
+    "commit_message": ""
+  },
+  "578691708": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8901046",
+    "cl_number": 8901046,
+    "subject": "disk_cache: Use !BUILDFLAG(IS_APPLE) in CacheUtilTest",
+    "commit_message": ""
+  },
+  "582926979": null,
+  "566646405": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8850130",
+    "cl_number": 8850130,
+    "subject": "[M150-LTS] [webgpu] Defer DawnWireServices::Disconnect() on GPU context loss",
+    "commit_message": ""
+  },
+  "586941063": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8862054",
+    "cl_number": 8862054,
+    "subject": "Cherry-pick libvpx bb981e8c2d to m156",
+    "commit_message": ""
+  },
+  "582927496": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8840406",
+    "cl_number": 8840406,
+    "subject": "[M150] Fix caching for built-in strategy size functions",
+    "commit_message": ""
+  },
+  "583179912": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8843166",
+    "cl_number": 8843166,
+    "subject": "[M150-LTS] Don't scroll when a focused input's list target changes",
+    "commit_message": ""
+  },
+  "583179913": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8854672",
+    "cl_number": 8854672,
+    "subject": "[M150-LTS] Never expose pseudo-elements via Event.target; fix ::column disposal",
+    "commit_message": ""
+  },
+  "585614985": null,
+  "580857997": null,
+  "586219154": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8845570",
+    "cl_number": 8845570,
+    "subject": "[M159] Guard ImageProcessor against destruction during get_pixels_",
+    "commit_message": ""
+  },
+  "570347667": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8822219",
+    "cl_number": 8822219,
+    "subject": "[ai] Keep pending sessions in AIContextBoundObjectSet during prefill",
+    "commit_message": ""
+  },
+  "580866198": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8867549",
+    "cl_number": 8867549,
+    "subject": "[M156] Make it harder for page popups to have a dangling opener_web_view_.",
+    "commit_message": ""
+  },
+  "580872855": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8847239",
+    "cl_number": 8847239,
+    "subject": "Roll Dawn from ec9976376be6 to 90dcd33551d8 (2 revisions)",
+    "commit_message": ""
+  },
+  "577558169": null,
+  "580873376": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8834427",
+    "cl_number": 8834427,
+    "subject": "Roll ANGLE from f0d596b6f9e3 to 9b8481f78392 (2 revisions)",
+    "commit_message": ""
+  },
+  "584758944": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8869565",
+    "cl_number": 8869565,
+    "subject": "[M150-LTS] Serialize cross-world references in their source realm",
+    "commit_message": ""
+  },
+  "584944291": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8842064",
+    "cl_number": 8842064,
+    "subject": "[M150-LTS] Avoid mutating TopLayerElements while iterating in DisplayLockContext",
+    "commit_message": ""
+  },
+  "585394341": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8842064",
+    "cl_number": 8842064,
+    "subject": "[M150-LTS] Avoid mutating TopLayerElements while iterating in DisplayLockContext",
+    "commit_message": ""
+  },
+  "576811175": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8795891",
+    "cl_number": 8795891,
+    "subject": "Roll Skia from 8113c27ba6eb to 3d7e335da165 (4 revisions)",
+    "commit_message": ""
+  },
+  "574605993": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8811839",
+    "cl_number": 8811839,
+    "subject": "[M150-LTS][blink] Clear background streamer on script revalidation",
+    "commit_message": ""
+  },
+  "580866733": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8846746",
+    "cl_number": 8846746,
+    "subject": "[M150-LTS] [webcodecs] Route callbacks to execution context task runners",
+    "commit_message": ""
+  },
+  "515272369": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8821372",
+    "cl_number": 8821372,
+    "subject": "[M150-LTS] Retarget coalesced and predicted PointerEvents across shadow boundaries",
+    "commit_message": ""
+  },
+  "551017142": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8863236",
+    "cl_number": 8863236,
+    "subject": "angle-branch-merge: Require local validation of clean merge CLs",
+    "commit_message": ""
+  },
+  "589817014": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8870886",
+    "cl_number": 8870886,
+    "subject": "[M150-LTS] [highlights] Build highlight layers from paint markers",
+    "commit_message": ""
+  },
+  "586391223": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8897162",
+    "cl_number": 8897162,
+    "subject": "[M156] Fix InternalPopupMenuTest on WebPagePopup initialization",
+    "commit_message": ""
+  },
+  "575007933": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8795812",
+    "cl_number": 8795812,
+    "subject": "[M157] [DBSC] Make session deletion re-entrancy safe",
+    "commit_message": ""
+  },
+  "581085888": null,
+  "581560002": null,
+  "574804676": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8866647",
+    "cl_number": 8866647,
+    "subject": "[M150-LTS] FSA: validate source entry type before moving or renaming",
+    "commit_message": ""
+  },
+  "587212489": null,
+  "574222027": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8750114",
+    "cl_number": 8750114,
+    "subject": "Roll Skia from e46e225442e8 to 86365644e705 (4 revisions)",
+    "commit_message": ""
+  },
+  "583734992": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8827908",
+    "cl_number": 8827908,
+    "subject": "[M150-LTS] Prerender: Delete pending deletion subframe RFHs before activation",
+    "commit_message": ""
+  },
+  "585869521": null,
+  "585380054": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8827790",
+    "cl_number": 8827790,
+    "subject": "[M150-LTS][CSD] Guard visual extractor across CapturePaintPreview()",
+    "commit_message": ""
+  },
+  "574236375": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8795891",
+    "cl_number": 8795891,
+    "subject": "Roll Skia from 8113c27ba6eb to 3d7e335da165 (4 revisions)",
+    "commit_message": ""
+  },
+  "581962456": null,
+  "586388186": null,
+  "585389786": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8838482",
+    "cl_number": 8838482,
+    "subject": "Roll Skia from 6421bfdaac67 to 594e2b2e2d0c (2 revisions)",
+    "commit_message": ""
+  },
+  "584283357": null,
+  "584005343": null,
+  "576333024": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8666582",
+    "cl_number": 8666582,
+    "subject": "[workers] Bind DedicatedWorkerHostFactoryClient to pausable task runner",
+    "commit_message": ""
+  },
+  "572448485": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8812974",
+    "cl_number": 8812974,
+    "subject": "[M150-LTS] bluetooth: Bind chooser event handler with WeakPtr in GetDevice",
+    "commit_message": ""
+  },
+  "584312553": null,
+  "577141997": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8762087",
+    "cl_number": 8762087,
+    "subject": "Roll ANGLE from 29d18232e803 to c966e7527f6c (31 revisions)",
+    "commit_message": ""
+  },
+  "583907056": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8867367",
+    "cl_number": 8867367,
+    "subject": "[M150-LTS] [ServiceWorker] Protect ServiceWorkerVersion across re-entrant calls",
+    "commit_message": ""
+  },
+  "549347571": null,
+  "581371635": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8823905",
+    "cl_number": 8823905,
+    "subject": "[M156] Roll src/third_party/leveldatabase/src/ bb74ef739..29465588d (1 commit)",
+    "commit_message": ""
+  },
+  "585624821": null,
+  "585624823": null,
+  "585624824": null,
+  "585624825": null,
+  "577088251": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8862529",
+    "cl_number": 8862529,
+    "subject": "[M150-LTS] Swap event_queue_ before filtering in DispatchEvents",
+    "commit_message": ""
+  },
+  "585624828": null,
+  "580859133": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8797154",
+    "cl_number": 8797154,
+    "subject": "Roll Skia from 267037d7a235 to dfef69e0ebf4 (4 revisions)",
+    "commit_message": ""
+  },
+  "580510975": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8827648",
+    "cl_number": 8827648,
+    "subject": "[M150-LTS] Copy style attribute in FormatBlockCommand",
+    "commit_message": ""
+  },
+  "585624832": null,
+  "574220546": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8869287",
+    "cl_number": 8869287,
+    "subject": "[M150-LTS] Flush after failed write pixels",
+    "commit_message": ""
+  },
+  "576632066": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8776553",
+    "cl_number": 8776553,
+    "subject": "[M156] FSA: restrict */.git writes to an allowlist of safe repository paths",
+    "commit_message": ""
+  },
+  "582925571": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8821630",
+    "cl_number": 8821630,
+    "subject": "[M150-LTS] Fix UAF in MediaPermissionDispatcher",
+    "commit_message": ""
+  },
+  "581369093": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8841306",
+    "cl_number": 8841306,
+    "subject": "[M150-LTS] Reland \"Update last committed service worker client on navigation commit\"",
+    "commit_message": ""
+  },
+  "583083283": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8799565",
+    "cl_number": 8799565,
+    "subject": "Roll Dawn from 37f80f91a029 to e327e2a60b08 (27 revisions)",
+    "commit_message": ""
+  },
+  "587014421": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8842299",
+    "cl_number": 8842299,
+    "subject": "[M158] [iOS][APC] Drop placeholders into content the grafter frees",
+    "commit_message": ""
+  },
+  "539012373": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8843418",
+    "cl_number": 8843418,
+    "subject": "[M156] [TouchSelection] Keep drag events in order when a move hides selection",
+    "commit_message": ""
+  },
+  "569370393": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8829764",
+    "cl_number": 8829764,
+    "subject": "[M156] FSA: block remote desktop client-drive UNC paths on Windows",
+    "commit_message": ""
+  },
+  "574210842": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8762087",
+    "cl_number": 8762087,
+    "subject": "Roll ANGLE from 29d18232e803 to c966e7527f6c (31 revisions)",
+    "commit_message": ""
+  },
+  "569370395": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8842930",
+    "cl_number": 8842930,
+    "subject": "[M156] Fix UAF in WebXR swap chains",
+    "commit_message": ""
+  },
+  "577781532": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8826852",
+    "cl_number": 8826852,
+    "subject": "Add some WebGL expectations for FYI",
+    "commit_message": ""
+  },
+  "571250973": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8840570",
+    "cl_number": 8840570,
+    "subject": "[M150-LTS] FSA: disallow platform path resolution in incognito",
+    "commit_message": ""
+  },
+  "562619165": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8845676",
+    "cl_number": 8845676,
+    "subject": "[M159] [Notifications] Check the registration of persistent notifications",
+    "commit_message": ""
+  },
+  "582143775": null,
+  "589436704": null,
+  "578667301": null,
+  "577342247": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8859332",
+    "cl_number": 8859332,
+    "subject": "[M150-LTS] [GPU Security] Ensure context is current in OzoneImageBacking copies",
+    "commit_message": ""
+  },
+  "580879655": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8839239",
+    "cl_number": 8839239,
+    "subject": "[M150] Block re-entrant navigations during CommitNavigation document abort",
+    "commit_message": ""
+  },
+  "584385833": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8849264",
+    "cl_number": 8849264,
+    "subject": "[M158] Ensure clean style and slot assignments before canvas transform update",
+    "commit_message": ""
+  },
+  "577336108": null,
+  "565681452": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8850129",
+    "cl_number": 8850129,
+    "subject": "[M150-LTS] [ServiceWorker] Invoke fetch response callbacks directly from Take()",
+    "commit_message": ""
+  },
+  "576082223": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8846746",
+    "cl_number": 8846746,
+    "subject": "[M150-LTS] [webcodecs] Route callbacks to execution context task runners",
+    "commit_message": ""
+  },
+  "581436208": null,
+  "580853040": null,
+  "584204083": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8858314",
+    "cl_number": 8858314,
+    "subject": "Guard AXTree extra announcement node creation and add Windows tests",
+    "commit_message": ""
+  },
+  "576957750": null,
+  "587021111": null,
+  "568905533": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8846160",
+    "cl_number": 8846160,
+    "subject": "[M150-LTS] Drop pending main-frame navigations when tab is added to task",
+    "commit_message": ""
+  },
+  "574788416": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8859117",
+    "cl_number": 8859117,
+    "subject": "[M150] [viz] Check drawn_rect and output_rect before skipping DrawRenderPass",
+    "commit_message": ""
+  },
+  "581676353": null,
+  "576628035": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8885183",
+    "cl_number": 8885183,
+    "subject": "[M150] [cc/scheduler] No EarlyBMF when source disconnected",
+    "commit_message": ""
+  },
+  "560514888": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8870586",
+    "cl_number": 8870586,
+    "subject": "[M150-LTS] Add safe-path downcast for BrowserAccessibilityManager",
+    "commit_message": ""
+  },
+  "585617234": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8850751",
+    "cl_number": 8850751,
+    "subject": "[M150-LTS] [Blink] Zero-initialize ImageDataBuffer readback buffer",
+    "commit_message": ""
+  },
+  "582926167": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8821059",
+    "cl_number": 8821059,
+    "subject": "Roll ANGLE from 5a19a1d4910c to cce5cf7476ef (1 revision)",
+    "commit_message": ""
+  },
+  "576955738": null,
+  "574221666": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8795891",
+    "cl_number": 8795891,
+    "subject": "Roll Skia from 8113c27ba6eb to 3d7e335da165 (4 revisions)",
+    "commit_message": ""
+  },
+  "575053155": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8821509",
+    "cl_number": 8821509,
+    "subject": "[M150-LTS] Defer HTMLPlugInElement image loads from style recalc to a task",
+    "commit_message": ""
+  },
+  "584070501": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8863232",
+    "cl_number": 8863232,
+    "subject": "[M159] [autopip] Defer auto-PiP exit on window occlusion state changes",
+    "commit_message": ""
+  },
+  "589433702": null,
+  "589433703": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8883696",
+    "cl_number": 8883696,
+    "subject": "[M150] IndexedDB: fix within-transaction Blob key comparison",
+    "commit_message": ""
+  },
+  "589215592": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8859774",
+    "cl_number": 8859774,
+    "subject": "[M150-LTS] Do not show login prompt for uncommitted navigations",
+    "commit_message": ""
+  },
+  "568903530": null,
+  "576861549": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8776553",
+    "cl_number": 8776553,
+    "subject": "[M156] FSA: restrict */.git writes to an allowlist of safe repository paths",
+    "commit_message": ""
+  },
+  "583268206": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8813355",
+    "cl_number": 8813355,
+    "subject": "[M150] [PDF] Reject re-entrancy in PDFiumPage::Unload()",
+    "commit_message": ""
+  },
+  "577402226": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8817489",
+    "cl_number": 8817489,
+    "subject": "[net] Skip closed sessions in QuicSessionPool network notifications",
+    "commit_message": ""
+  },
+  "584675195": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8822913",
+    "cl_number": 8822913,
+    "subject": "[M156] Ensure EditorCommand stays bound to its Document",
+    "commit_message": ""
+  },
+  "581678461": null,
+  "589666178": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8865384",
+    "cl_number": 8865384,
+    "subject": "Roll Skia from 5a0983f90739 to 8ba86bd76bba (2 revisions)",
+    "commit_message": ""
+  },
+  "571871625": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8843556",
+    "cl_number": 8843556,
+    "subject": "[M159] Fix UAF in XRCameraUpdateHelper",
+    "commit_message": ""
+  },
+  "574606731": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8818499",
+    "cl_number": 8818499,
+    "subject": "[M158] gpu: Use kVaapi stream for CompoundImageBacking::ProduceVideo",
+    "commit_message": ""
+  },
+  "590127500": null,
+  "572310924": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8868687",
+    "cl_number": 8868687,
+    "subject": "[M150-LTS] Don't leak cross-origin URLs in COEP and COOP reports",
+    "commit_message": ""
+  },
+  "582863246": null,
+  "577360270": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8816250",
+    "cl_number": 8816250,
+    "subject": "[shared-image] Reuse helpers and modernize Dawn SharedImage unit tests",
+    "commit_message": ""
+  },
+  "587455884": null,
+  "576427407": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8817961",
+    "cl_number": 8817961,
+    "subject": "[M158] [WebAudio] Validate renderSizeHint without sampleRate",
+    "commit_message": ""
+  },
+  "568899475": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8815983",
+    "cl_number": 8815983,
+    "subject": "[M157] Ensure XR framebuffers are not bound before deleting",
+    "commit_message": ""
+  },
+  "567370135": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8827647",
+    "cl_number": 8827647,
+    "subject": "[M150-LTS][webauthn] Post FidoHidDevice error callbacks",
+    "commit_message": ""
+  },
+  "575525274": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8844745",
+    "cl_number": 8844745,
+    "subject": "[M150-LTS] Handle re-entrancy in P2PSocketManager teardown",
+    "commit_message": ""
+  },
+  "573931934": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8777637",
+    "cl_number": 8777637,
+    "subject": "[M157] [FedCM] Return early in UpdateTaskId() if the view destroys it",
+    "commit_message": ""
+  },
+  "584370079": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8854672",
+    "cl_number": 8854672,
+    "subject": "[M150-LTS] Never expose pseudo-elements via Event.target; fix ::column disposal",
+    "commit_message": ""
+  },
+  "583313828": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8847035",
+    "cl_number": 8847035,
+    "subject": "[M156] Notify UrlListManager observers on destruction",
+    "commit_message": ""
+  },
+  "590253989": null,
+  "586990502": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8871884",
+    "cl_number": 8871884,
+    "subject": "[M156] Fix concurrent Oilpan marking races in CSSSelectorList",
+    "commit_message": ""
+  },
+  "580846503": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8845484",
+    "cl_number": 8845484,
+    "subject": "[M156] [HLS] Disallow http -> data url redirection",
+    "commit_message": ""
+  },
+  "582140839": null,
+  "577314726": null,
+  "587040688": null,
+  "589323186": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8890035",
+    "cl_number": 8890035,
+    "subject": "[ozone/wayland] Fold hiding_ into IsVisible()",
+    "commit_message": ""
+  },
+  "574217654": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8827837",
+    "cl_number": 8827837,
+    "subject": "Roll Skia from cd1d58d89934 to 503a380ebecc (18 revisions)",
+    "commit_message": ""
+  },
+  "573288374": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8819750",
+    "cl_number": 8819750,
+    "subject": "[M157] Roll src/third_party/icu/ b09986242..c66ba5d (1 commit)",
+    "commit_message": ""
+  },
+  "585726394": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8848569",
+    "cl_number": 8848569,
+    "subject": "[M150-LTS] Check for popup closure after user activation in WebPagePopupImpl",
+    "commit_message": ""
+  },
+  "586246587": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8859019",
+    "cl_number": 8859019,
+    "subject": "[M156] Defer HWNDMessageHandler deletion in WindowEventTarget methods",
+    "commit_message": ""
+  },
+  "566347708": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8849565",
+    "cl_number": 8849565,
+    "subject": "[M156] Defer TextFragmentAnchor element fallback to FinalizeAnchor",
+    "commit_message": ""
+  },
+  "581085117": null,
+  "584003006": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8827837",
+    "cl_number": 8827837,
+    "subject": "Roll Skia from cd1d58d89934 to 503a380ebecc (18 revisions)",
+    "commit_message": ""
+  },
+  "589894592": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8851535",
+    "cl_number": 8851535,
+    "subject": "[M158][vpython] Upgrade brotli from 1.0.9 to 1.2.1",
+    "commit_message": ""
+  },
+  "580495811": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8816374",
+    "cl_number": 8816374,
+    "subject": "[M158] [blink] Notify Oilpan per element in HeapVector bulk operations",
+    "commit_message": ""
+  },
+  "577400772": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8793035",
+    "cl_number": 8793035,
+    "subject": "Roll Skia from 7e1b95ec3c00 to b89c24bbab8c (22 revisions)",
+    "commit_message": ""
+  },
+  "580851141": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8805115",
+    "cl_number": 8805115,
+    "subject": "[M157] Improve state validation during scroll timeline snapshot updates",
+    "commit_message": ""
+  },
+  "583473093": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8811914",
+    "cl_number": 8811914,
+    "subject": "[M150-LTS] Avoid use-after-free in WidgetInputHandlerImpl::DispatchEvent",
+    "commit_message": ""
+  },
+  "574609353": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8812674",
+    "cl_number": 8812674,
+    "subject": "[M150-LTS][FedCM] Return early in ShowVerifyingDialog() if the view destroys it",
+    "commit_message": ""
+  },
+  "584036299": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8815266",
+    "cl_number": 8815266,
+    "subject": "Roll ANGLE from c310b62d086b to 99a746a6e378 (6 revisions)",
+    "commit_message": ""
+  },
+  "582801359": null,
+  "577140687": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8762087",
+    "cl_number": 8762087,
+    "subject": "Roll ANGLE from 29d18232e803 to c966e7527f6c (31 revisions)",
+    "commit_message": ""
   }
 }
