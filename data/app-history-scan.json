@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:50:58Z",
+  "generated_at": "2026-12-10T21:39:08Z",
   "observations": [
     {
       "app_name": "Baidu Netdisk",
@@ -430,6 +430,16 @@
       "source": "inspect-list",
       "first_seen": "2026-12-09T19:50:53Z",
       "last_seen": "2026-12-09T19:50:53Z"
+    },
+    {
+      "app_name": "Claude",
+      "app_version": "19.9903.0",
+      "electron_version": "45.7.0",
+      "chromium_version": "156.0.8078.129",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-10T21:39:03Z",
+      "last_seen": "2026-12-10T21:39:03Z"
     },
     {
       "app_name": "Claude",
@@ -1858,6 +1868,16 @@
       "source": "inspect-list",
       "first_seen": "2026-10-29T11:59:58Z",
       "last_seen": "2026-10-29T11:59:58Z"
+    },
+    {
+      "app_name": "SiYuan",
+      "app_version": "3.9.0",
+      "electron_version": "44.11.5",
+      "chromium_version": "152.0.7977.169",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-10T21:39:03Z",
+      "last_seen": "2026-12-10T21:39:03Z"
     },
     {
       "app_name": "Slack",
