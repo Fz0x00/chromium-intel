@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:17:38Z",
+  "generated_at": "2026-12-13T20:41:07Z",
   "observations": [
     {
       "app_name": "Baidu Netdisk",
@@ -1022,6 +1022,15 @@
       "last_seen": "2026-12-09T19:50:53Z"
     },
     {
+      "app_name": "Doubao",
+      "app_version": "2.39.22",
+      "chromium_version": "147.0.7727.149",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-13T20:41:02Z",
+      "last_seen": "2026-12-13T20:41:02Z"
+    },
+    {
       "app_name": "Feishu",
       "app_version": "143.0.7499.203",
       "chromium_version": "143.0.7499.203",
@@ -1147,7 +1156,7 @@
       "platform": "linux",
       "source": "inspect-list",
       "first_seen": "2026-12-09T19:50:53Z",
-      "last_seen": "2026-12-09T19:50:53Z"
+      "last_seen": "2026-12-13T20:41:02Z"
     },
     {
       "app_name": "Insomnia",

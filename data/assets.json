@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-12T21:17:38Z",
+  "scan_time": "2026-12-13T20:41:07Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
@@ -166,8 +166,8 @@
     },
     {
       "app_name": "Doubao",
-      "app_version": "2.39.20",
-      "app_path": "/tmp/hunter-3119011668/extracted/豆包：你的 AI 智能助手/Doubao.app/Contents/Helpers/Doubao Browser.app",
+      "app_version": "2.39.22",
+      "app_path": "/tmp/hunter-1052155093/extracted/豆包：你的 AI 智能助手/Doubao.app/Contents/Helpers/Doubao Browser.app",
       "framework": "electron_fork",
       "framework_name": "Doubao Browser Framework",
       "detection": "combined",
@@ -197,14 +197,14 @@
     {
       "app_name": "GitHub Desktop",
       "app_version": "4.0.0",
-      "app_path": "/tmp/hunter-2058158312/extracted/GitHub Desktop.app",
+      "app_path": "/tmp/hunter-3062568979/extracted/GitHub Desktop.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "152.0.7977.169",
       "electron_version": "44.11.2",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-2058158312/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-3062568979/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Insomnia",
