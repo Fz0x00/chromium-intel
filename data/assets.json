@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-13T20:41:07Z",
+  "scan_time": "2026-12-14T23:56:26Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
@@ -300,15 +300,15 @@
     },
     {
       "app_name": "Mattermost Desktop",
-      "app_version": "6.4.1",
-      "app_path": "/tmp/hunter-2916191655/extracted/Mattermost.app",
+      "app_version": "6.4.2",
+      "app_path": "/tmp/hunter-645277088/extracted/Mattermost.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "156.0.8078.75",
       "electron_version": "45.2.1",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-2916191655/extracted/Mattermost.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-645277088/extracted/Mattermost.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "MongoDB Compass",
@@ -405,15 +405,15 @@
     },
     {
       "app_name": "Rocket.Chat",
-      "app_version": "4.19.5",
-      "app_path": "/tmp/hunter-1425527623/extracted/Rocket.Chat.app",
+      "app_version": "4.20.0",
+      "app_path": "/tmp/hunter-2859607577/extracted/Rocket.Chat.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "150.0.7871.250",
-      "electron_version": "43.8.1",
+      "electron_version": "43.9.2",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-1425527623/extracted/Rocket.Chat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-2859607577/extracted/Rocket.Chat.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Session",
