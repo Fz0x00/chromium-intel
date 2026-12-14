@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:27:05.177841Z",
+  "generated_at": "2026-12-14T13:10:47.765775Z",
   "channels": [
     "extended",
     "stable",
@@ -7,7 +7,7 @@
     "dev",
     "canary"
   ],
-  "total_releases": 87421,
+  "total_releases": 87430,
   "version_history": {
     "extended": {
       "releases": [
@@ -80393,9 +80393,9 @@
           "name": "chrome/platforms/android/channels/stable/versions/113.0.5672.162/releases/1684825575",
           "serving": {
             "startTime": "2023-05-23T07:06:15.299914Z",
-            "endTime": "2023-05-24T22:38:17.813332Z"
+            "endTime": "2023-05-23T21:08:47.396174Z"
           },
-          "fraction": 0.0005,
+          "fraction": 0.04995,
           "version": "113.0.5672.162",
           "fractionGroup": "61",
           "pinnable": true,
@@ -80405,22 +80405,10 @@
           "name": "chrome/platforms/android/channels/stable/versions/113.0.5672.162/releases/1684825575",
           "serving": {
             "startTime": "2023-05-23T07:06:15.299914Z",
-            "endTime": "2023-05-23T21:08:47.396174Z"
+            "endTime": "2023-05-24T22:38:17.813332Z"
           },
-          "fraction": 0.04995,
+          "fraction": 0.0005,
           "version": "113.0.5672.162",
-          "fractionGroup": "61",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/android/channels/stable/versions/113.0.5672.163/releases/1684825575",
-          "serving": {
-            "startTime": "2023-05-23T07:06:15.299914Z",
-            "endTime": "2023-05-23T21:08:47.396174Z"
-          },
-          "fraction": 0.04995,
-          "version": "113.0.5672.163",
           "fractionGroup": "61",
           "pinnable": true,
           "rolloutData": []
@@ -80432,6 +80420,18 @@
             "endTime": "2023-05-24T22:38:17.813332Z"
           },
           "fraction": 0.0005,
+          "version": "113.0.5672.163",
+          "fractionGroup": "61",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/android/channels/stable/versions/113.0.5672.163/releases/1684825575",
+          "serving": {
+            "startTime": "2023-05-23T07:06:15.299914Z",
+            "endTime": "2023-05-23T21:08:47.396174Z"
+          },
+          "fraction": 0.04995,
           "version": "113.0.5672.163",
           "fractionGroup": "61",
           "pinnable": true,
@@ -87629,11 +87629,11 @@
           "name": "chrome/platforms/android/channels/stable/versions/86.0.4240.110/releases/1603390145",
           "serving": {
             "startTime": "2020-10-22T18:09:05.001Z",
-            "endTime": "2020-11-02T21:10:00Z"
+            "endTime": "2020-10-22T18:11:00Z"
           },
           "fraction": 1,
           "version": "86.0.4240.110",
-          "fractionGroup": "48",
+          "fractionGroup": "47",
           "pinnable": true,
           "rolloutData": []
         },
@@ -87641,11 +87641,11 @@
           "name": "chrome/platforms/android/channels/stable/versions/86.0.4240.110/releases/1603390145",
           "serving": {
             "startTime": "2020-10-22T18:09:05.001Z",
-            "endTime": "2020-10-22T18:11:00Z"
+            "endTime": "2020-11-02T21:10:00Z"
           },
           "fraction": 1,
           "version": "86.0.4240.110",
-          "fractionGroup": "47",
+          "fractionGroup": "48",
           "pinnable": true,
           "rolloutData": []
         },
@@ -89849,11 +89849,11 @@
           "name": "chrome/platforms/android/channels/stable/versions/70.0.3538.64/releases/1540242320",
           "serving": {
             "startTime": "2018-10-22T21:05:20.059668Z",
-            "endTime": "2018-10-29T16:54:39.854278Z"
+            "endTime": "2018-10-31T20:17:52.044348Z"
           },
           "fraction": 1,
           "version": "70.0.3538.64",
-          "fractionGroup": "11",
+          "fractionGroup": "12",
           "pinnable": true,
           "rolloutData": []
         },
@@ -89861,11 +89861,11 @@
           "name": "chrome/platforms/android/channels/stable/versions/70.0.3538.64/releases/1540242320",
           "serving": {
             "startTime": "2018-10-22T21:05:20.059668Z",
-            "endTime": "2018-10-31T20:17:52.044348Z"
+            "endTime": "2018-10-29T16:54:39.854278Z"
           },
           "fraction": 1,
           "version": "70.0.3538.64",
-          "fractionGroup": "12",
+          "fractionGroup": "11",
           "pinnable": true,
           "rolloutData": []
         },
@@ -90945,7 +90945,7 @@
           },
           "fraction": 1,
           "version": "61.0.3163.98",
-          "fractionGroup": "21",
+          "fractionGroup": "15",
           "pinnable": true,
           "rolloutData": []
         },
@@ -90957,7 +90957,7 @@
           },
           "fraction": 1,
           "version": "61.0.3163.98",
-          "fractionGroup": "15",
+          "fractionGroup": "21",
           "pinnable": true,
           "rolloutData": []
         },
@@ -108175,6 +108175,18 @@
           "name": "chrome/platforms/mac/channels/stable/versions/156.0.8078.48/releases/1792526229",
           "serving": {
             "startTime": "2026-10-20T19:57:09.680119Z",
+            "endTime": "2026-10-27T20:24:01.544588Z"
+          },
+          "fraction": 1,
+          "version": "156.0.8078.48",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/156.0.8078.48/releases/1792526229",
+          "serving": {
+            "startTime": "2026-10-20T19:57:09.680119Z",
             "endTime": "2026-10-26T19:31:13.044399Z"
           },
           "fraction": 0,
@@ -108189,18 +108201,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/156.0.8078.48/releases/1792526229",
-          "serving": {
-            "startTime": "2026-10-20T19:57:09.680119Z",
-            "endTime": "2026-10-27T20:24:01.544588Z"
-          },
-          "fraction": 1,
-          "version": "156.0.8078.48",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac/channels/stable/versions/156.0.8078.48/releases/1792526229",
@@ -108856,6 +108856,18 @@
           "name": "chrome/platforms/mac/channels/stable/versions/155.0.8059.40/releases/1791306762",
           "serving": {
             "startTime": "2026-10-06T17:12:42.415985Z",
+            "endTime": "2026-10-13T20:44:54.866579Z"
+          },
+          "fraction": 1,
+          "version": "155.0.8059.40",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/155.0.8059.40/releases/1791306762",
+          "serving": {
+            "startTime": "2026-10-06T17:12:42.415985Z",
             "endTime": "2026-10-12T21:48:15.049890Z"
           },
           "fraction": 0,
@@ -108889,18 +108901,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/155.0.8059.40/releases/1791306762",
-          "serving": {
-            "startTime": "2026-10-06T17:12:42.415985Z",
-            "endTime": "2026-10-13T20:44:54.866579Z"
-          },
-          "fraction": 1,
-          "version": "155.0.8059.40",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac/channels/stable/versions/154.0.8037.94/releases/1791305964",
@@ -109499,6 +109499,25 @@
           "name": "chrome/platforms/mac/channels/stable/versions/154.0.8037.58/releases/1790100536",
           "serving": {
             "startTime": "2026-09-22T18:08:56.148584Z",
+            "endTime": "2026-09-28T21:08:52.130689Z"
+          },
+          "fraction": 0,
+          "version": "154.0.8037.58",
+          "fractionGroup": "200",
+          "pinnable": false,
+          "rolloutData": [
+            {
+              "rolloutName": "154.0.8037.17 Rollout",
+              "tag": [
+                "rollout"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/154.0.8037.58/releases/1790100536",
+          "serving": {
+            "startTime": "2026-09-22T18:08:56.148584Z",
             "endTime": "2026-09-29T18:30:47.592727Z"
           },
           "fraction": 1,
@@ -109520,25 +109539,6 @@
           "rolloutData": [
             {
               "rolloutName": "154.0.8037.44 Rollout",
-              "tag": [
-                "rollout"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/154.0.8037.58/releases/1790100536",
-          "serving": {
-            "startTime": "2026-09-22T18:08:56.148584Z",
-            "endTime": "2026-09-28T21:08:52.130689Z"
-          },
-          "fraction": 0,
-          "version": "154.0.8037.58",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": [
-            {
-              "rolloutName": "154.0.8037.17 Rollout",
               "tag": [
                 "rollout"
               ]
@@ -109892,6 +109892,18 @@
           "name": "chrome/platforms/mac/channels/stable/versions/153.0.8010.48/releases/1789502470",
           "serving": {
             "startTime": "2026-09-15T20:01:10.668824Z",
+            "endTime": "2026-09-17T18:50:18.598134Z"
+          },
+          "fraction": 1,
+          "version": "153.0.8010.48",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/153.0.8010.48/releases/1789502470",
+          "serving": {
+            "startTime": "2026-09-15T20:01:10.668824Z",
             "endTime": "2026-09-17T18:34:56.383569Z"
           },
           "fraction": 0,
@@ -109906,18 +109918,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/153.0.8010.48/releases/1789502470",
-          "serving": {
-            "startTime": "2026-09-15T20:01:10.668824Z",
-            "endTime": "2026-09-17T18:50:18.598134Z"
-          },
-          "fraction": 1,
-          "version": "153.0.8010.48",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac/channels/stable/versions/152.0.7977.83/releases/1789496090",
@@ -111365,7 +111365,7 @@
           "pinnable": false,
           "rolloutData": [
             {
-              "rolloutName": "151.0.7922.71 Rollout",
+              "rolloutName": "151.0.7922.34 Rollout",
               "tag": [
                 "rollout"
               ]
@@ -111415,7 +111415,7 @@
           "pinnable": false,
           "rolloutData": [
             {
-              "rolloutName": "151.0.7922.34 Rollout",
+              "rolloutName": "151.0.7922.71 Rollout",
               "tag": [
                 "rollout"
               ]
@@ -112305,18 +112305,6 @@
           "name": "chrome/platforms/mac/channels/stable/versions/150.0.7871.115/releases/1783549687",
           "serving": {
             "startTime": "2026-07-08T22:28:07.594641Z",
-            "endTime": "2026-07-14T16:22:11.487900Z"
-          },
-          "fraction": 1,
-          "version": "150.0.7871.115",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/150.0.7871.115/releases/1783549687",
-          "serving": {
-            "startTime": "2026-07-08T22:28:07.594641Z",
             "endTime": "2026-07-13T20:35:33.922028Z"
           },
           "fraction": 0.005,
@@ -112331,6 +112319,18 @@
               ]
             }
           ]
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/150.0.7871.115/releases/1783549687",
+          "serving": {
+            "startTime": "2026-07-08T22:28:07.594641Z",
+            "endTime": "2026-07-14T16:22:11.487900Z"
+          },
+          "fraction": 1,
+          "version": "150.0.7871.115",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac/channels/stable/versions/149.0.7827.201/releases/1783548255",
@@ -112438,6 +112438,18 @@
             "startTime": "2026-07-07T17:38:38.916234Z",
             "endTime": "2026-07-08T22:28:07.594641Z"
           },
+          "fraction": 1,
+          "version": "150.0.7871.101",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/150.0.7871.101/releases/1783445918",
+          "serving": {
+            "startTime": "2026-07-07T17:38:38.916234Z",
+            "endTime": "2026-07-08T22:28:07.594641Z"
+          },
           "fraction": 0.005,
           "version": "150.0.7871.101",
           "fractionGroup": "200",
@@ -112450,18 +112462,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/150.0.7871.101/releases/1783445918",
-          "serving": {
-            "startTime": "2026-07-07T17:38:38.916234Z",
-            "endTime": "2026-07-08T22:28:07.594641Z"
-          },
-          "fraction": 1,
-          "version": "150.0.7871.101",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac/channels/stable/versions/150.0.7871.49/releases/1783445918",
@@ -114357,6 +114357,18 @@
           "name": "chrome/platforms/mac/channels/stable/versions/147.0.7727.56/releases/1775597055",
           "serving": {
             "startTime": "2026-04-07T21:24:15.627576Z",
+            "endTime": "2026-04-15T17:40:58.072656Z"
+          },
+          "fraction": 1,
+          "version": "147.0.7727.56",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/147.0.7727.56/releases/1775597055",
+          "serving": {
+            "startTime": "2026-04-07T21:24:15.627576Z",
             "endTime": "2026-04-13T20:28:00.747178Z"
           },
           "fraction": 0.00495,
@@ -114390,18 +114402,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/147.0.7727.56/releases/1775597055",
-          "serving": {
-            "startTime": "2026-04-07T21:24:15.627576Z",
-            "endTime": "2026-04-15T17:40:58.072656Z"
-          },
-          "fraction": 1,
-          "version": "147.0.7727.56",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac/channels/stable/versions/146.0.7680.178/releases/1775155503",
@@ -114879,6 +114879,25 @@
           "name": "chrome/platforms/mac/channels/stable/versions/146.0.7680.80/releases/1773450536",
           "serving": {
             "startTime": "2026-03-14T01:08:56.905704Z",
+            "endTime": "2026-03-16T22:28:45.572926Z"
+          },
+          "fraction": 0.0627264,
+          "version": "146.0.7680.80",
+          "fractionGroup": "200",
+          "pinnable": false,
+          "rolloutData": [
+            {
+              "rolloutName": "146.0.7680.80 Rollout",
+              "tag": [
+                "rollout"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/146.0.7680.80/releases/1773450536",
+          "serving": {
+            "startTime": "2026-03-14T01:08:56.905704Z",
             "endTime": "2026-03-18T16:58:24.805604Z"
           },
           "fraction": 1,
@@ -114910,34 +114929,15 @@
           "name": "chrome/platforms/mac/channels/stable/versions/146.0.7680.80/releases/1773450536",
           "serving": {
             "startTime": "2026-03-14T01:08:56.905704Z",
-            "endTime": "2026-03-16T22:28:45.572926Z"
-          },
-          "fraction": 0.0627264,
-          "version": "146.0.7680.80",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": [
-            {
-              "rolloutName": "146.0.7680.80 Rollout",
-              "tag": [
-                "rollout"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/146.0.7680.80/releases/1773450536",
-          "serving": {
-            "startTime": "2026-03-14T01:08:56.905704Z",
             "endTime": "2026-03-17T18:59:20.120250Z"
           },
-          "fraction": 0.00495,
+          "fraction": 0.005,
           "version": "146.0.7680.80",
           "fractionGroup": "200",
           "pinnable": false,
           "rolloutData": [
             {
-              "rolloutName": "146.0.7680.65 Rollout",
+              "rolloutName": "146.0.7680.31 Rollout",
               "tag": [
                 "rollout"
               ]
@@ -114969,13 +114969,13 @@
             "startTime": "2026-03-14T01:08:56.905704Z",
             "endTime": "2026-03-17T18:59:20.120250Z"
           },
-          "fraction": 0.005,
+          "fraction": 0.00495,
           "version": "146.0.7680.80",
           "fractionGroup": "200",
           "pinnable": false,
           "rolloutData": [
             {
-              "rolloutName": "146.0.7680.31 Rollout",
+              "rolloutName": "146.0.7680.65 Rollout",
               "tag": [
                 "rollout"
               ]
@@ -115038,6 +115038,18 @@
             "startTime": "2026-03-12T21:08:49.469367Z",
             "endTime": "2026-03-14T01:08:56.905704Z"
           },
+          "fraction": 1,
+          "version": "146.0.7680.76",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/146.0.7680.76/releases/1773349729",
+          "serving": {
+            "startTime": "2026-03-12T21:08:49.469367Z",
+            "endTime": "2026-03-14T01:08:56.905704Z"
+          },
           "fraction": 0.005,
           "version": "146.0.7680.76",
           "fractionGroup": "200",
@@ -115050,18 +115062,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/146.0.7680.76/releases/1773349729",
-          "serving": {
-            "startTime": "2026-03-12T21:08:49.469367Z",
-            "endTime": "2026-03-14T01:08:56.905704Z"
-          },
-          "fraction": 1,
-          "version": "146.0.7680.76",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac/channels/stable/versions/146.0.7680.76/releases/1773349729",
@@ -115660,25 +115660,6 @@
             "startTime": "2026-02-13T18:20:49.240282Z",
             "endTime": "2026-02-18T20:43:26.690736Z"
           },
-          "fraction": 0.005,
-          "version": "145.0.7632.76",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": [
-            {
-              "rolloutName": "145.0.7632.26 Rollout",
-              "tag": [
-                "rollout"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/145.0.7632.76/releases/1771006849",
-          "serving": {
-            "startTime": "2026-02-13T18:20:49.240282Z",
-            "endTime": "2026-02-18T20:43:26.690736Z"
-          },
           "fraction": 0.099,
           "version": "145.0.7632.76",
           "fractionGroup": "200",
@@ -115703,6 +115684,25 @@
           "fractionGroup": "199",
           "pinnable": true,
           "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/145.0.7632.76/releases/1771006849",
+          "serving": {
+            "startTime": "2026-02-13T18:20:49.240282Z",
+            "endTime": "2026-02-18T20:43:26.690736Z"
+          },
+          "fraction": 0.005,
+          "version": "145.0.7632.76",
+          "fractionGroup": "200",
+          "pinnable": false,
+          "rolloutData": [
+            {
+              "rolloutName": "145.0.7632.26 Rollout",
+              "tag": [
+                "rollout"
+              ]
+            }
+          ]
         },
         {
           "name": "chrome/platforms/mac/channels/stable/versions/145.0.7632.68/releases/1770926100",
@@ -117065,18 +117065,6 @@
           "name": "chrome/platforms/mac/channels/stable/versions/142.0.7444.135/releases/1762372701",
           "serving": {
             "startTime": "2025-11-05T19:58:21.565054Z",
-            "endTime": "2025-11-11T17:25:00Z"
-          },
-          "fraction": 1,
-          "version": "142.0.7444.135",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/142.0.7444.135/releases/1762372701",
-          "serving": {
-            "startTime": "2025-11-05T19:58:21.565054Z",
             "endTime": "2025-11-10T21:31:31.265378Z"
           },
           "fraction": 0.25,
@@ -117091,6 +117079,18 @@
               ]
             }
           ]
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/142.0.7444.135/releases/1762372701",
+          "serving": {
+            "startTime": "2025-11-05T19:58:21.565054Z",
+            "endTime": "2025-11-11T17:25:00Z"
+          },
+          "fraction": 1,
+          "version": "142.0.7444.135",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac/channels/stable/versions/142.0.7444.60/releases/1762372701",
@@ -118093,18 +118093,6 @@
           "name": "chrome/platforms/mac/channels/stable/versions/140.0.7339.133/releases/1757451197",
           "serving": {
             "startTime": "2025-09-09T20:53:17.150848Z",
-            "endTime": "2025-09-17T23:11:41.686727Z"
-          },
-          "fraction": 1,
-          "version": "140.0.7339.133",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/140.0.7339.133/releases/1757451197",
-          "serving": {
-            "startTime": "2025-09-09T20:53:17.150848Z",
             "endTime": "2025-09-11T19:45:58.591699Z"
           },
           "fraction": 0.2475,
@@ -118138,6 +118126,18 @@
               ]
             }
           ]
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/140.0.7339.133/releases/1757451197",
+          "serving": {
+            "startTime": "2025-09-09T20:53:17.150848Z",
+            "endTime": "2025-09-17T23:11:41.686727Z"
+          },
+          "fraction": 1,
+          "version": "140.0.7339.133",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac/channels/stable/versions/140.0.7339.82/releases/1757451197",
@@ -119049,6 +119049,18 @@
             "startTime": "2025-06-30T20:47:47.730325Z",
             "endTime": "2025-07-07T18:35:22.296680Z"
           },
+          "fraction": 0.2475,
+          "version": "138.0.7204.93",
+          "fractionGroup": "200",
+          "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/138.0.7204.93/releases/1751316467",
+          "serving": {
+            "startTime": "2025-06-30T20:47:47.730325Z",
+            "endTime": "2025-07-07T18:35:22.296680Z"
+          },
           "fraction": 0.005,
           "version": "138.0.7204.93",
           "fractionGroup": "200",
@@ -119065,18 +119077,6 @@
           "version": "138.0.7204.93",
           "fractionGroup": "199",
           "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/138.0.7204.93/releases/1751316467",
-          "serving": {
-            "startTime": "2025-06-30T20:47:47.730325Z",
-            "endTime": "2025-07-07T18:35:22.296680Z"
-          },
-          "fraction": 0.2475,
-          "version": "138.0.7204.93",
-          "fractionGroup": "200",
-          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -119157,10 +119157,10 @@
             "startTime": "2025-06-24T18:00:47.440029Z",
             "endTime": "2025-06-30T20:47:47.730325Z"
           },
-          "fraction": 1,
+          "fraction": 0.005,
           "version": "138.0.7204.50",
-          "fractionGroup": "199",
-          "pinnable": true,
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -119169,10 +119169,10 @@
             "startTime": "2025-06-24T18:00:47.440029Z",
             "endTime": "2025-06-30T20:47:47.730325Z"
           },
-          "fraction": 0.005,
+          "fraction": 1,
           "version": "138.0.7204.50",
-          "fractionGroup": "200",
-          "pinnable": false,
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -124797,7 +124797,7 @@
             "startTime": "2024-05-07T17:59:28.874818Z",
             "endTime": "2024-05-08T17:59:36.056347Z"
           },
-          "fraction": 0.5,
+          "fraction": 0.25,
           "version": "124.0.6367.119",
           "fractionGroup": "200",
           "pinnable": false,
@@ -124809,7 +124809,7 @@
             "startTime": "2024-05-07T17:59:28.874818Z",
             "endTime": "2024-05-08T17:59:36.056347Z"
           },
-          "fraction": 0.25,
+          "fraction": 0.5,
           "version": "124.0.6367.119",
           "fractionGroup": "200",
           "pinnable": false,
@@ -125563,24 +125563,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/123.0.6312.87/releases/1711475441",
           "serving": {
             "startTime": "2024-03-26T17:50:41.511236Z",
-            "endTime": "2024-04-02T20:11:05.660449Z"
-          },
-          "fraction": 1,
-          "version": "123.0.6312.87",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/123.0.6312.87/releases/1711475441",
-          "serving": {
-            "startTime": "2024-03-26T17:50:41.511236Z",
             "endTime": "2024-03-27T19:53:02.252180Z"
           },
           "fraction": 0.25,
           "version": "123.0.6312.87",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/123.0.6312.87/releases/1711475441",
+          "serving": {
+            "startTime": "2024-03-26T17:50:41.511236Z",
+            "endTime": "2024-04-02T20:11:05.660449Z"
+          },
+          "fraction": 1,
+          "version": "123.0.6312.87",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -125695,24 +125695,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/123.0.6312.59/releases/1710880853",
           "serving": {
             "startTime": "2024-03-19T20:40:53.099239Z",
-            "endTime": "2024-03-26T17:50:41.511236Z"
-          },
-          "fraction": 1,
-          "version": "123.0.6312.59",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/123.0.6312.59/releases/1710880853",
-          "serving": {
-            "startTime": "2024-03-19T20:40:53.099239Z",
             "endTime": "2024-03-20T22:22:07.213592Z"
           },
           "fraction": 0.1,
           "version": "123.0.6312.59",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/123.0.6312.59/releases/1710880853",
+          "serving": {
+            "startTime": "2024-03-19T20:40:53.099239Z",
+            "endTime": "2024-03-26T17:50:41.511236Z"
+          },
+          "fraction": 1,
+          "version": "123.0.6312.59",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -125911,24 +125911,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/122.0.6261.112/releases/1709672912",
           "serving": {
             "startTime": "2024-03-05T21:08:32.509279Z",
-            "endTime": "2024-03-12T21:32:08.413089Z"
-          },
-          "fraction": 1,
-          "version": "122.0.6261.112",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/122.0.6261.112/releases/1709672912",
-          "serving": {
-            "startTime": "2024-03-05T21:08:32.509279Z",
             "endTime": "2024-03-06T20:51:21.459556Z"
           },
           "fraction": 0.25,
           "version": "122.0.6261.112",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/122.0.6261.112/releases/1709672912",
+          "serving": {
+            "startTime": "2024-03-05T21:08:32.509279Z",
+            "endTime": "2024-03-12T21:32:08.413089Z"
+          },
+          "fraction": 1,
+          "version": "122.0.6261.112",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -125995,24 +125995,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/122.0.6261.94/releases/1709060373",
           "serving": {
             "startTime": "2024-02-27T18:59:33.589530Z",
-            "endTime": "2024-03-05T21:08:32.509279Z"
-          },
-          "fraction": 1,
-          "version": "122.0.6261.94",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/122.0.6261.94/releases/1709060373",
-          "serving": {
-            "startTime": "2024-02-27T18:59:33.589530Z",
             "endTime": "2024-02-28T21:49:25.949536Z"
           },
           "fraction": 0.25,
           "version": "122.0.6261.94",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/122.0.6261.94/releases/1709060373",
+          "serving": {
+            "startTime": "2024-02-27T18:59:33.589530Z",
+            "endTime": "2024-03-05T21:08:32.509279Z"
+          },
+          "fraction": 1,
+          "version": "122.0.6261.94",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -126043,24 +126043,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/122.0.6261.69/releases/1708635277",
           "serving": {
             "startTime": "2024-02-22T20:54:37.294626Z",
-            "endTime": "2024-02-26T21:11:00Z"
-          },
-          "fraction": 0.5,
-          "version": "122.0.6261.69",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/122.0.6261.69/releases/1708635277",
-          "serving": {
-            "startTime": "2024-02-22T20:54:37.294626Z",
             "endTime": "2024-02-27T18:59:33.589530Z"
           },
           "fraction": 1,
           "version": "122.0.6261.69",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/122.0.6261.69/releases/1708635277",
+          "serving": {
+            "startTime": "2024-02-22T20:54:37.294626Z",
+            "endTime": "2024-02-26T21:11:00Z"
+          },
+          "fraction": 0.5,
+          "version": "122.0.6261.69",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -126295,24 +126295,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/121.0.6167.160/releases/1707252576",
           "serving": {
             "startTime": "2024-02-06T20:49:36.241100Z",
-            "endTime": "2024-02-07T20:23:31.566640Z"
-          },
-          "fraction": 0.25,
-          "version": "121.0.6167.160",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/121.0.6167.160/releases/1707252576",
-          "serving": {
-            "startTime": "2024-02-06T20:49:36.241100Z",
             "endTime": "2024-02-13T19:04:52.073340Z"
           },
           "fraction": 1,
           "version": "121.0.6167.160",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/121.0.6167.160/releases/1707252576",
+          "serving": {
+            "startTime": "2024-02-06T20:49:36.241100Z",
+            "endTime": "2024-02-07T20:23:31.566640Z"
+          },
+          "fraction": 0.25,
+          "version": "121.0.6167.160",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -126355,24 +126355,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/121.0.6167.139/releases/1706638912",
           "serving": {
             "startTime": "2024-01-30T18:21:52.905498Z",
-            "endTime": "2024-01-31T19:17:54.605236Z"
-          },
-          "fraction": 0.25,
-          "version": "121.0.6167.139",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/121.0.6167.139/releases/1706638912",
-          "serving": {
-            "startTime": "2024-01-30T18:21:52.905498Z",
             "endTime": "2024-02-06T20:49:36.241100Z"
           },
           "fraction": 1,
           "version": "121.0.6167.139",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/121.0.6167.139/releases/1706638912",
+          "serving": {
+            "startTime": "2024-01-30T18:21:52.905498Z",
+            "endTime": "2024-01-31T19:17:54.605236Z"
+          },
+          "fraction": 0.25,
+          "version": "121.0.6167.139",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -126799,24 +126799,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/120.0.6099.129/releases/1703095380",
           "serving": {
             "startTime": "2023-12-20T18:03:00Z",
-            "endTime": "2024-01-03T19:05:08.244989Z"
-          },
-          "fraction": 1,
-          "version": "120.0.6099.129",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/120.0.6099.129/releases/1703095380",
-          "serving": {
-            "startTime": "2023-12-20T18:03:00Z",
             "endTime": "2023-12-21T19:21:11.184061Z"
           },
           "fraction": 0.25,
           "version": "120.0.6099.129",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/120.0.6099.129/releases/1703095380",
+          "serving": {
+            "startTime": "2023-12-20T18:03:00Z",
+            "endTime": "2024-01-03T19:05:08.244989Z"
+          },
+          "fraction": 1,
+          "version": "120.0.6099.129",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -127171,24 +127171,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/119.0.6045.159/releases/1699989603",
           "serving": {
             "startTime": "2023-11-14T19:20:03.491954Z",
-            "endTime": "2023-11-15T19:14:26.013410Z"
-          },
-          "fraction": 0.25,
-          "version": "119.0.6045.159",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/119.0.6045.159/releases/1699989603",
-          "serving": {
-            "startTime": "2023-11-14T19:20:03.491954Z",
             "endTime": "2023-11-28T19:29:04.302170Z"
           },
           "fraction": 1,
           "version": "119.0.6045.159",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/119.0.6045.159/releases/1699989603",
+          "serving": {
+            "startTime": "2023-11-14T19:20:03.491954Z",
+            "endTime": "2023-11-15T19:14:26.013410Z"
+          },
+          "fraction": 0.25,
+          "version": "119.0.6045.159",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -127543,24 +127543,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/118.0.5993.88/releases/1697578773",
           "serving": {
             "startTime": "2023-10-17T21:39:33.079111Z",
-            "endTime": "2023-10-18T19:04:14.261353Z"
-          },
-          "fraction": 0.25,
-          "version": "118.0.5993.88",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/118.0.5993.88/releases/1697578773",
-          "serving": {
-            "startTime": "2023-10-17T21:39:33.079111Z",
             "endTime": "2023-10-19T18:13:01.010666Z"
           },
           "fraction": 1,
           "version": "118.0.5993.88",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/118.0.5993.88/releases/1697578773",
+          "serving": {
+            "startTime": "2023-10-17T21:39:33.079111Z",
+            "endTime": "2023-10-18T19:04:14.261353Z"
+          },
+          "fraction": 0.25,
+          "version": "118.0.5993.88",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -127819,24 +127819,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/117.0.5938.132/releases/1695846420",
           "serving": {
             "startTime": "2023-09-27T20:27:00Z",
-            "endTime": "2023-09-28T18:19:00Z"
-          },
-          "fraction": 0.25,
-          "version": "117.0.5938.132",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/117.0.5938.132/releases/1695846420",
-          "serving": {
-            "startTime": "2023-09-27T20:27:00Z",
             "endTime": "2023-10-03T18:07:38.854039Z"
           },
           "fraction": 1,
           "version": "117.0.5938.132",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/117.0.5938.132/releases/1695846420",
+          "serving": {
+            "startTime": "2023-09-27T20:27:00Z",
+            "endTime": "2023-09-28T18:19:00Z"
+          },
+          "fraction": 0.25,
+          "version": "117.0.5938.132",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -127903,24 +127903,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/117.0.5938.92/releases/1695320400",
           "serving": {
             "startTime": "2023-09-21T18:20:00Z",
-            "endTime": "2023-09-25T18:04:00Z"
-          },
-          "fraction": 0.25,
-          "version": "117.0.5938.92",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/117.0.5938.92/releases/1695320400",
-          "serving": {
-            "startTime": "2023-09-21T18:20:00Z",
             "endTime": "2023-09-27T20:27:00Z"
           },
           "fraction": 1,
           "version": "117.0.5938.92",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/117.0.5938.92/releases/1695320400",
+          "serving": {
+            "startTime": "2023-09-21T18:20:00Z",
+            "endTime": "2023-09-25T18:04:00Z"
+          },
+          "fraction": 0.25,
+          "version": "117.0.5938.92",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -128167,24 +128167,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/116.0.5845.187/releases/1694454420",
           "serving": {
             "startTime": "2023-09-11T17:47:00Z",
-            "endTime": "2023-09-12T20:29:00Z"
-          },
-          "fraction": 1,
-          "version": "116.0.5845.187",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/116.0.5845.187/releases/1694454420",
-          "serving": {
-            "startTime": "2023-09-11T17:47:00Z",
             "endTime": "2023-09-11T23:57:00Z"
           },
           "fraction": 0.249375,
           "version": "116.0.5845.187",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/116.0.5845.187/releases/1694454420",
+          "serving": {
+            "startTime": "2023-09-11T17:47:00Z",
+            "endTime": "2023-09-12T20:29:00Z"
+          },
+          "fraction": 1,
+          "version": "116.0.5845.187",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -128251,24 +128251,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/116.0.5845.179/releases/1693934220",
           "serving": {
             "startTime": "2023-09-05T17:17:00Z",
-            "endTime": "2023-09-06T20:40:00Z"
-          },
-          "fraction": 0.25,
-          "version": "116.0.5845.179",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/116.0.5845.179/releases/1693934220",
-          "serving": {
-            "startTime": "2023-09-05T17:17:00Z",
             "endTime": "2023-09-11T17:47:00Z"
           },
           "fraction": 1,
           "version": "116.0.5845.179",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/116.0.5845.179/releases/1693934220",
+          "serving": {
+            "startTime": "2023-09-05T17:17:00Z",
+            "endTime": "2023-09-06T20:40:00Z"
+          },
+          "fraction": 0.25,
+          "version": "116.0.5845.179",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -128491,24 +128491,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/116.0.5845.96/releases/1692116100",
           "serving": {
             "startTime": "2023-08-15T16:15:00Z",
-            "endTime": "2023-08-22T21:58:00Z"
-          },
-          "fraction": 1,
-          "version": "116.0.5845.96",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/116.0.5845.96/releases/1692116100",
-          "serving": {
-            "startTime": "2023-08-15T16:15:00Z",
             "endTime": "2023-08-16T20:06:00Z"
           },
           "fraction": 0.1,
           "version": "116.0.5845.96",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/116.0.5845.96/releases/1692116100",
+          "serving": {
+            "startTime": "2023-08-15T16:15:00Z",
+            "endTime": "2023-08-22T21:58:00Z"
+          },
+          "fraction": 1,
+          "version": "116.0.5845.96",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -128599,24 +128599,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/115.0.5790.170/releases/1690997220",
           "serving": {
             "startTime": "2023-08-02T17:27:00Z",
-            "endTime": "2023-08-15T16:15:00Z"
-          },
-          "fraction": 1,
-          "version": "115.0.5790.170",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/115.0.5790.170/releases/1690997220",
-          "serving": {
-            "startTime": "2023-08-02T17:27:00Z",
             "endTime": "2023-08-03T18:31:00Z"
           },
           "fraction": 0.25,
           "version": "115.0.5790.170",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/115.0.5790.170/releases/1690997220",
+          "serving": {
+            "startTime": "2023-08-02T17:27:00Z",
+            "endTime": "2023-08-15T16:15:00Z"
+          },
+          "fraction": 1,
+          "version": "115.0.5790.170",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -128803,24 +128803,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/115.0.5790.98/releases/1689706080",
           "serving": {
             "startTime": "2023-07-18T18:48:00Z",
-            "endTime": "2023-07-19T20:01:00Z"
-          },
-          "fraction": 0.1,
-          "version": "115.0.5790.98",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/115.0.5790.98/releases/1689706080",
-          "serving": {
-            "startTime": "2023-07-18T18:48:00Z",
             "endTime": "2023-07-21T03:34:00Z"
           },
           "fraction": 1,
           "version": "115.0.5790.98",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/115.0.5790.98/releases/1689706080",
+          "serving": {
+            "startTime": "2023-07-18T18:48:00Z",
+            "endTime": "2023-07-19T20:01:00Z"
+          },
+          "fraction": 0.1,
+          "version": "115.0.5790.98",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -128911,24 +128911,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/114.0.5735.198/releases/1687810620",
           "serving": {
             "startTime": "2023-06-26T20:17:00Z",
-            "endTime": "2023-07-18T18:48:00Z"
-          },
-          "fraction": 1,
-          "version": "114.0.5735.198",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/114.0.5735.198/releases/1687810620",
-          "serving": {
-            "startTime": "2023-06-26T20:17:00Z",
             "endTime": "2023-06-27T20:47:00Z"
           },
           "fraction": 0.25,
           "version": "114.0.5735.198",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/114.0.5735.198/releases/1687810620",
+          "serving": {
+            "startTime": "2023-06-26T20:17:00Z",
+            "endTime": "2023-07-18T18:48:00Z"
+          },
+          "fraction": 1,
+          "version": "114.0.5735.198",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -129199,24 +129199,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/113.0.5672.126/releases/1684260600",
           "serving": {
             "startTime": "2023-05-16T18:10:00Z",
-            "endTime": "2023-05-17T19:57:00Z"
-          },
-          "fraction": 0.25,
-          "version": "113.0.5672.126",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/113.0.5672.126/releases/1684260600",
-          "serving": {
-            "startTime": "2023-05-16T18:10:00Z",
             "endTime": "2023-05-30T20:05:00Z"
           },
           "fraction": 1,
           "version": "113.0.5672.126",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/113.0.5672.126/releases/1684260600",
+          "serving": {
+            "startTime": "2023-05-16T18:10:00Z",
+            "endTime": "2023-05-17T19:57:00Z"
+          },
+          "fraction": 0.25,
+          "version": "113.0.5672.126",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -129427,24 +129427,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/112.0.5615.137/releases/1681857240",
           "serving": {
             "startTime": "2023-04-18T22:34:00Z",
-            "endTime": "2023-04-19T19:48:00Z"
-          },
-          "fraction": 0.25,
-          "version": "112.0.5615.137",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/112.0.5615.137/releases/1681857240",
-          "serving": {
-            "startTime": "2023-04-18T22:34:00Z",
             "endTime": "2023-05-02T19:45:00Z"
           },
           "fraction": 1,
           "version": "112.0.5615.137",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/112.0.5615.137/releases/1681857240",
+          "serving": {
+            "startTime": "2023-04-18T22:34:00Z",
+            "endTime": "2023-04-19T19:48:00Z"
+          },
+          "fraction": 0.25,
+          "version": "112.0.5615.137",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -129595,24 +129595,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/112.0.5615.49/releases/1680641040",
           "serving": {
             "startTime": "2023-04-04T20:44:00Z",
-            "endTime": "2023-04-14T16:52:00Z"
-          },
-          "fraction": 1,
-          "version": "112.0.5615.49",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/112.0.5615.49/releases/1680641040",
-          "serving": {
-            "startTime": "2023-04-04T20:44:00Z",
             "endTime": "2023-04-05T20:50:00Z"
           },
           "fraction": 0.1,
           "version": "112.0.5615.49",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/112.0.5615.49/releases/1680641040",
+          "serving": {
+            "startTime": "2023-04-04T20:44:00Z",
+            "endTime": "2023-04-14T16:52:00Z"
+          },
+          "fraction": 1,
+          "version": "112.0.5615.49",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -129751,24 +129751,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/111.0.5563.110/releases/1679427180",
           "serving": {
             "startTime": "2023-03-21T19:33:00Z",
-            "endTime": "2023-03-22T19:42:00Z"
-          },
-          "fraction": 0.25,
-          "version": "111.0.5563.110",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/111.0.5563.110/releases/1679427180",
-          "serving": {
-            "startTime": "2023-03-21T19:33:00Z",
             "endTime": "2023-03-27T17:33:00Z"
           },
           "fraction": 1,
           "version": "111.0.5563.110",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/111.0.5563.110/releases/1679427180",
+          "serving": {
+            "startTime": "2023-03-21T19:33:00Z",
+            "endTime": "2023-03-22T19:42:00Z"
+          },
+          "fraction": 0.25,
+          "version": "111.0.5563.110",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -129859,24 +129859,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/111.0.5563.64/releases/1678217100",
           "serving": {
             "startTime": "2023-03-07T19:25:00Z",
-            "endTime": "2023-03-21T19:33:00Z"
-          },
-          "fraction": 1,
-          "version": "111.0.5563.64",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/111.0.5563.64/releases/1678217100",
-          "serving": {
-            "startTime": "2023-03-07T19:25:00Z",
             "endTime": "2023-03-08T19:59:00Z"
           },
           "fraction": 0.1,
           "version": "111.0.5563.64",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/111.0.5563.64/releases/1678217100",
+          "serving": {
+            "startTime": "2023-03-07T19:25:00Z",
+            "endTime": "2023-03-21T19:33:00Z"
+          },
+          "fraction": 1,
+          "version": "111.0.5563.64",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -130053,10 +130053,10 @@
             "startTime": "2023-02-13T20:33:00Z",
             "endTime": "2023-02-14T17:32:00Z"
           },
-          "fraction": 1,
+          "fraction": 0.25,
           "version": "110.0.5481.96",
-          "fractionGroup": "199",
-          "pinnable": true,
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -130065,10 +130065,10 @@
             "startTime": "2023-02-13T20:33:00Z",
             "endTime": "2023-02-14T17:32:00Z"
           },
-          "fraction": 0.25,
+          "fraction": 1,
           "version": "110.0.5481.96",
-          "fractionGroup": "200",
-          "pinnable": false,
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -130111,24 +130111,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/110.0.5481.77/releases/1675797840",
           "serving": {
             "startTime": "2023-02-07T19:24:00Z",
-            "endTime": "2023-02-13T20:33:00Z"
-          },
-          "fraction": 1,
-          "version": "110.0.5481.77",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/110.0.5481.77/releases/1675797840",
-          "serving": {
-            "startTime": "2023-02-07T19:24:00Z",
             "endTime": "2023-02-08T22:27:00.372894Z"
           },
           "fraction": 0.1,
           "version": "110.0.5481.77",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/110.0.5481.77/releases/1675797840",
+          "serving": {
+            "startTime": "2023-02-07T19:24:00Z",
+            "endTime": "2023-02-13T20:33:00Z"
+          },
+          "fraction": 1,
+          "version": "110.0.5481.77",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -130495,24 +130495,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/108.0.5359.94/releases/1670010300",
           "serving": {
             "startTime": "2022-12-02T19:45:00Z",
-            "endTime": "2022-12-07T17:09:01.342247Z"
-          },
-          "fraction": 1,
-          "version": "108.0.5359.94",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/108.0.5359.94/releases/1670010300",
-          "serving": {
-            "startTime": "2022-12-02T19:45:00Z",
             "endTime": "2022-12-05T20:46:00Z"
           },
           "fraction": 0.25,
           "version": "108.0.5359.94",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/108.0.5359.94/releases/1670010300",
+          "serving": {
+            "startTime": "2022-12-02T19:45:00Z",
+            "endTime": "2022-12-07T17:09:01.342247Z"
+          },
+          "fraction": 1,
+          "version": "108.0.5359.94",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -130579,24 +130579,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/108.0.5359.71/releases/1669759260",
           "serving": {
             "startTime": "2022-11-29T22:01:00Z",
-            "endTime": "2022-11-30T19:25:00Z"
-          },
-          "fraction": 0.1,
-          "version": "108.0.5359.71",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/108.0.5359.71/releases/1669759260",
-          "serving": {
-            "startTime": "2022-11-29T22:01:00Z",
             "endTime": "2022-12-02T19:45:00Z"
           },
           "fraction": 1,
           "version": "108.0.5359.71",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/108.0.5359.71/releases/1669759260",
+          "serving": {
+            "startTime": "2022-11-29T22:01:00Z",
+            "endTime": "2022-11-30T19:25:00Z"
+          },
+          "fraction": 0.1,
+          "version": "108.0.5359.71",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -130711,24 +130711,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/107.0.5304.110/releases/1667946480",
           "serving": {
             "startTime": "2022-11-08T22:28:00Z",
-            "endTime": "2022-11-09T21:09:00Z"
-          },
-          "fraction": 0.25,
-          "version": "107.0.5304.110",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/107.0.5304.110/releases/1667946480",
-          "serving": {
-            "startTime": "2022-11-08T22:28:00Z",
             "endTime": "2022-11-24T17:44:00Z"
           },
           "fraction": 1,
           "version": "107.0.5304.110",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/107.0.5304.110/releases/1667946480",
+          "serving": {
+            "startTime": "2022-11-08T22:28:00Z",
+            "endTime": "2022-11-09T21:09:00Z"
+          },
+          "fraction": 0.25,
+          "version": "107.0.5304.110",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -130783,24 +130783,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/107.0.5304.87/releases/1666902423",
           "serving": {
             "startTime": "2022-10-27T20:27:03.490027Z",
-            "endTime": "2022-10-31T19:22:00Z"
-          },
-          "fraction": 0.25,
-          "version": "107.0.5304.87",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/107.0.5304.87/releases/1666902423",
-          "serving": {
-            "startTime": "2022-10-27T20:27:03.490027Z",
             "endTime": "2022-11-08T22:28:00Z"
           },
           "fraction": 1,
           "version": "107.0.5304.87",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/107.0.5304.87/releases/1666902423",
+          "serving": {
+            "startTime": "2022-10-27T20:27:03.490027Z",
+            "endTime": "2022-10-31T19:22:00Z"
+          },
+          "fraction": 0.25,
+          "version": "107.0.5304.87",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -130915,24 +130915,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/106.0.5249.119/releases/1665529560",
           "serving": {
             "startTime": "2022-10-11T23:06:00Z",
-            "endTime": "2022-10-12T19:59:00Z"
-          },
-          "fraction": 0.25,
-          "version": "106.0.5249.119",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/106.0.5249.119/releases/1665529560",
-          "serving": {
-            "startTime": "2022-10-11T23:06:00Z",
             "endTime": "2022-10-25T18:07:00Z"
           },
           "fraction": 1,
           "version": "106.0.5249.119",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/106.0.5249.119/releases/1665529560",
+          "serving": {
+            "startTime": "2022-10-11T23:06:00Z",
+            "endTime": "2022-10-12T19:59:00Z"
+          },
+          "fraction": 0.25,
+          "version": "106.0.5249.119",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -131095,24 +131095,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/106.0.5249.91/releases/1664554440",
           "serving": {
             "startTime": "2022-09-30T16:14:00Z",
-            "endTime": "2022-10-06T00:08:00Z"
-          },
-          "fraction": 1,
-          "version": "106.0.5249.91",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/106.0.5249.91/releases/1664554440",
-          "serving": {
-            "startTime": "2022-09-30T16:14:00Z",
             "endTime": "2022-10-03T20:53:00Z"
           },
           "fraction": 0.1,
           "version": "106.0.5249.91",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/106.0.5249.91/releases/1664554440",
+          "serving": {
+            "startTime": "2022-09-30T16:14:00Z",
+            "endTime": "2022-10-06T00:08:00Z"
+          },
+          "fraction": 1,
+          "version": "106.0.5249.91",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -131179,24 +131179,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/106.0.5249.61/releases/1664300400",
           "serving": {
             "startTime": "2022-09-27T17:40:00Z",
-            "endTime": "2022-09-28T21:10:00Z"
-          },
-          "fraction": 0.1,
-          "version": "106.0.5249.61",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/106.0.5249.61/releases/1664300400",
-          "serving": {
-            "startTime": "2022-09-27T17:40:00Z",
             "endTime": "2022-09-30T16:14:00Z"
           },
           "fraction": 1,
           "version": "106.0.5249.61",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/106.0.5249.61/releases/1664300400",
+          "serving": {
+            "startTime": "2022-09-27T17:40:00Z",
+            "endTime": "2022-09-28T21:10:00Z"
+          },
+          "fraction": 0.1,
+          "version": "106.0.5249.61",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -131311,24 +131311,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/105.0.5195.102/releases/1662137880",
           "serving": {
             "startTime": "2022-09-02T16:58:00Z",
-            "endTime": "2022-09-13T16:52:00Z"
-          },
-          "fraction": 1,
-          "version": "105.0.5195.102",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/105.0.5195.102/releases/1662137880",
-          "serving": {
-            "startTime": "2022-09-02T16:58:00Z",
             "endTime": "2022-09-06T18:43:00Z"
           },
           "fraction": 0.25,
           "version": "105.0.5195.102",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/105.0.5195.102/releases/1662137880",
+          "serving": {
+            "startTime": "2022-09-02T16:58:00Z",
+            "endTime": "2022-09-13T16:52:00Z"
+          },
+          "fraction": 1,
+          "version": "105.0.5195.102",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -131539,24 +131539,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/104.0.5112.79/releases/1659461820",
           "serving": {
             "startTime": "2022-08-02T17:37:00Z",
-            "endTime": "2022-08-03T21:33:00Z"
-          },
-          "fraction": 0.1,
-          "version": "104.0.5112.79",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/104.0.5112.79/releases/1659461820",
-          "serving": {
-            "startTime": "2022-08-02T17:37:00Z",
             "endTime": "2022-08-16T20:17:00Z"
           },
           "fraction": 1,
           "version": "104.0.5112.79",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/104.0.5112.79/releases/1659461820",
+          "serving": {
+            "startTime": "2022-08-02T17:37:00Z",
+            "endTime": "2022-08-03T21:33:00Z"
+          },
+          "fraction": 0.1,
+          "version": "104.0.5112.79",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -131611,24 +131611,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/103.0.5060.134/releases/1658260680",
           "serving": {
             "startTime": "2022-07-19T19:58:00Z",
-            "endTime": "2022-07-20T17:32:00Z"
-          },
-          "fraction": 0.25,
-          "version": "103.0.5060.134",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/103.0.5060.134/releases/1658260680",
-          "serving": {
-            "startTime": "2022-07-19T19:58:00Z",
             "endTime": "2022-08-02T17:37:00Z"
           },
           "fraction": 1,
           "version": "103.0.5060.134",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/103.0.5060.134/releases/1658260680",
+          "serving": {
+            "startTime": "2022-07-19T19:58:00Z",
+            "endTime": "2022-07-20T17:32:00Z"
+          },
+          "fraction": 0.25,
+          "version": "103.0.5060.134",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -131779,24 +131779,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/103.0.5060.53/releases/1655839560",
           "serving": {
             "startTime": "2022-06-21T19:26:00Z",
-            "endTime": "2022-07-04T16:29:00Z"
-          },
-          "fraction": 1,
-          "version": "103.0.5060.53",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/103.0.5060.53/releases/1655839560",
-          "serving": {
-            "startTime": "2022-06-21T19:26:00Z",
             "endTime": "2022-06-22T20:55:00Z"
           },
           "fraction": 0.1,
           "version": "103.0.5060.53",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/103.0.5060.53/releases/1655839560",
+          "serving": {
+            "startTime": "2022-06-21T19:26:00Z",
+            "endTime": "2022-07-04T16:29:00Z"
+          },
+          "fraction": 1,
+          "version": "103.0.5060.53",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -132019,24 +132019,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/101.0.4951.64/releases/1652207760",
           "serving": {
             "startTime": "2022-05-10T18:36:00Z",
-            "endTime": "2022-05-24T18:57:00Z"
-          },
-          "fraction": 1,
-          "version": "101.0.4951.64",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/101.0.4951.64/releases/1652207760",
-          "serving": {
-            "startTime": "2022-05-10T18:36:00Z",
             "endTime": "2022-05-11T22:16:00Z"
           },
           "fraction": 0.25,
           "version": "101.0.4951.64",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/101.0.4951.64/releases/1652207760",
+          "serving": {
+            "startTime": "2022-05-10T18:36:00Z",
+            "endTime": "2022-05-24T18:57:00Z"
+          },
+          "fraction": 1,
+          "version": "101.0.4951.64",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -132103,24 +132103,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/101.0.4951.54/releases/1651507680",
           "serving": {
             "startTime": "2022-05-02T16:08:00Z",
-            "endTime": "2022-05-10T18:36:00Z"
-          },
-          "fraction": 1,
-          "version": "101.0.4951.54",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/101.0.4951.54/releases/1651507680",
-          "serving": {
-            "startTime": "2022-05-02T16:08:00Z",
             "endTime": "2022-05-03T19:30:00Z"
           },
           "fraction": 0.1,
           "version": "101.0.4951.54",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/101.0.4951.54/releases/1651507680",
+          "serving": {
+            "startTime": "2022-05-02T16:08:00Z",
+            "endTime": "2022-05-10T18:36:00Z"
+          },
+          "fraction": 1,
+          "version": "101.0.4951.54",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -132199,24 +132199,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/100.0.4896.127/releases/1649969880",
           "serving": {
             "startTime": "2022-04-14T20:58:00Z",
-            "endTime": "2022-04-18T18:00:00Z"
-          },
-          "fraction": 0.25,
-          "version": "100.0.4896.127",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/100.0.4896.127/releases/1649969880",
-          "serving": {
-            "startTime": "2022-04-14T20:58:00Z",
             "endTime": "2022-04-26T19:51:00Z"
           },
           "fraction": 1,
           "version": "100.0.4896.127",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/100.0.4896.127/releases/1649969880",
+          "serving": {
+            "startTime": "2022-04-14T20:58:00Z",
+            "endTime": "2022-04-18T18:00:00Z"
+          },
+          "fraction": 0.25,
+          "version": "100.0.4896.127",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -132343,24 +132343,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/100.0.4896.75/releases/1649101440",
           "serving": {
             "startTime": "2022-04-04T19:44:00.453689Z",
-            "endTime": "2022-04-05T18:36:00Z"
-          },
-          "fraction": 0.25,
-          "version": "100.0.4896.75",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/100.0.4896.75/releases/1649101440",
-          "serving": {
-            "startTime": "2022-04-04T19:44:00.453689Z",
             "endTime": "2022-04-11T18:56:00Z"
           },
           "fraction": 1,
           "version": "100.0.4896.75",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/100.0.4896.75/releases/1649101440",
+          "serving": {
+            "startTime": "2022-04-04T19:44:00.453689Z",
+            "endTime": "2022-04-05T18:36:00Z"
+          },
+          "fraction": 0.25,
+          "version": "100.0.4896.75",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -132427,24 +132427,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/100.0.4896.60/releases/1648577460",
           "serving": {
             "startTime": "2022-03-29T18:11:00Z",
-            "endTime": "2022-04-04T19:44:00.453689Z"
-          },
-          "fraction": 1,
-          "version": "100.0.4896.60",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/100.0.4896.60/releases/1648577460",
-          "serving": {
-            "startTime": "2022-03-29T18:11:00Z",
             "endTime": "2022-03-30T19:07:00Z"
           },
           "fraction": 0.1,
           "version": "100.0.4896.60",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/100.0.4896.60/releases/1648577460",
+          "serving": {
+            "startTime": "2022-03-29T18:11:00Z",
+            "endTime": "2022-04-04T19:44:00.453689Z"
+          },
+          "fraction": 1,
+          "version": "100.0.4896.60",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -132511,24 +132511,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/99.0.4844.84/releases/1648232700",
           "serving": {
             "startTime": "2022-03-25T18:25:00Z",
-            "endTime": "2022-03-28T17:55:00Z"
-          },
-          "fraction": 0.25,
-          "version": "99.0.4844.84",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/99.0.4844.84/releases/1648232700",
-          "serving": {
-            "startTime": "2022-03-25T18:25:00Z",
             "endTime": "2022-03-29T18:11:00Z"
           },
           "fraction": 1,
           "version": "99.0.4844.84",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/99.0.4844.84/releases/1648232700",
+          "serving": {
+            "startTime": "2022-03-25T18:25:00Z",
+            "endTime": "2022-03-28T17:55:00Z"
+          },
+          "fraction": 0.25,
+          "version": "99.0.4844.84",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -132583,24 +132583,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/99.0.4844.83/releases/1647790620",
           "serving": {
             "startTime": "2022-03-20T15:37:00.833472Z",
-            "endTime": "2022-03-25T18:25:00Z"
-          },
-          "fraction": 1,
-          "version": "99.0.4844.83",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/99.0.4844.83/releases/1647790620",
-          "serving": {
-            "startTime": "2022-03-20T15:37:00.833472Z",
             "endTime": "2022-03-21T19:14:00Z"
           },
           "fraction": 0.25,
           "version": "99.0.4844.83",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/99.0.4844.83/releases/1647790620",
+          "serving": {
+            "startTime": "2022-03-20T15:37:00.833472Z",
+            "endTime": "2022-03-25T18:25:00Z"
+          },
+          "fraction": 1,
+          "version": "99.0.4844.83",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -139807,24 +139807,24 @@
           "name": "chrome/platforms/mac/channels/stable/versions/74.0.3729.108/releases/1556052847",
           "serving": {
             "startTime": "2019-04-23T20:54:07.695098Z",
-            "endTime": "2019-04-24T15:07:28.386780Z"
-          },
-          "fraction": 1,
-          "version": "74.0.3729.108",
-          "fractionGroup": "76",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac/channels/stable/versions/74.0.3729.108/releases/1556052847",
-          "serving": {
-            "startTime": "2019-04-23T20:54:07.695098Z",
             "endTime": "2019-04-24T15:06:18.050085Z"
           },
           "fraction": 1,
           "version": "74.0.3729.108",
           "fractionGroup": "78",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/stable/versions/74.0.3729.108/releases/1556052847",
+          "serving": {
+            "startTime": "2019-04-23T20:54:07.695098Z",
+            "endTime": "2019-04-24T15:07:28.386780Z"
+          },
+          "fraction": 1,
+          "version": "74.0.3729.108",
+          "fractionGroup": "76",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -146598,6 +146598,18 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/156.0.8078.48/releases/1792526229",
           "serving": {
             "startTime": "2026-10-20T19:57:09.680119Z",
+            "endTime": "2026-10-27T20:24:01.544588Z"
+          },
+          "fraction": 1,
+          "version": "156.0.8078.48",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/156.0.8078.48/releases/1792526229",
+          "serving": {
+            "startTime": "2026-10-20T19:57:09.680119Z",
             "endTime": "2026-10-26T19:31:13.044399Z"
           },
           "fraction": 0,
@@ -146612,18 +146624,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/156.0.8078.48/releases/1792526229",
-          "serving": {
-            "startTime": "2026-10-20T19:57:09.680119Z",
-            "endTime": "2026-10-27T20:24:01.544588Z"
-          },
-          "fraction": 1,
-          "version": "156.0.8078.48",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/156.0.8078.48/releases/1792526229",
@@ -147279,6 +147279,18 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/155.0.8059.40/releases/1791306762",
           "serving": {
             "startTime": "2026-10-06T17:12:42.415985Z",
+            "endTime": "2026-10-13T20:44:54.866579Z"
+          },
+          "fraction": 1,
+          "version": "155.0.8059.40",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/155.0.8059.40/releases/1791306762",
+          "serving": {
+            "startTime": "2026-10-06T17:12:42.415985Z",
             "endTime": "2026-10-12T21:48:15.049890Z"
           },
           "fraction": 0,
@@ -147312,18 +147324,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/155.0.8059.40/releases/1791306762",
-          "serving": {
-            "startTime": "2026-10-06T17:12:42.415985Z",
-            "endTime": "2026-10-13T20:44:54.866579Z"
-          },
-          "fraction": 1,
-          "version": "155.0.8059.40",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/154.0.8037.94/releases/1791305964",
@@ -147922,6 +147922,25 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/154.0.8037.58/releases/1790100536",
           "serving": {
             "startTime": "2026-09-22T18:08:56.148584Z",
+            "endTime": "2026-09-28T21:08:52.130689Z"
+          },
+          "fraction": 0,
+          "version": "154.0.8037.58",
+          "fractionGroup": "200",
+          "pinnable": false,
+          "rolloutData": [
+            {
+              "rolloutName": "154.0.8037.17 Rollout",
+              "tag": [
+                "rollout"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/154.0.8037.58/releases/1790100536",
+          "serving": {
+            "startTime": "2026-09-22T18:08:56.148584Z",
             "endTime": "2026-09-29T18:30:47.592727Z"
           },
           "fraction": 1,
@@ -147943,25 +147962,6 @@
           "rolloutData": [
             {
               "rolloutName": "154.0.8037.44 Rollout",
-              "tag": [
-                "rollout"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/154.0.8037.58/releases/1790100536",
-          "serving": {
-            "startTime": "2026-09-22T18:08:56.148584Z",
-            "endTime": "2026-09-28T21:08:52.130689Z"
-          },
-          "fraction": 0,
-          "version": "154.0.8037.58",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": [
-            {
-              "rolloutName": "154.0.8037.17 Rollout",
               "tag": [
                 "rollout"
               ]
@@ -148315,6 +148315,18 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/153.0.8010.48/releases/1789502470",
           "serving": {
             "startTime": "2026-09-15T20:01:10.668824Z",
+            "endTime": "2026-09-17T18:50:18.598134Z"
+          },
+          "fraction": 1,
+          "version": "153.0.8010.48",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/153.0.8010.48/releases/1789502470",
+          "serving": {
+            "startTime": "2026-09-15T20:01:10.668824Z",
             "endTime": "2026-09-17T18:34:56.383569Z"
           },
           "fraction": 0,
@@ -148329,18 +148341,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/153.0.8010.48/releases/1789502470",
-          "serving": {
-            "startTime": "2026-09-15T20:01:10.668824Z",
-            "endTime": "2026-09-17T18:50:18.598134Z"
-          },
-          "fraction": 1,
-          "version": "153.0.8010.48",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/152.0.7977.83/releases/1789496090",
@@ -149788,7 +149788,7 @@
           "pinnable": false,
           "rolloutData": [
             {
-              "rolloutName": "151.0.7922.71 Rollout",
+              "rolloutName": "151.0.7922.34 Rollout",
               "tag": [
                 "rollout"
               ]
@@ -149838,7 +149838,7 @@
           "pinnable": false,
           "rolloutData": [
             {
-              "rolloutName": "151.0.7922.34 Rollout",
+              "rolloutName": "151.0.7922.71 Rollout",
               "tag": [
                 "rollout"
               ]
@@ -150728,18 +150728,6 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/150.0.7871.115/releases/1783549687",
           "serving": {
             "startTime": "2026-07-08T22:28:07.594641Z",
-            "endTime": "2026-07-14T16:22:11.487900Z"
-          },
-          "fraction": 1,
-          "version": "150.0.7871.115",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/150.0.7871.115/releases/1783549687",
-          "serving": {
-            "startTime": "2026-07-08T22:28:07.594641Z",
             "endTime": "2026-07-13T20:35:33.922028Z"
           },
           "fraction": 0.005,
@@ -150754,6 +150742,18 @@
               ]
             }
           ]
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/150.0.7871.115/releases/1783549687",
+          "serving": {
+            "startTime": "2026-07-08T22:28:07.594641Z",
+            "endTime": "2026-07-14T16:22:11.487900Z"
+          },
+          "fraction": 1,
+          "version": "150.0.7871.115",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/149.0.7827.201/releases/1783548255",
@@ -150861,6 +150861,18 @@
             "startTime": "2026-07-07T17:38:38.916234Z",
             "endTime": "2026-07-08T22:28:07.594641Z"
           },
+          "fraction": 1,
+          "version": "150.0.7871.101",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/150.0.7871.101/releases/1783445918",
+          "serving": {
+            "startTime": "2026-07-07T17:38:38.916234Z",
+            "endTime": "2026-07-08T22:28:07.594641Z"
+          },
           "fraction": 0.005,
           "version": "150.0.7871.101",
           "fractionGroup": "200",
@@ -150873,18 +150885,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/150.0.7871.101/releases/1783445918",
-          "serving": {
-            "startTime": "2026-07-07T17:38:38.916234Z",
-            "endTime": "2026-07-08T22:28:07.594641Z"
-          },
-          "fraction": 1,
-          "version": "150.0.7871.101",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/150.0.7871.49/releases/1783445918",
@@ -152780,6 +152780,18 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/147.0.7727.56/releases/1775597055",
           "serving": {
             "startTime": "2026-04-07T21:24:15.627576Z",
+            "endTime": "2026-04-15T17:40:58.072656Z"
+          },
+          "fraction": 1,
+          "version": "147.0.7727.56",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/147.0.7727.56/releases/1775597055",
+          "serving": {
+            "startTime": "2026-04-07T21:24:15.627576Z",
             "endTime": "2026-04-13T20:28:00.747178Z"
           },
           "fraction": 0.00495,
@@ -152813,18 +152825,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/147.0.7727.56/releases/1775597055",
-          "serving": {
-            "startTime": "2026-04-07T21:24:15.627576Z",
-            "endTime": "2026-04-15T17:40:58.072656Z"
-          },
-          "fraction": 1,
-          "version": "147.0.7727.56",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/146.0.7680.178/releases/1775155503",
@@ -153302,6 +153302,25 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/146.0.7680.80/releases/1773450536",
           "serving": {
             "startTime": "2026-03-14T01:08:56.905704Z",
+            "endTime": "2026-03-16T22:28:45.572926Z"
+          },
+          "fraction": 0.0627264,
+          "version": "146.0.7680.80",
+          "fractionGroup": "200",
+          "pinnable": false,
+          "rolloutData": [
+            {
+              "rolloutName": "146.0.7680.80 Rollout",
+              "tag": [
+                "rollout"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/146.0.7680.80/releases/1773450536",
+          "serving": {
+            "startTime": "2026-03-14T01:08:56.905704Z",
             "endTime": "2026-03-18T16:58:24.805604Z"
           },
           "fraction": 1,
@@ -153333,34 +153352,15 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/146.0.7680.80/releases/1773450536",
           "serving": {
             "startTime": "2026-03-14T01:08:56.905704Z",
-            "endTime": "2026-03-16T22:28:45.572926Z"
-          },
-          "fraction": 0.0627264,
-          "version": "146.0.7680.80",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": [
-            {
-              "rolloutName": "146.0.7680.80 Rollout",
-              "tag": [
-                "rollout"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/146.0.7680.80/releases/1773450536",
-          "serving": {
-            "startTime": "2026-03-14T01:08:56.905704Z",
             "endTime": "2026-03-17T18:59:20.120250Z"
           },
-          "fraction": 0.00495,
+          "fraction": 0.005,
           "version": "146.0.7680.80",
           "fractionGroup": "200",
           "pinnable": false,
           "rolloutData": [
             {
-              "rolloutName": "146.0.7680.65 Rollout",
+              "rolloutName": "146.0.7680.31 Rollout",
               "tag": [
                 "rollout"
               ]
@@ -153392,13 +153392,13 @@
             "startTime": "2026-03-14T01:08:56.905704Z",
             "endTime": "2026-03-17T18:59:20.120250Z"
           },
-          "fraction": 0.005,
+          "fraction": 0.00495,
           "version": "146.0.7680.80",
           "fractionGroup": "200",
           "pinnable": false,
           "rolloutData": [
             {
-              "rolloutName": "146.0.7680.31 Rollout",
+              "rolloutName": "146.0.7680.65 Rollout",
               "tag": [
                 "rollout"
               ]
@@ -153461,6 +153461,18 @@
             "startTime": "2026-03-12T21:08:49.469367Z",
             "endTime": "2026-03-14T01:08:56.905704Z"
           },
+          "fraction": 1,
+          "version": "146.0.7680.76",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/146.0.7680.76/releases/1773349729",
+          "serving": {
+            "startTime": "2026-03-12T21:08:49.469367Z",
+            "endTime": "2026-03-14T01:08:56.905704Z"
+          },
           "fraction": 0.005,
           "version": "146.0.7680.76",
           "fractionGroup": "200",
@@ -153473,18 +153485,6 @@
               ]
             }
           ]
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/146.0.7680.76/releases/1773349729",
-          "serving": {
-            "startTime": "2026-03-12T21:08:49.469367Z",
-            "endTime": "2026-03-14T01:08:56.905704Z"
-          },
-          "fraction": 1,
-          "version": "146.0.7680.76",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/146.0.7680.76/releases/1773349729",
@@ -154083,25 +154083,6 @@
             "startTime": "2026-02-13T18:20:49.240282Z",
             "endTime": "2026-02-18T20:43:26.690736Z"
           },
-          "fraction": 0.005,
-          "version": "145.0.7632.76",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": [
-            {
-              "rolloutName": "145.0.7632.26 Rollout",
-              "tag": [
-                "rollout"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/145.0.7632.76/releases/1771006849",
-          "serving": {
-            "startTime": "2026-02-13T18:20:49.240282Z",
-            "endTime": "2026-02-18T20:43:26.690736Z"
-          },
           "fraction": 0.099,
           "version": "145.0.7632.76",
           "fractionGroup": "200",
@@ -154126,6 +154107,25 @@
           "fractionGroup": "199",
           "pinnable": true,
           "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/145.0.7632.76/releases/1771006849",
+          "serving": {
+            "startTime": "2026-02-13T18:20:49.240282Z",
+            "endTime": "2026-02-18T20:43:26.690736Z"
+          },
+          "fraction": 0.005,
+          "version": "145.0.7632.76",
+          "fractionGroup": "200",
+          "pinnable": false,
+          "rolloutData": [
+            {
+              "rolloutName": "145.0.7632.26 Rollout",
+              "tag": [
+                "rollout"
+              ]
+            }
+          ]
         },
         {
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/145.0.7632.68/releases/1770926100",
@@ -155488,18 +155488,6 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/142.0.7444.135/releases/1762372701",
           "serving": {
             "startTime": "2025-11-05T19:58:21.565054Z",
-            "endTime": "2025-11-11T17:25:00Z"
-          },
-          "fraction": 1,
-          "version": "142.0.7444.135",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/142.0.7444.135/releases/1762372701",
-          "serving": {
-            "startTime": "2025-11-05T19:58:21.565054Z",
             "endTime": "2025-11-10T21:31:31.265378Z"
           },
           "fraction": 0.25,
@@ -155514,6 +155502,18 @@
               ]
             }
           ]
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/142.0.7444.135/releases/1762372701",
+          "serving": {
+            "startTime": "2025-11-05T19:58:21.565054Z",
+            "endTime": "2025-11-11T17:25:00Z"
+          },
+          "fraction": 1,
+          "version": "142.0.7444.135",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/142.0.7444.60/releases/1762372701",
@@ -156516,18 +156516,6 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/140.0.7339.133/releases/1757451197",
           "serving": {
             "startTime": "2025-09-09T20:53:17.150848Z",
-            "endTime": "2025-09-17T23:11:41.686727Z"
-          },
-          "fraction": 1,
-          "version": "140.0.7339.133",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/140.0.7339.133/releases/1757451197",
-          "serving": {
-            "startTime": "2025-09-09T20:53:17.150848Z",
             "endTime": "2025-09-11T19:45:58.591699Z"
           },
           "fraction": 0.2475,
@@ -156561,6 +156549,18 @@
               ]
             }
           ]
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/140.0.7339.133/releases/1757451197",
+          "serving": {
+            "startTime": "2025-09-09T20:53:17.150848Z",
+            "endTime": "2025-09-17T23:11:41.686727Z"
+          },
+          "fraction": 1,
+          "version": "140.0.7339.133",
+          "fractionGroup": "199",
+          "pinnable": true,
+          "rolloutData": []
         },
         {
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/140.0.7339.82/releases/1757451197",
@@ -157472,6 +157472,18 @@
             "startTime": "2025-06-30T20:47:47.730325Z",
             "endTime": "2025-07-07T18:35:22.296680Z"
           },
+          "fraction": 0.2475,
+          "version": "138.0.7204.93",
+          "fractionGroup": "200",
+          "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/138.0.7204.93/releases/1751316467",
+          "serving": {
+            "startTime": "2025-06-30T20:47:47.730325Z",
+            "endTime": "2025-07-07T18:35:22.296680Z"
+          },
           "fraction": 0.005,
           "version": "138.0.7204.93",
           "fractionGroup": "200",
@@ -157488,18 +157500,6 @@
           "version": "138.0.7204.93",
           "fractionGroup": "199",
           "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/138.0.7204.93/releases/1751316467",
-          "serving": {
-            "startTime": "2025-06-30T20:47:47.730325Z",
-            "endTime": "2025-07-07T18:35:22.296680Z"
-          },
-          "fraction": 0.2475,
-          "version": "138.0.7204.93",
-          "fractionGroup": "200",
-          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -157580,10 +157580,10 @@
             "startTime": "2025-06-24T18:00:47.440029Z",
             "endTime": "2025-06-30T20:47:47.730325Z"
           },
-          "fraction": 1,
+          "fraction": 0.005,
           "version": "138.0.7204.50",
-          "fractionGroup": "199",
-          "pinnable": true,
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -157592,10 +157592,10 @@
             "startTime": "2025-06-24T18:00:47.440029Z",
             "endTime": "2025-06-30T20:47:47.730325Z"
           },
-          "fraction": 0.005,
+          "fraction": 1,
           "version": "138.0.7204.50",
-          "fractionGroup": "200",
-          "pinnable": false,
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -163220,7 +163220,7 @@
             "startTime": "2024-05-07T17:59:28.874818Z",
             "endTime": "2024-05-08T17:59:36.056347Z"
           },
-          "fraction": 0.5,
+          "fraction": 0.25,
           "version": "124.0.6367.119",
           "fractionGroup": "200",
           "pinnable": false,
@@ -163232,7 +163232,7 @@
             "startTime": "2024-05-07T17:59:28.874818Z",
             "endTime": "2024-05-08T17:59:36.056347Z"
           },
-          "fraction": 0.25,
+          "fraction": 0.5,
           "version": "124.0.6367.119",
           "fractionGroup": "200",
           "pinnable": false,
@@ -163986,24 +163986,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/123.0.6312.87/releases/1711475441",
           "serving": {
             "startTime": "2024-03-26T17:50:41.511236Z",
-            "endTime": "2024-04-02T20:11:05.660449Z"
-          },
-          "fraction": 1,
-          "version": "123.0.6312.87",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/123.0.6312.87/releases/1711475441",
-          "serving": {
-            "startTime": "2024-03-26T17:50:41.511236Z",
             "endTime": "2024-03-27T19:53:02.252180Z"
           },
           "fraction": 0.25,
           "version": "123.0.6312.87",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/123.0.6312.87/releases/1711475441",
+          "serving": {
+            "startTime": "2024-03-26T17:50:41.511236Z",
+            "endTime": "2024-04-02T20:11:05.660449Z"
+          },
+          "fraction": 1,
+          "version": "123.0.6312.87",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -164118,24 +164118,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/123.0.6312.59/releases/1710880853",
           "serving": {
             "startTime": "2024-03-19T20:40:53.099239Z",
-            "endTime": "2024-03-26T17:50:41.511236Z"
-          },
-          "fraction": 1,
-          "version": "123.0.6312.59",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/123.0.6312.59/releases/1710880853",
-          "serving": {
-            "startTime": "2024-03-19T20:40:53.099239Z",
             "endTime": "2024-03-20T22:22:07.213592Z"
           },
           "fraction": 0.1,
           "version": "123.0.6312.59",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/123.0.6312.59/releases/1710880853",
+          "serving": {
+            "startTime": "2024-03-19T20:40:53.099239Z",
+            "endTime": "2024-03-26T17:50:41.511236Z"
+          },
+          "fraction": 1,
+          "version": "123.0.6312.59",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -164334,24 +164334,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/122.0.6261.112/releases/1709672912",
           "serving": {
             "startTime": "2024-03-05T21:08:32.509279Z",
-            "endTime": "2024-03-12T21:32:08.413089Z"
-          },
-          "fraction": 1,
-          "version": "122.0.6261.112",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/122.0.6261.112/releases/1709672912",
-          "serving": {
-            "startTime": "2024-03-05T21:08:32.509279Z",
             "endTime": "2024-03-06T20:51:21.459556Z"
           },
           "fraction": 0.25,
           "version": "122.0.6261.112",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/122.0.6261.112/releases/1709672912",
+          "serving": {
+            "startTime": "2024-03-05T21:08:32.509279Z",
+            "endTime": "2024-03-12T21:32:08.413089Z"
+          },
+          "fraction": 1,
+          "version": "122.0.6261.112",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -164418,24 +164418,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/122.0.6261.94/releases/1709060373",
           "serving": {
             "startTime": "2024-02-27T18:59:33.589530Z",
-            "endTime": "2024-03-05T21:08:32.509279Z"
-          },
-          "fraction": 1,
-          "version": "122.0.6261.94",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/122.0.6261.94/releases/1709060373",
-          "serving": {
-            "startTime": "2024-02-27T18:59:33.589530Z",
             "endTime": "2024-02-28T21:49:25.949536Z"
           },
           "fraction": 0.25,
           "version": "122.0.6261.94",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/122.0.6261.94/releases/1709060373",
+          "serving": {
+            "startTime": "2024-02-27T18:59:33.589530Z",
+            "endTime": "2024-03-05T21:08:32.509279Z"
+          },
+          "fraction": 1,
+          "version": "122.0.6261.94",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -164466,24 +164466,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/122.0.6261.69/releases/1708635277",
           "serving": {
             "startTime": "2024-02-22T20:54:37.294626Z",
-            "endTime": "2024-02-26T21:11:00Z"
-          },
-          "fraction": 0.5,
-          "version": "122.0.6261.69",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/122.0.6261.69/releases/1708635277",
-          "serving": {
-            "startTime": "2024-02-22T20:54:37.294626Z",
             "endTime": "2024-02-27T18:59:33.589530Z"
           },
           "fraction": 1,
           "version": "122.0.6261.69",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/122.0.6261.69/releases/1708635277",
+          "serving": {
+            "startTime": "2024-02-22T20:54:37.294626Z",
+            "endTime": "2024-02-26T21:11:00Z"
+          },
+          "fraction": 0.5,
+          "version": "122.0.6261.69",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -164718,24 +164718,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/121.0.6167.160/releases/1707252576",
           "serving": {
             "startTime": "2024-02-06T20:49:36.241100Z",
-            "endTime": "2024-02-07T20:23:31.566640Z"
-          },
-          "fraction": 0.25,
-          "version": "121.0.6167.160",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/121.0.6167.160/releases/1707252576",
-          "serving": {
-            "startTime": "2024-02-06T20:49:36.241100Z",
             "endTime": "2024-02-13T19:04:52.073340Z"
           },
           "fraction": 1,
           "version": "121.0.6167.160",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/121.0.6167.160/releases/1707252576",
+          "serving": {
+            "startTime": "2024-02-06T20:49:36.241100Z",
+            "endTime": "2024-02-07T20:23:31.566640Z"
+          },
+          "fraction": 0.25,
+          "version": "121.0.6167.160",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -164778,24 +164778,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/121.0.6167.139/releases/1706638912",
           "serving": {
             "startTime": "2024-01-30T18:21:52.905498Z",
-            "endTime": "2024-01-31T19:17:54.605236Z"
-          },
-          "fraction": 0.25,
-          "version": "121.0.6167.139",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/121.0.6167.139/releases/1706638912",
-          "serving": {
-            "startTime": "2024-01-30T18:21:52.905498Z",
             "endTime": "2024-02-06T20:49:36.241100Z"
           },
           "fraction": 1,
           "version": "121.0.6167.139",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/121.0.6167.139/releases/1706638912",
+          "serving": {
+            "startTime": "2024-01-30T18:21:52.905498Z",
+            "endTime": "2024-01-31T19:17:54.605236Z"
+          },
+          "fraction": 0.25,
+          "version": "121.0.6167.139",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -165222,24 +165222,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/120.0.6099.129/releases/1703095380",
           "serving": {
             "startTime": "2023-12-20T18:03:00Z",
-            "endTime": "2024-01-03T19:05:08.244989Z"
-          },
-          "fraction": 1,
-          "version": "120.0.6099.129",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/120.0.6099.129/releases/1703095380",
-          "serving": {
-            "startTime": "2023-12-20T18:03:00Z",
             "endTime": "2023-12-21T19:21:11.184061Z"
           },
           "fraction": 0.25,
           "version": "120.0.6099.129",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/120.0.6099.129/releases/1703095380",
+          "serving": {
+            "startTime": "2023-12-20T18:03:00Z",
+            "endTime": "2024-01-03T19:05:08.244989Z"
+          },
+          "fraction": 1,
+          "version": "120.0.6099.129",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -165594,24 +165594,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/119.0.6045.159/releases/1699989603",
           "serving": {
             "startTime": "2023-11-14T19:20:03.491954Z",
-            "endTime": "2023-11-15T19:14:26.013410Z"
-          },
-          "fraction": 0.25,
-          "version": "119.0.6045.159",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/119.0.6045.159/releases/1699989603",
-          "serving": {
-            "startTime": "2023-11-14T19:20:03.491954Z",
             "endTime": "2023-11-28T19:29:04.302170Z"
           },
           "fraction": 1,
           "version": "119.0.6045.159",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/119.0.6045.159/releases/1699989603",
+          "serving": {
+            "startTime": "2023-11-14T19:20:03.491954Z",
+            "endTime": "2023-11-15T19:14:26.013410Z"
+          },
+          "fraction": 0.25,
+          "version": "119.0.6045.159",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -165966,24 +165966,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/118.0.5993.88/releases/1697578773",
           "serving": {
             "startTime": "2023-10-17T21:39:33.079111Z",
-            "endTime": "2023-10-18T19:04:14.261353Z"
-          },
-          "fraction": 0.25,
-          "version": "118.0.5993.88",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/118.0.5993.88/releases/1697578773",
-          "serving": {
-            "startTime": "2023-10-17T21:39:33.079111Z",
             "endTime": "2023-10-19T18:13:01.010666Z"
           },
           "fraction": 1,
           "version": "118.0.5993.88",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/118.0.5993.88/releases/1697578773",
+          "serving": {
+            "startTime": "2023-10-17T21:39:33.079111Z",
+            "endTime": "2023-10-18T19:04:14.261353Z"
+          },
+          "fraction": 0.25,
+          "version": "118.0.5993.88",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -166242,24 +166242,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/117.0.5938.132/releases/1695846420",
           "serving": {
             "startTime": "2023-09-27T20:27:00Z",
-            "endTime": "2023-09-28T18:19:00Z"
-          },
-          "fraction": 0.25,
-          "version": "117.0.5938.132",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/117.0.5938.132/releases/1695846420",
-          "serving": {
-            "startTime": "2023-09-27T20:27:00Z",
             "endTime": "2023-10-03T18:07:38.854039Z"
           },
           "fraction": 1,
           "version": "117.0.5938.132",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/117.0.5938.132/releases/1695846420",
+          "serving": {
+            "startTime": "2023-09-27T20:27:00Z",
+            "endTime": "2023-09-28T18:19:00Z"
+          },
+          "fraction": 0.25,
+          "version": "117.0.5938.132",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -166326,24 +166326,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/117.0.5938.92/releases/1695320400",
           "serving": {
             "startTime": "2023-09-21T18:20:00Z",
-            "endTime": "2023-09-25T18:04:00Z"
-          },
-          "fraction": 0.25,
-          "version": "117.0.5938.92",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/117.0.5938.92/releases/1695320400",
-          "serving": {
-            "startTime": "2023-09-21T18:20:00Z",
             "endTime": "2023-09-27T20:27:00Z"
           },
           "fraction": 1,
           "version": "117.0.5938.92",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/117.0.5938.92/releases/1695320400",
+          "serving": {
+            "startTime": "2023-09-21T18:20:00Z",
+            "endTime": "2023-09-25T18:04:00Z"
+          },
+          "fraction": 0.25,
+          "version": "117.0.5938.92",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -166590,24 +166590,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/116.0.5845.187/releases/1694454420",
           "serving": {
             "startTime": "2023-09-11T17:47:00Z",
-            "endTime": "2023-09-12T20:29:00Z"
-          },
-          "fraction": 1,
-          "version": "116.0.5845.187",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/116.0.5845.187/releases/1694454420",
-          "serving": {
-            "startTime": "2023-09-11T17:47:00Z",
             "endTime": "2023-09-11T23:57:00Z"
           },
           "fraction": 0.249375,
           "version": "116.0.5845.187",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/116.0.5845.187/releases/1694454420",
+          "serving": {
+            "startTime": "2023-09-11T17:47:00Z",
+            "endTime": "2023-09-12T20:29:00Z"
+          },
+          "fraction": 1,
+          "version": "116.0.5845.187",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -166674,24 +166674,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/116.0.5845.179/releases/1693934220",
           "serving": {
             "startTime": "2023-09-05T17:17:00Z",
-            "endTime": "2023-09-06T20:40:00Z"
-          },
-          "fraction": 0.25,
-          "version": "116.0.5845.179",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/116.0.5845.179/releases/1693934220",
-          "serving": {
-            "startTime": "2023-09-05T17:17:00Z",
             "endTime": "2023-09-11T17:47:00Z"
           },
           "fraction": 1,
           "version": "116.0.5845.179",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/116.0.5845.179/releases/1693934220",
+          "serving": {
+            "startTime": "2023-09-05T17:17:00Z",
+            "endTime": "2023-09-06T20:40:00Z"
+          },
+          "fraction": 0.25,
+          "version": "116.0.5845.179",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -166914,24 +166914,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/116.0.5845.96/releases/1692116100",
           "serving": {
             "startTime": "2023-08-15T16:15:00Z",
-            "endTime": "2023-08-22T21:58:00Z"
-          },
-          "fraction": 1,
-          "version": "116.0.5845.96",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/116.0.5845.96/releases/1692116100",
-          "serving": {
-            "startTime": "2023-08-15T16:15:00Z",
             "endTime": "2023-08-16T20:06:00Z"
           },
           "fraction": 0.1,
           "version": "116.0.5845.96",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/116.0.5845.96/releases/1692116100",
+          "serving": {
+            "startTime": "2023-08-15T16:15:00Z",
+            "endTime": "2023-08-22T21:58:00Z"
+          },
+          "fraction": 1,
+          "version": "116.0.5845.96",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -167022,24 +167022,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/115.0.5790.170/releases/1690997220",
           "serving": {
             "startTime": "2023-08-02T17:27:00Z",
-            "endTime": "2023-08-15T16:15:00Z"
-          },
-          "fraction": 1,
-          "version": "115.0.5790.170",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/115.0.5790.170/releases/1690997220",
-          "serving": {
-            "startTime": "2023-08-02T17:27:00Z",
             "endTime": "2023-08-03T18:31:00Z"
           },
           "fraction": 0.25,
           "version": "115.0.5790.170",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/115.0.5790.170/releases/1690997220",
+          "serving": {
+            "startTime": "2023-08-02T17:27:00Z",
+            "endTime": "2023-08-15T16:15:00Z"
+          },
+          "fraction": 1,
+          "version": "115.0.5790.170",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -167226,24 +167226,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/115.0.5790.98/releases/1689706080",
           "serving": {
             "startTime": "2023-07-18T18:48:00Z",
-            "endTime": "2023-07-19T20:01:00Z"
-          },
-          "fraction": 0.1,
-          "version": "115.0.5790.98",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/115.0.5790.98/releases/1689706080",
-          "serving": {
-            "startTime": "2023-07-18T18:48:00Z",
             "endTime": "2023-07-21T03:34:00Z"
           },
           "fraction": 1,
           "version": "115.0.5790.98",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/115.0.5790.98/releases/1689706080",
+          "serving": {
+            "startTime": "2023-07-18T18:48:00Z",
+            "endTime": "2023-07-19T20:01:00Z"
+          },
+          "fraction": 0.1,
+          "version": "115.0.5790.98",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -167334,24 +167334,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/114.0.5735.198/releases/1687810620",
           "serving": {
             "startTime": "2023-06-26T20:17:00Z",
-            "endTime": "2023-07-18T18:48:00Z"
-          },
-          "fraction": 1,
-          "version": "114.0.5735.198",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/114.0.5735.198/releases/1687810620",
-          "serving": {
-            "startTime": "2023-06-26T20:17:00Z",
             "endTime": "2023-06-27T20:47:00Z"
           },
           "fraction": 0.25,
           "version": "114.0.5735.198",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/114.0.5735.198/releases/1687810620",
+          "serving": {
+            "startTime": "2023-06-26T20:17:00Z",
+            "endTime": "2023-07-18T18:48:00Z"
+          },
+          "fraction": 1,
+          "version": "114.0.5735.198",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -167622,24 +167622,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/113.0.5672.126/releases/1684260600",
           "serving": {
             "startTime": "2023-05-16T18:10:00Z",
-            "endTime": "2023-05-17T19:57:00Z"
-          },
-          "fraction": 0.25,
-          "version": "113.0.5672.126",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/113.0.5672.126/releases/1684260600",
-          "serving": {
-            "startTime": "2023-05-16T18:10:00Z",
             "endTime": "2023-05-30T20:05:00Z"
           },
           "fraction": 1,
           "version": "113.0.5672.126",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/113.0.5672.126/releases/1684260600",
+          "serving": {
+            "startTime": "2023-05-16T18:10:00Z",
+            "endTime": "2023-05-17T19:57:00Z"
+          },
+          "fraction": 0.25,
+          "version": "113.0.5672.126",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -167850,24 +167850,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/112.0.5615.137/releases/1681857240",
           "serving": {
             "startTime": "2023-04-18T22:34:00Z",
-            "endTime": "2023-04-19T19:48:00Z"
-          },
-          "fraction": 0.25,
-          "version": "112.0.5615.137",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/112.0.5615.137/releases/1681857240",
-          "serving": {
-            "startTime": "2023-04-18T22:34:00Z",
             "endTime": "2023-05-02T19:45:00Z"
           },
           "fraction": 1,
           "version": "112.0.5615.137",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/112.0.5615.137/releases/1681857240",
+          "serving": {
+            "startTime": "2023-04-18T22:34:00Z",
+            "endTime": "2023-04-19T19:48:00Z"
+          },
+          "fraction": 0.25,
+          "version": "112.0.5615.137",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -168018,24 +168018,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/112.0.5615.49/releases/1680641040",
           "serving": {
             "startTime": "2023-04-04T20:44:00Z",
-            "endTime": "2023-04-14T16:52:00Z"
-          },
-          "fraction": 1,
-          "version": "112.0.5615.49",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/112.0.5615.49/releases/1680641040",
-          "serving": {
-            "startTime": "2023-04-04T20:44:00Z",
             "endTime": "2023-04-05T20:50:00Z"
           },
           "fraction": 0.1,
           "version": "112.0.5615.49",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/112.0.5615.49/releases/1680641040",
+          "serving": {
+            "startTime": "2023-04-04T20:44:00Z",
+            "endTime": "2023-04-14T16:52:00Z"
+          },
+          "fraction": 1,
+          "version": "112.0.5615.49",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -168174,24 +168174,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/111.0.5563.110/releases/1679427180",
           "serving": {
             "startTime": "2023-03-21T19:33:00Z",
-            "endTime": "2023-03-22T19:42:00Z"
-          },
-          "fraction": 0.25,
-          "version": "111.0.5563.110",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/111.0.5563.110/releases/1679427180",
-          "serving": {
-            "startTime": "2023-03-21T19:33:00Z",
             "endTime": "2023-03-27T17:33:00Z"
           },
           "fraction": 1,
           "version": "111.0.5563.110",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/111.0.5563.110/releases/1679427180",
+          "serving": {
+            "startTime": "2023-03-21T19:33:00Z",
+            "endTime": "2023-03-22T19:42:00Z"
+          },
+          "fraction": 0.25,
+          "version": "111.0.5563.110",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -168282,24 +168282,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/111.0.5563.64/releases/1678217100",
           "serving": {
             "startTime": "2023-03-07T19:25:00Z",
-            "endTime": "2023-03-21T19:33:00Z"
-          },
-          "fraction": 1,
-          "version": "111.0.5563.64",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/111.0.5563.64/releases/1678217100",
-          "serving": {
-            "startTime": "2023-03-07T19:25:00Z",
             "endTime": "2023-03-08T19:59:00Z"
           },
           "fraction": 0.1,
           "version": "111.0.5563.64",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/111.0.5563.64/releases/1678217100",
+          "serving": {
+            "startTime": "2023-03-07T19:25:00Z",
+            "endTime": "2023-03-21T19:33:00Z"
+          },
+          "fraction": 1,
+          "version": "111.0.5563.64",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -168476,10 +168476,10 @@
             "startTime": "2023-02-13T20:33:00Z",
             "endTime": "2023-02-14T17:32:00Z"
           },
-          "fraction": 1,
+          "fraction": 0.25,
           "version": "110.0.5481.96",
-          "fractionGroup": "199",
-          "pinnable": true,
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -168488,10 +168488,10 @@
             "startTime": "2023-02-13T20:33:00Z",
             "endTime": "2023-02-14T17:32:00Z"
           },
-          "fraction": 0.25,
+          "fraction": 1,
           "version": "110.0.5481.96",
-          "fractionGroup": "200",
-          "pinnable": false,
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -168534,24 +168534,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/110.0.5481.77/releases/1675797840",
           "serving": {
             "startTime": "2023-02-07T19:24:00Z",
-            "endTime": "2023-02-13T20:33:00Z"
-          },
-          "fraction": 1,
-          "version": "110.0.5481.77",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/110.0.5481.77/releases/1675797840",
-          "serving": {
-            "startTime": "2023-02-07T19:24:00Z",
             "endTime": "2023-02-08T22:27:00.372894Z"
           },
           "fraction": 0.1,
           "version": "110.0.5481.77",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/110.0.5481.77/releases/1675797840",
+          "serving": {
+            "startTime": "2023-02-07T19:24:00Z",
+            "endTime": "2023-02-13T20:33:00Z"
+          },
+          "fraction": 1,
+          "version": "110.0.5481.77",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -168918,24 +168918,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/108.0.5359.94/releases/1670010300",
           "serving": {
             "startTime": "2022-12-02T19:45:00Z",
-            "endTime": "2022-12-07T17:09:01.342247Z"
-          },
-          "fraction": 1,
-          "version": "108.0.5359.94",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/108.0.5359.94/releases/1670010300",
-          "serving": {
-            "startTime": "2022-12-02T19:45:00Z",
             "endTime": "2022-12-05T20:46:00Z"
           },
           "fraction": 0.25,
           "version": "108.0.5359.94",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/108.0.5359.94/releases/1670010300",
+          "serving": {
+            "startTime": "2022-12-02T19:45:00Z",
+            "endTime": "2022-12-07T17:09:01.342247Z"
+          },
+          "fraction": 1,
+          "version": "108.0.5359.94",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -169002,24 +169002,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/108.0.5359.71/releases/1669759260",
           "serving": {
             "startTime": "2022-11-29T22:01:00Z",
-            "endTime": "2022-11-30T19:25:00Z"
-          },
-          "fraction": 0.1,
-          "version": "108.0.5359.71",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/108.0.5359.71/releases/1669759260",
-          "serving": {
-            "startTime": "2022-11-29T22:01:00Z",
             "endTime": "2022-12-02T19:45:00Z"
           },
           "fraction": 1,
           "version": "108.0.5359.71",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/108.0.5359.71/releases/1669759260",
+          "serving": {
+            "startTime": "2022-11-29T22:01:00Z",
+            "endTime": "2022-11-30T19:25:00Z"
+          },
+          "fraction": 0.1,
+          "version": "108.0.5359.71",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -169134,24 +169134,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/107.0.5304.110/releases/1667946480",
           "serving": {
             "startTime": "2022-11-08T22:28:00Z",
-            "endTime": "2022-11-09T21:09:00Z"
-          },
-          "fraction": 0.25,
-          "version": "107.0.5304.110",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/107.0.5304.110/releases/1667946480",
-          "serving": {
-            "startTime": "2022-11-08T22:28:00Z",
             "endTime": "2022-11-24T17:44:00Z"
           },
           "fraction": 1,
           "version": "107.0.5304.110",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/107.0.5304.110/releases/1667946480",
+          "serving": {
+            "startTime": "2022-11-08T22:28:00Z",
+            "endTime": "2022-11-09T21:09:00Z"
+          },
+          "fraction": 0.25,
+          "version": "107.0.5304.110",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -169206,24 +169206,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/107.0.5304.87/releases/1666902423",
           "serving": {
             "startTime": "2022-10-27T20:27:03.490027Z",
-            "endTime": "2022-10-31T19:22:00Z"
-          },
-          "fraction": 0.25,
-          "version": "107.0.5304.87",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/107.0.5304.87/releases/1666902423",
-          "serving": {
-            "startTime": "2022-10-27T20:27:03.490027Z",
             "endTime": "2022-11-08T22:28:00Z"
           },
           "fraction": 1,
           "version": "107.0.5304.87",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/107.0.5304.87/releases/1666902423",
+          "serving": {
+            "startTime": "2022-10-27T20:27:03.490027Z",
+            "endTime": "2022-10-31T19:22:00Z"
+          },
+          "fraction": 0.25,
+          "version": "107.0.5304.87",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -169338,24 +169338,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/106.0.5249.119/releases/1665529560",
           "serving": {
             "startTime": "2022-10-11T23:06:00Z",
-            "endTime": "2022-10-12T19:59:00Z"
-          },
-          "fraction": 0.25,
-          "version": "106.0.5249.119",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/106.0.5249.119/releases/1665529560",
-          "serving": {
-            "startTime": "2022-10-11T23:06:00Z",
             "endTime": "2022-10-25T18:07:00Z"
           },
           "fraction": 1,
           "version": "106.0.5249.119",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/106.0.5249.119/releases/1665529560",
+          "serving": {
+            "startTime": "2022-10-11T23:06:00Z",
+            "endTime": "2022-10-12T19:59:00Z"
+          },
+          "fraction": 0.25,
+          "version": "106.0.5249.119",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -169518,24 +169518,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/106.0.5249.91/releases/1664554440",
           "serving": {
             "startTime": "2022-09-30T16:14:00Z",
-            "endTime": "2022-10-06T00:08:00Z"
-          },
-          "fraction": 1,
-          "version": "106.0.5249.91",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/106.0.5249.91/releases/1664554440",
-          "serving": {
-            "startTime": "2022-09-30T16:14:00Z",
             "endTime": "2022-10-03T20:53:00Z"
           },
           "fraction": 0.1,
           "version": "106.0.5249.91",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/106.0.5249.91/releases/1664554440",
+          "serving": {
+            "startTime": "2022-09-30T16:14:00Z",
+            "endTime": "2022-10-06T00:08:00Z"
+          },
+          "fraction": 1,
+          "version": "106.0.5249.91",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -169602,24 +169602,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/106.0.5249.61/releases/1664300400",
           "serving": {
             "startTime": "2022-09-27T17:40:00Z",
-            "endTime": "2022-09-28T21:10:00Z"
-          },
-          "fraction": 0.1,
-          "version": "106.0.5249.61",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/106.0.5249.61/releases/1664300400",
-          "serving": {
-            "startTime": "2022-09-27T17:40:00Z",
             "endTime": "2022-09-30T16:14:00Z"
           },
           "fraction": 1,
           "version": "106.0.5249.61",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/106.0.5249.61/releases/1664300400",
+          "serving": {
+            "startTime": "2022-09-27T17:40:00Z",
+            "endTime": "2022-09-28T21:10:00Z"
+          },
+          "fraction": 0.1,
+          "version": "106.0.5249.61",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -169734,24 +169734,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/105.0.5195.102/releases/1662137880",
           "serving": {
             "startTime": "2022-09-02T16:58:00Z",
-            "endTime": "2022-09-13T16:52:00Z"
-          },
-          "fraction": 1,
-          "version": "105.0.5195.102",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/105.0.5195.102/releases/1662137880",
-          "serving": {
-            "startTime": "2022-09-02T16:58:00Z",
             "endTime": "2022-09-06T18:43:00Z"
           },
           "fraction": 0.25,
           "version": "105.0.5195.102",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/105.0.5195.102/releases/1662137880",
+          "serving": {
+            "startTime": "2022-09-02T16:58:00Z",
+            "endTime": "2022-09-13T16:52:00Z"
+          },
+          "fraction": 1,
+          "version": "105.0.5195.102",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -169962,24 +169962,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/104.0.5112.79/releases/1659461820",
           "serving": {
             "startTime": "2022-08-02T17:37:00Z",
-            "endTime": "2022-08-03T21:33:00Z"
-          },
-          "fraction": 0.1,
-          "version": "104.0.5112.79",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/104.0.5112.79/releases/1659461820",
-          "serving": {
-            "startTime": "2022-08-02T17:37:00Z",
             "endTime": "2022-08-16T20:17:00Z"
           },
           "fraction": 1,
           "version": "104.0.5112.79",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/104.0.5112.79/releases/1659461820",
+          "serving": {
+            "startTime": "2022-08-02T17:37:00Z",
+            "endTime": "2022-08-03T21:33:00Z"
+          },
+          "fraction": 0.1,
+          "version": "104.0.5112.79",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -170034,24 +170034,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/103.0.5060.134/releases/1658260680",
           "serving": {
             "startTime": "2022-07-19T19:58:00Z",
-            "endTime": "2022-07-20T17:32:00Z"
-          },
-          "fraction": 0.25,
-          "version": "103.0.5060.134",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/103.0.5060.134/releases/1658260680",
-          "serving": {
-            "startTime": "2022-07-19T19:58:00Z",
             "endTime": "2022-08-02T17:37:00Z"
           },
           "fraction": 1,
           "version": "103.0.5060.134",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/103.0.5060.134/releases/1658260680",
+          "serving": {
+            "startTime": "2022-07-19T19:58:00Z",
+            "endTime": "2022-07-20T17:32:00Z"
+          },
+          "fraction": 0.25,
+          "version": "103.0.5060.134",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -170202,24 +170202,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/103.0.5060.53/releases/1655839560",
           "serving": {
             "startTime": "2022-06-21T19:26:00Z",
-            "endTime": "2022-07-04T16:29:00Z"
-          },
-          "fraction": 1,
-          "version": "103.0.5060.53",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/103.0.5060.53/releases/1655839560",
-          "serving": {
-            "startTime": "2022-06-21T19:26:00Z",
             "endTime": "2022-06-22T20:55:00Z"
           },
           "fraction": 0.1,
           "version": "103.0.5060.53",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/103.0.5060.53/releases/1655839560",
+          "serving": {
+            "startTime": "2022-06-21T19:26:00Z",
+            "endTime": "2022-07-04T16:29:00Z"
+          },
+          "fraction": 1,
+          "version": "103.0.5060.53",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -170442,24 +170442,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/101.0.4951.64/releases/1652207760",
           "serving": {
             "startTime": "2022-05-10T18:36:00Z",
-            "endTime": "2022-05-24T18:57:00Z"
-          },
-          "fraction": 1,
-          "version": "101.0.4951.64",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/101.0.4951.64/releases/1652207760",
-          "serving": {
-            "startTime": "2022-05-10T18:36:00Z",
             "endTime": "2022-05-11T22:16:00Z"
           },
           "fraction": 0.25,
           "version": "101.0.4951.64",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/101.0.4951.64/releases/1652207760",
+          "serving": {
+            "startTime": "2022-05-10T18:36:00Z",
+            "endTime": "2022-05-24T18:57:00Z"
+          },
+          "fraction": 1,
+          "version": "101.0.4951.64",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -170526,24 +170526,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/101.0.4951.54/releases/1651507680",
           "serving": {
             "startTime": "2022-05-02T16:08:00Z",
-            "endTime": "2022-05-10T18:36:00Z"
-          },
-          "fraction": 1,
-          "version": "101.0.4951.54",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/101.0.4951.54/releases/1651507680",
-          "serving": {
-            "startTime": "2022-05-02T16:08:00Z",
             "endTime": "2022-05-03T19:30:00Z"
           },
           "fraction": 0.1,
           "version": "101.0.4951.54",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/101.0.4951.54/releases/1651507680",
+          "serving": {
+            "startTime": "2022-05-02T16:08:00Z",
+            "endTime": "2022-05-10T18:36:00Z"
+          },
+          "fraction": 1,
+          "version": "101.0.4951.54",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -170622,24 +170622,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/100.0.4896.127/releases/1649969880",
           "serving": {
             "startTime": "2022-04-14T20:58:00Z",
-            "endTime": "2022-04-18T18:00:00Z"
-          },
-          "fraction": 0.25,
-          "version": "100.0.4896.127",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/100.0.4896.127/releases/1649969880",
-          "serving": {
-            "startTime": "2022-04-14T20:58:00Z",
             "endTime": "2022-04-26T19:51:00Z"
           },
           "fraction": 1,
           "version": "100.0.4896.127",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/100.0.4896.127/releases/1649969880",
+          "serving": {
+            "startTime": "2022-04-14T20:58:00Z",
+            "endTime": "2022-04-18T18:00:00Z"
+          },
+          "fraction": 0.25,
+          "version": "100.0.4896.127",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -170766,24 +170766,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/100.0.4896.75/releases/1649101440",
           "serving": {
             "startTime": "2022-04-04T19:44:00.453689Z",
-            "endTime": "2022-04-05T18:36:00Z"
-          },
-          "fraction": 0.25,
-          "version": "100.0.4896.75",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/100.0.4896.75/releases/1649101440",
-          "serving": {
-            "startTime": "2022-04-04T19:44:00.453689Z",
             "endTime": "2022-04-11T18:56:00Z"
           },
           "fraction": 1,
           "version": "100.0.4896.75",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/100.0.4896.75/releases/1649101440",
+          "serving": {
+            "startTime": "2022-04-04T19:44:00.453689Z",
+            "endTime": "2022-04-05T18:36:00Z"
+          },
+          "fraction": 0.25,
+          "version": "100.0.4896.75",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -170850,24 +170850,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/100.0.4896.60/releases/1648577460",
           "serving": {
             "startTime": "2022-03-29T18:11:00Z",
-            "endTime": "2022-04-04T19:44:00.453689Z"
-          },
-          "fraction": 1,
-          "version": "100.0.4896.60",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/100.0.4896.60/releases/1648577460",
-          "serving": {
-            "startTime": "2022-03-29T18:11:00Z",
             "endTime": "2022-03-30T19:07:00Z"
           },
           "fraction": 0.1,
           "version": "100.0.4896.60",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/100.0.4896.60/releases/1648577460",
+          "serving": {
+            "startTime": "2022-03-29T18:11:00Z",
+            "endTime": "2022-04-04T19:44:00.453689Z"
+          },
+          "fraction": 1,
+          "version": "100.0.4896.60",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -170934,24 +170934,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/99.0.4844.84/releases/1648232700",
           "serving": {
             "startTime": "2022-03-25T18:25:00Z",
-            "endTime": "2022-03-28T17:55:00Z"
-          },
-          "fraction": 0.25,
-          "version": "99.0.4844.84",
-          "fractionGroup": "200",
-          "pinnable": false,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/99.0.4844.84/releases/1648232700",
-          "serving": {
-            "startTime": "2022-03-25T18:25:00Z",
             "endTime": "2022-03-29T18:11:00Z"
           },
           "fraction": 1,
           "version": "99.0.4844.84",
           "fractionGroup": "199",
           "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/99.0.4844.84/releases/1648232700",
+          "serving": {
+            "startTime": "2022-03-25T18:25:00Z",
+            "endTime": "2022-03-28T17:55:00Z"
+          },
+          "fraction": 0.25,
+          "version": "99.0.4844.84",
+          "fractionGroup": "200",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -171006,24 +171006,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/99.0.4844.83/releases/1647790620",
           "serving": {
             "startTime": "2022-03-20T15:37:00.833472Z",
-            "endTime": "2022-03-25T18:25:00Z"
-          },
-          "fraction": 1,
-          "version": "99.0.4844.83",
-          "fractionGroup": "199",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/99.0.4844.83/releases/1647790620",
-          "serving": {
-            "startTime": "2022-03-20T15:37:00.833472Z",
             "endTime": "2022-03-21T19:14:00Z"
           },
           "fraction": 0.25,
           "version": "99.0.4844.83",
           "fractionGroup": "200",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/99.0.4844.83/releases/1647790620",
+          "serving": {
+            "startTime": "2022-03-20T15:37:00.833472Z",
+            "endTime": "2022-03-25T18:25:00Z"
+          },
+          "fraction": 1,
+          "version": "99.0.4844.83",
+          "fractionGroup": "199",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -178230,24 +178230,24 @@
           "name": "chrome/platforms/mac_arm64/channels/stable/versions/74.0.3729.108/releases/1556052847",
           "serving": {
             "startTime": "2019-04-23T20:54:07.695098Z",
-            "endTime": "2019-04-24T15:07:28.386780Z"
-          },
-          "fraction": 1,
-          "version": "74.0.3729.108",
-          "fractionGroup": "76",
-          "pinnable": true,
-          "rolloutData": []
-        },
-        {
-          "name": "chrome/platforms/mac_arm64/channels/stable/versions/74.0.3729.108/releases/1556052847",
-          "serving": {
-            "startTime": "2019-04-23T20:54:07.695098Z",
             "endTime": "2019-04-24T15:06:18.050085Z"
           },
           "fraction": 1,
           "version": "74.0.3729.108",
           "fractionGroup": "78",
           "pinnable": false,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/stable/versions/74.0.3729.108/releases/1556052847",
+          "serving": {
+            "startTime": "2019-04-23T20:54:07.695098Z",
+            "endTime": "2019-04-24T15:07:28.386780Z"
+          },
+          "fraction": 1,
+          "version": "74.0.3729.108",
+          "fractionGroup": "76",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -358326,11 +358326,11 @@
           "name": "chrome/platforms/mac/channels/beta/versions/104.0.5112.79/releases/1659715862",
           "serving": {
             "startTime": "2022-08-05T16:11:02.292988Z",
-            "endTime": "2022-08-05T17:54:00Z"
+            "endTime": "2022-08-10T18:13:00Z"
           },
           "fraction": 1,
           "version": "104.0.5112.79",
-          "fractionGroup": "13",
+          "fractionGroup": "12",
           "pinnable": true,
           "rolloutData": []
         },
@@ -358338,11 +358338,11 @@
           "name": "chrome/platforms/mac/channels/beta/versions/104.0.5112.79/releases/1659715862",
           "serving": {
             "startTime": "2022-08-05T16:11:02.292988Z",
-            "endTime": "2022-08-10T18:13:00Z"
+            "endTime": "2022-08-05T17:54:00Z"
           },
           "fraction": 1,
           "version": "104.0.5112.79",
-          "fractionGroup": "12",
+          "fractionGroup": "13",
           "pinnable": true,
           "rolloutData": []
         },
@@ -365105,11 +365105,11 @@
           "name": "chrome/platforms/mac_arm64/channels/beta/versions/104.0.5112.79/releases/1659715862",
           "serving": {
             "startTime": "2022-08-05T16:11:02.292988Z",
-            "endTime": "2022-08-05T17:54:00Z"
+            "endTime": "2022-08-10T18:13:00Z"
           },
           "fraction": 1,
           "version": "104.0.5112.79",
-          "fractionGroup": "13",
+          "fractionGroup": "12",
           "pinnable": true,
           "rolloutData": []
         },
@@ -365117,11 +365117,11 @@
           "name": "chrome/platforms/mac_arm64/channels/beta/versions/104.0.5112.79/releases/1659715862",
           "serving": {
             "startTime": "2022-08-05T16:11:02.292988Z",
-            "endTime": "2022-08-10T18:13:00Z"
+            "endTime": "2022-08-05T17:54:00Z"
           },
           "fraction": 1,
           "version": "104.0.5112.79",
-          "fractionGroup": "12",
+          "fractionGroup": "13",
           "pinnable": true,
           "rolloutData": []
         },
@@ -445727,7 +445727,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "81",
+          "fractionGroup": "80",
           "pinnable": true,
           "rolloutData": []
         },
@@ -445739,7 +445739,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "80",
+          "fractionGroup": "81",
           "pinnable": true,
           "rolloutData": []
         },
@@ -449651,7 +449651,7 @@
           },
           "fraction": 1,
           "version": "96.0.4655.7",
-          "fractionGroup": "58",
+          "fractionGroup": "59",
           "pinnable": true,
           "rolloutData": []
         },
@@ -449663,7 +449663,7 @@
           },
           "fraction": 1,
           "version": "96.0.4655.7",
-          "fractionGroup": "59",
+          "fractionGroup": "58",
           "pinnable": true,
           "rolloutData": []
         },
@@ -452039,8 +452039,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "26",
-          "pinnable": false,
+          "fractionGroup": "20",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -452051,8 +452051,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "20",
-          "pinnable": true,
+          "fractionGroup": "26",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -454786,7 +454786,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "81",
+          "fractionGroup": "80",
           "pinnable": true,
           "rolloutData": []
         },
@@ -454798,7 +454798,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "80",
+          "fractionGroup": "81",
           "pinnable": true,
           "rolloutData": []
         },
@@ -458710,7 +458710,7 @@
           },
           "fraction": 1,
           "version": "96.0.4655.7",
-          "fractionGroup": "58",
+          "fractionGroup": "59",
           "pinnable": true,
           "rolloutData": []
         },
@@ -458722,7 +458722,7 @@
           },
           "fraction": 1,
           "version": "96.0.4655.7",
-          "fractionGroup": "59",
+          "fractionGroup": "58",
           "pinnable": true,
           "rolloutData": []
         },
@@ -461098,8 +461098,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "26",
-          "pinnable": false,
+          "fractionGroup": "20",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -461110,8 +461110,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "20",
-          "pinnable": true,
+          "fractionGroup": "26",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -463845,7 +463845,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "81",
+          "fractionGroup": "80",
           "pinnable": true,
           "rolloutData": []
         },
@@ -463857,7 +463857,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "80",
+          "fractionGroup": "81",
           "pinnable": true,
           "rolloutData": []
         },
@@ -467769,7 +467769,7 @@
           },
           "fraction": 1,
           "version": "96.0.4655.7",
-          "fractionGroup": "58",
+          "fractionGroup": "59",
           "pinnable": true,
           "rolloutData": []
         },
@@ -467781,7 +467781,7 @@
           },
           "fraction": 1,
           "version": "96.0.4655.7",
-          "fractionGroup": "59",
+          "fractionGroup": "58",
           "pinnable": true,
           "rolloutData": []
         },
@@ -470157,8 +470157,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "26",
-          "pinnable": false,
+          "fractionGroup": "20",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -470169,8 +470169,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "20",
-          "pinnable": true,
+          "fractionGroup": "26",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -472699,9 +472699,21 @@
     "canary": {
       "releases": [
         {
+          "name": "chrome/platforms/android/channels/canary/versions/161.0.8217.0/releases/1797229015",
+          "serving": {
+            "startTime": "2026-12-14T06:16:55.197595Z"
+          },
+          "fraction": 1,
+          "version": "161.0.8217.0",
+          "fractionGroup": "1",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/android/channels/canary/versions/161.0.8216.0/releases/1797056056",
           "serving": {
-            "startTime": "2026-12-12T06:14:16.484880Z"
+            "startTime": "2026-12-12T06:14:16.484880Z",
+            "endTime": "2026-12-14T06:16:55.197595Z"
           },
           "fraction": 1,
           "version": "161.0.8216.0",
@@ -548476,9 +548488,33 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/ios/channels/canary/versions/161.0.8217.1/releases/1797231825",
+          "serving": {
+            "startTime": "2026-12-14T07:03:45.256188Z"
+          },
+          "fraction": 1,
+          "version": "161.0.8217.1",
+          "fractionGroup": "1",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/ios/channels/canary/versions/161.0.8216.4/releases/1797183600",
+          "serving": {
+            "startTime": "2026-12-13T17:40:00.414676Z",
+            "endTime": "2026-12-14T07:03:45.256188Z"
+          },
+          "fraction": 1,
+          "version": "161.0.8216.4",
+          "fractionGroup": "1",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/ios/channels/canary/versions/161.0.8216.3/releases/1797145489",
           "serving": {
-            "startTime": "2026-12-13T07:04:49.486021Z"
+            "startTime": "2026-12-13T07:04:49.486021Z",
+            "endTime": "2026-12-13T17:40:00.414676Z"
           },
           "fraction": 1,
           "version": "161.0.8216.3",
@@ -703775,9 +703811,21 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/mac/channels/canary/versions/161.0.8217.0/releases/1797236999",
+          "serving": {
+            "startTime": "2026-12-14T08:29:59.673385Z"
+          },
+          "fraction": 1,
+          "version": "161.0.8217.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/mac/channels/canary/versions/161.0.8216.0/releases/1797063019",
           "serving": {
-            "startTime": "2026-12-12T08:10:19.460649Z"
+            "startTime": "2026-12-12T08:10:19.460649Z",
+            "endTime": "2026-12-14T08:29:59.673385Z"
           },
           "fraction": 1,
           "version": "161.0.8216.0",
@@ -771862,9 +771910,21 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/mac_arm64/channels/canary/versions/161.0.8217.0/releases/1797236999",
+          "serving": {
+            "startTime": "2026-12-14T08:29:59.673385Z"
+          },
+          "fraction": 1,
+          "version": "161.0.8217.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/mac_arm64/channels/canary/versions/161.0.8216.0/releases/1797063019",
           "serving": {
-            "startTime": "2026-12-12T08:10:19.460649Z"
+            "startTime": "2026-12-12T08:10:19.460649Z",
+            "endTime": "2026-12-14T08:29:59.673385Z"
           },
           "fraction": 1,
           "version": "161.0.8216.0",
@@ -839949,9 +840009,21 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/webview/channels/canary/versions/161.0.8217.0/releases/1797229015",
+          "serving": {
+            "startTime": "2026-12-14T06:16:55.197595Z"
+          },
+          "fraction": 1,
+          "version": "161.0.8217.0",
+          "fractionGroup": "1",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/webview/channels/canary/versions/161.0.8216.0/releases/1797056056",
           "serving": {
-            "startTime": "2026-12-12T06:14:16.484880Z"
+            "startTime": "2026-12-12T06:14:16.484880Z",
+            "endTime": "2026-12-14T06:16:55.197595Z"
           },
           "fraction": 1,
           "version": "161.0.8216.0",
@@ -892112,9 +892184,21 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/win/channels/canary/versions/161.0.8217.0/releases/1797247814",
+          "serving": {
+            "startTime": "2026-12-14T11:30:14.719240Z"
+          },
+          "fraction": 1,
+          "version": "161.0.8217.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/win/channels/canary/versions/161.0.8216.0/releases/1797064909",
           "serving": {
-            "startTime": "2026-12-12T08:41:49.281244Z"
+            "startTime": "2026-12-12T08:41:49.281244Z",
+            "endTime": "2026-12-14T11:30:14.719240Z"
           },
           "fraction": 1,
           "version": "161.0.8216.0",
@@ -962791,9 +962875,21 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/win64/channels/canary/versions/161.0.8217.0/releases/1797235085",
+          "serving": {
+            "startTime": "2026-12-14T07:58:05.701110Z"
+          },
+          "fraction": 1,
+          "version": "161.0.8217.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/win64/channels/canary/versions/161.0.8216.0/releases/1797061401",
           "serving": {
-            "startTime": "2026-12-12T07:43:21.175582Z"
+            "startTime": "2026-12-12T07:43:21.175582Z",
+            "endTime": "2026-12-14T07:58:05.701110Z"
           },
           "fraction": 1,
           "version": "161.0.8216.0",
@@ -1034010,9 +1034106,21 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/win_arm64/channels/canary/versions/161.0.8217.0/releases/1797235085",
+          "serving": {
+            "startTime": "2026-12-14T07:58:05.701110Z"
+          },
+          "fraction": 1,
+          "version": "161.0.8217.0",
+          "fractionGroup": "0",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/win_arm64/channels/canary/versions/161.0.8216.0/releases/1797065532",
           "serving": {
-            "startTime": "2026-12-12T08:52:12.548226Z"
+            "startTime": "2026-12-12T08:52:12.548226Z",
+            "endTime": "2026-12-14T07:58:05.701110Z"
           },
           "fraction": 1,
           "version": "161.0.8216.0",
