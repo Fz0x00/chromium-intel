@@ -936,7 +936,11 @@
       ],
       "bug_id": "581341672",
       "gerrit_url": null,
-      "blog_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+      "blog_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "has_public_exploit": true,
+      "exploit_refs": [
+        "https://issues.chromium.org/issues/581341672"
+      ]
     },
     {
       "id": "CVE-2026-147870",
@@ -2372,7 +2376,11 @@
       ],
       "bug_id": "581374467",
       "gerrit_url": null,
-      "blog_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+      "blog_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "has_public_exploit": true,
+      "exploit_refs": [
+        "https://issues.chromium.org/issues/581374467"
+      ]
     },
     {
       "id": "CVE-2026-147960",
@@ -2568,7 +2576,11 @@
       ],
       "bug_id": "578659400",
       "gerrit_url": null,
-      "blog_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+      "blog_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "has_public_exploit": true,
+      "exploit_refs": [
+        "https://issues.chromium.org/issues/578659400"
+      ]
     },
     {
       "id": "CVE-2026-147873",
@@ -2944,7 +2956,11 @@
       ],
       "bug_id": "574790796",
       "gerrit_url": null,
-      "blog_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+      "blog_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "has_public_exploit": true,
+      "exploit_refs": [
+        "https://issues.chromium.org/issues/574790796"
+      ]
     },
     {
       "id": "CVE-2026-147947",
@@ -2992,7 +3008,11 @@
       ],
       "bug_id": "574377140",
       "gerrit_url": null,
-      "blog_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+      "blog_url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "has_public_exploit": true,
+      "exploit_refs": [
+        "https://issues.chromium.org/issues/574377140"
+      ]
     },
     {
       "id": "CVE-2026-147922",
