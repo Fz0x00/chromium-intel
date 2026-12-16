@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-14T23:56:26Z",
+  "scan_time": "2026-12-16T01:48:52Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
@@ -109,15 +109,15 @@
     },
     {
       "app_name": "Claude",
-      "app_version": "19.9903.1",
-      "app_path": "/tmp/hunter-3474840954/extracted/Claude.app",
+      "app_version": "19.28495.1",
+      "app_path": "/tmp/hunter-4202354401/extracted/Claude.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "156.0.8078.129",
       "electron_version": "45.7.0",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-3474840954/extracted/Claude.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-4202354401/extracted/Claude.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "CodeBuddy CN",
@@ -166,8 +166,8 @@
     },
     {
       "app_name": "Doubao",
-      "app_version": "2.39.22",
-      "app_path": "/tmp/hunter-1052155093/extracted/豆包：你的 AI 智能助手/Doubao.app/Contents/Helpers/Doubao Browser.app",
+      "app_version": "2.40.20",
+      "app_path": "/tmp/hunter-2133714836/extracted/豆包：你的 AI 智能助手/Doubao.app/Contents/Helpers/Doubao Browser.app",
       "framework": "electron_fork",
       "framework_name": "Doubao Browser Framework",
       "detection": "combined",
@@ -187,7 +187,7 @@
     {
       "app_name": "Feishu",
       "app_version": "147.0.7727.149",
-      "app_path": "/tmp/hunter-1743061188/extracted/飞书 Feishu/Lark.app",
+      "app_path": "/tmp/hunter-3547694043/extracted/飞书 Feishu/Lark.app",
       "framework": "electron_fork",
       "framework_name": "Lark Framework",
       "detection": "combined",
@@ -197,14 +197,14 @@
     {
       "app_name": "GitHub Desktop",
       "app_version": "4.0.0",
-      "app_path": "/tmp/hunter-3062568979/extracted/GitHub Desktop.app",
+      "app_path": "/tmp/hunter-1364615190/extracted/GitHub Desktop.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "152.0.7977.169",
       "electron_version": "44.11.2",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-3062568979/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-1364615190/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Insomnia",
@@ -530,15 +530,15 @@
     },
     {
       "app_name": "VS Code",
-      "app_version": "1.150.0",
-      "app_path": "/tmp/hunter-2338245749/extracted/Visual Studio Code.app",
+      "app_version": "1.151.0",
+      "app_path": "/tmp/hunter-664964768/extracted/Visual Studio Code.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "150.0.7871.250",
       "electron_version": "43.8.13",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-2338245749/extracted/Visual Studio Code.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-664964768/extracted/Visual Studio Code.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Visual Studio Code",
