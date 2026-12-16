@@ -36528,5 +36528,205 @@
     "cl_number": 8890570,
     "subject": "[M159] Prevent re-entrant OnStateChange in ResponseBodyLoader",
     "commit_message": ""
+  },
+  "581885400": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8962731",
+    "cl_number": 8962731,
+    "subject": "[M150-LTS] Mark cross-origin box-reflect filter operations as origin-tainted",
+    "commit_message": ""
+  },
+  "578297817": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8952398",
+    "cl_number": 8952398,
+    "subject": "[M159] [base] Start POSIX threads with the default floating-point environment",
+    "commit_message": ""
+  },
+  "590196190": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8981214",
+    "cl_number": 8981214,
+    "subject": "[M150] net: Fix logic error in ValidationHeaders::Match",
+    "commit_message": ""
+  },
+  "578678239": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8991196",
+    "cl_number": 8991196,
+    "subject": "[M158] Fix paint invalidation for content inside visibility:hidden ancestor",
+    "commit_message": ""
+  },
+  "590196192": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8951439",
+    "cl_number": 8951439,
+    "subject": "[M150-LTS] Track BFCache buffered bytes via RAII on loaders",
+    "commit_message": ""
+  },
+  "590196194": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8884915",
+    "cl_number": 8884915,
+    "subject": "[M150-LTS][media] Remove HTMLVideoElement::SourceURL() override",
+    "commit_message": ""
+  },
+  "592700902": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8950799",
+    "cl_number": 8950799,
+    "subject": "[M150-LTS] Avoid UAF on RenderFrameHost in GetMediaDeviceIDSalt",
+    "commit_message": ""
+  },
+  "589815785": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8885776",
+    "cl_number": 8885776,
+    "subject": "[M159] Swap/copy pending updates before executing them in LocalFrameView",
+    "commit_message": ""
+  },
+  "591240683": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8951999",
+    "cl_number": 8951999,
+    "subject": "[M150-LTS] Fix UAF in SafetyTipPageInfoBubbleView::RenderFrameDeleted",
+    "commit_message": ""
+  },
+  "580510188": null,
+  "590513447": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8902823",
+    "cl_number": 8902823,
+    "subject": "[M150-LTS] Gather closures before invoking HintsManager callbacks",
+    "commit_message": ""
+  },
+  "584893933": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8961328",
+    "cl_number": 8961328,
+    "subject": "[M150-LTS] Check RFH before same-document history navigations",
+    "commit_message": ""
+  },
+  "592731119": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8961210",
+    "cl_number": 8961210,
+    "subject": "[M158] CHECK that a BlockNode being laid out isn't already inside Layout().",
+    "commit_message": ""
+  },
+  "591240684": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8925447",
+    "cl_number": 8925447,
+    "subject": "[M150-LTS] Guard SharedWorkerServiceImpl::ConnectToWorker across AllowSharedWorker()",
+    "commit_message": ""
+  },
+  "591240686": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8926923",
+    "cl_number": 8926923,
+    "subject": "[M150-LTS] bluetooth: Scope and guard device_chooser_controller_ reset in OnGetDevice",
+    "commit_message": ""
+  },
+  "591240690": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8897873",
+    "cl_number": 8897873,
+    "subject": "[M150-LTS] Don't blur form controls synchronously on <fieldset> changes",
+    "commit_message": ""
+  },
+  "591192563": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8900680",
+    "cl_number": 8900680,
+    "subject": "Roll Dawn from 7b8370a2808a to dc8b9ca86b68 (9 revisions)",
+    "commit_message": ""
+  },
+  "589815792": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8954538",
+    "cl_number": 8954538,
+    "subject": "[M160] Fix UAF in ReadingListPageHandler::OpenURL",
+    "commit_message": ""
+  },
+  "592798710": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8943872",
+    "cl_number": 8943872,
+    "subject": "[M160] [Blink] Drop backing on same-size reshape of tainted canvas",
+    "commit_message": ""
+  },
+  "583008762": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8963848",
+    "cl_number": 8963848,
+    "subject": "Share sandbox file system database helpers",
+    "commit_message": ""
+  },
+  "587037183": null,
+  "590513444": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8902826",
+    "cl_number": 8902826,
+    "subject": "[M150-LTS][webauthn] Post FidoHidDevice cancel callbacks",
+    "commit_message": ""
+  },
+  "594121280": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8969684",
+    "cl_number": 8969684,
+    "subject": "[M156] [Download] Use WeakPtr<WebContents> for incognito Save Page confirmation",
+    "commit_message": ""
+  },
+  "590484045": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8964108",
+    "cl_number": 8964108,
+    "subject": "[M150-LTS][Downloads] Harden DownloadRequestLimiter lifecycle",
+    "commit_message": ""
+  },
+  "574522445": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8927482",
+    "cl_number": 8927482,
+    "subject": "[M150-LTS][Download Bubble] Don't copy rows without a valid file",
+    "commit_message": ""
+  },
+  "583119511": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8935206",
+    "cl_number": 8935206,
+    "subject": "[M156] [Extensions] Fix WebContents UAF in UpdateControlsVisibility()",
+    "commit_message": ""
+  },
+  "591913148": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8958972",
+    "cl_number": 8958972,
+    "subject": "[M150-LTS] Pause occlusion tracking during PopupBaseView::DoHide()",
+    "commit_message": ""
+  },
+  "584271198": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8864886",
+    "cl_number": 8864886,
+    "subject": "[M158] [webapps] Compute CustomTabBarView close visibility before child updates",
+    "commit_message": ""
+  },
+  "574520172": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8891212",
+    "cl_number": 8891212,
+    "subject": "[Download 6/9] Persist initiator and IsolationInfo in InProgressInfo",
+    "commit_message": ""
+  },
+  "590253997": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8978327",
+    "cl_number": 8978327,
+    "subject": "[M150] Destroy WebDataRequest callbacks on originating sequence",
+    "commit_message": ""
+  },
+  "589323187": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8991498",
+    "cl_number": 8991498,
+    "subject": "[M158] [Bindings] Reject non-runnable promise callbacks",
+    "commit_message": ""
+  },
+  "586382780": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8960168",
+    "cl_number": 8960168,
+    "subject": "[M150-LTS][MimeHandlerView] Clear frame containers on navigation",
+    "commit_message": ""
+  },
+  "590196189": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8889389",
+    "cl_number": 8889389,
+    "subject": "[M160] [payments] Don't focus hidden payment handler on modal dialog close",
+    "commit_message": ""
+  },
+  "589815793": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8885053",
+    "cl_number": 8885053,
+    "subject": "[M160] [searchbox] Post navigations of the tab hosting a WebUI searchbox",
+    "commit_message": ""
+  },
+  "575312381": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8901842",
+    "cl_number": 8901842,
+    "subject": "[M156] Make ShowCreatedPopupWidgetInterceptor safe when popup widget closes",
+    "commit_message": ""
   }
 }
