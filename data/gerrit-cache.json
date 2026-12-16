@@ -36728,5 +36728,11 @@
     "cl_number": 8901842,
     "subject": "[M156] Make ShowCreatedPopupWidgetInterceptor safe when popup widget closes",
     "commit_message": ""
+  },
+  "589815788": {
+    "gerrit_url": "https://chromium-review.googlesource.com/c/chromium/src/+/8900634",
+    "cl_number": 8900634,
+    "subject": "[M158] Mark resumed elements for skipped style recalc child-dirty",
+    "commit_message": ""
   }
 }
