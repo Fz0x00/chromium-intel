@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:48:52Z",
+  "generated_at": "2026-12-16T16:30:55Z",
   "observations": [
     {
       "app_name": "Baidu Netdisk",
@@ -1358,6 +1358,16 @@
       "last_seen": "2026-10-23T10:44:11Z"
     },
     {
+      "app_name": "Mailspring",
+      "app_version": "2.0.2",
+      "electron_version": "45.6.1",
+      "chromium_version": "156.0.8078.129",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-16T16:30:49Z",
+      "last_seen": "2026-12-16T16:30:49Z"
+    },
+    {
       "app_name": "MarkText",
       "app_version": "0.20.0",
       "electron_version": "42.1.0",
@@ -1468,6 +1478,16 @@
       "last_seen": "2026-12-14T23:56:21Z"
     },
     {
+      "app_name": "Mattermost Desktop",
+      "app_version": "6.4.3",
+      "electron_version": "45.2.1",
+      "chromium_version": "156.0.8078.75",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-16T16:30:49Z",
+      "last_seen": "2026-12-16T16:30:49Z"
+    },
+    {
       "app_name": "MongoDB Compass",
       "app_version": "1.49.15",
       "electron_version": "43.4.1",
@@ -1556,6 +1576,16 @@
       "source": "inspect-list",
       "first_seen": "2026-12-02T00:45:58Z",
       "last_seen": "2026-12-02T00:45:58Z"
+    },
+    {
+      "app_name": "MongoDB Compass",
+      "app_version": "1.54.0",
+      "electron_version": "45.6.0",
+      "chromium_version": "156.0.8078.114",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-16T16:30:49Z",
+      "last_seen": "2026-12-16T16:30:49Z"
     },
     {
       "app_name": "Obsidian",

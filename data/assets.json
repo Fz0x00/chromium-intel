@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-16T01:48:52Z",
+  "scan_time": "2026-12-16T16:30:55Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
@@ -276,15 +276,15 @@
     },
     {
       "app_name": "Mailspring",
-      "app_version": "1.26.2",
-      "app_path": "/tmp/hunter-3140212569/extracted/Mailspring.app",
+      "app_version": "2.0.2",
+      "app_path": "/tmp/hunter-2482057203/extracted/Mailspring.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
-      "chromium_version": "152.0.7977.167",
-      "electron_version": "44.9.1",
+      "chromium_version": "156.0.8078.129",
+      "electron_version": "45.6.1",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-3140212569/extracted/Mailspring.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-2482057203/extracted/Mailspring.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "MarkText",
@@ -300,27 +300,27 @@
     },
     {
       "app_name": "Mattermost Desktop",
-      "app_version": "6.4.2",
-      "app_path": "/tmp/hunter-645277088/extracted/Mattermost.app",
+      "app_version": "6.4.3",
+      "app_path": "/tmp/hunter-3279901295/extracted/Mattermost.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "156.0.8078.75",
       "electron_version": "45.2.1",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-645277088/extracted/Mattermost.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-3279901295/extracted/Mattermost.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "MongoDB Compass",
-      "app_version": "1.53.4",
-      "app_path": "/tmp/hunter-3740462936/extracted/MongoDB Compass.app",
+      "app_version": "1.54.0",
+      "app_path": "/tmp/hunter-39043612/extracted/MongoDB Compass.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
-      "chromium_version": "156.0.8078.100",
-      "electron_version": "45.4.1",
+      "chromium_version": "156.0.8078.114",
+      "electron_version": "45.6.0",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-3740462936/extracted/MongoDB Compass.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-39043612/extracted/MongoDB Compass.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Notion",
