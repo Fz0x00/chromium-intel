@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:57:01.864836+00:00",
+  "generated_at": "2026-12-16T23:02:42.310662+00:00",
   "source": "assets.json git history + hunter scan history",
   "total_apps": 52,
   "apps": {
@@ -1951,15 +1951,24 @@
       "framework": "electron",
       "platform": "linux",
       "current": {
-        "app_version": "1.26.2",
-        "chromium_version": "152.0.7977.167",
-        "electron_version": "44.9.1",
-        "first_seen": "2026-10-23",
-        "last_seen": "2026-12-16",
-        "chromium_release_date": "2026-10-13",
-        "chromium_release_cves": 28
+        "app_version": "2.0.2",
+        "chromium_version": "156.0.8078.129",
+        "electron_version": "45.6.1",
+        "first_seen": "2026-12-16",
+        "last_seen": "2026-12-16T16:30:49Z",
+        "chromium_release_date": "2026-12-01",
+        "chromium_release_cves": 151
       },
       "versions": [
+        {
+          "app_version": "2.0.2",
+          "chromium_version": "156.0.8078.129",
+          "electron_version": "45.6.1",
+          "first_seen": "2026-12-16",
+          "last_seen": "2026-12-16T16:30:49Z",
+          "chromium_release_date": "2026-12-01",
+          "chromium_release_cves": 151
+        },
         {
           "app_version": "1.26.2",
           "chromium_version": "152.0.7977.167",
@@ -2098,15 +2107,24 @@
       "framework": "electron",
       "platform": "linux",
       "current": {
-        "app_version": "6.4.2",
+        "app_version": "6.4.3",
         "chromium_version": "156.0.8078.75",
         "electron_version": "45.2.1",
-        "first_seen": "2026-12-14",
-        "last_seen": "2026-12-16",
+        "first_seen": "2026-12-16",
+        "last_seen": "2026-12-16T16:30:49Z",
         "chromium_release_date": "",
         "chromium_release_cves": 0
       },
       "versions": [
+        {
+          "app_version": "6.4.3",
+          "chromium_version": "156.0.8078.75",
+          "electron_version": "45.2.1",
+          "first_seen": "2026-12-16",
+          "last_seen": "2026-12-16T16:30:49Z",
+          "chromium_release_date": "",
+          "chromium_release_cves": 0
+        },
         {
           "app_version": "6.4.2",
           "chromium_version": "156.0.8078.75",
@@ -2167,15 +2185,24 @@
       "framework": "electron",
       "platform": "linux",
       "current": {
-        "app_version": "1.53.4",
-        "chromium_version": "156.0.8078.100",
-        "electron_version": "45.4.1",
-        "first_seen": "2026-12-02",
-        "last_seen": "2026-12-16",
-        "chromium_release_date": "2026-11-11",
-        "chromium_release_cves": 72
+        "app_version": "1.54.0",
+        "chromium_version": "156.0.8078.114",
+        "electron_version": "45.6.0",
+        "first_seen": "2026-12-16",
+        "last_seen": "2026-12-16T16:30:49Z",
+        "chromium_release_date": "2026-11-23",
+        "chromium_release_cves": 1
       },
       "versions": [
+        {
+          "app_version": "1.54.0",
+          "chromium_version": "156.0.8078.114",
+          "electron_version": "45.6.0",
+          "first_seen": "2026-12-16",
+          "last_seen": "2026-12-16T16:30:49Z",
+          "chromium_release_date": "2026-11-23",
+          "chromium_release_cves": 1
+        },
         {
           "app_version": "1.53.4",
           "chromium_version": "156.0.8078.100",
