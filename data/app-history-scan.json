@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:30:55Z",
+  "generated_at": "2026-12-17T12:06:45Z",
   "observations": [
     {
       "app_name": "Baidu Netdisk",
@@ -1176,6 +1176,16 @@
       "source": "inspect-list",
       "first_seen": "2026-12-09T19:50:53Z",
       "last_seen": "2026-12-16T01:48:48Z"
+    },
+    {
+      "app_name": "GitHub Desktop",
+      "app_version": "4.0.1",
+      "electron_version": "44.11.2",
+      "chromium_version": "152.0.7977.169",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-17T12:06:41Z",
+      "last_seen": "2026-12-17T12:06:41Z"
     },
     {
       "app_name": "Insomnia",

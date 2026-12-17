@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-16T16:30:55Z",
+  "scan_time": "2026-12-17T12:06:45Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
@@ -196,15 +196,15 @@
     },
     {
       "app_name": "GitHub Desktop",
-      "app_version": "4.0.0",
-      "app_path": "/tmp/hunter-1364615190/extracted/GitHub Desktop.app",
+      "app_version": "4.0.1",
+      "app_path": "/tmp/hunter-2363878848/extracted/GitHub Desktop.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "152.0.7977.169",
       "electron_version": "44.11.2",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-1364615190/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-2363878848/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Insomnia",
