@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-17T12:06:45Z",
+  "scan_time": "2026-12-18T11:47:42Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
@@ -109,15 +109,15 @@
     },
     {
       "app_name": "Claude",
-      "app_version": "19.28495.1",
-      "app_path": "/tmp/hunter-4202354401/extracted/Claude.app",
+      "app_version": "19.39161.1",
+      "app_path": "/tmp/hunter-2918770944/extracted/Claude.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "156.0.8078.129",
       "electron_version": "45.7.0",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-4202354401/extracted/Claude.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-2918770944/extracted/Claude.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "CodeBuddy CN",
@@ -453,12 +453,12 @@
     },
     {
       "app_name": "Spotify",
-      "app_path": "/tmp/hunter-1886013703/extracted/Spotify/Spotify.app",
+      "app_path": "/tmp/hunter-554600636/extracted/Spotify/Spotify.app",
       "framework": "cef",
       "framework_name": "Chromium Embedded Framework.framework",
       "detection": "directory",
       "extraction_method": "unknown",
-      "binary_path": "/tmp/hunter-1886013703/extracted/Spotify/Spotify.app/Contents/Frameworks/Chromium Embedded Framework.framework/Versions/A/Chromium Embedded Framework"
+      "binary_path": "/tmp/hunter-554600636/extracted/Spotify/Spotify.app/Contents/Frameworks/Chromium Embedded Framework.framework/Versions/A/Chromium Embedded Framework"
     },
     {
       "app_name": "TRAE SOLO CN",
