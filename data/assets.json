@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-20T11:24:57Z",
+  "scan_time": "2026-12-21T13:50:46Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
@@ -197,14 +197,14 @@
     {
       "app_name": "GitHub Desktop",
       "app_version": "4.0.1",
-      "app_path": "/tmp/hunter-3675616194/extracted/GitHub Desktop.app",
+      "app_path": "/tmp/hunter-2878204162/extracted/GitHub Desktop.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "152.0.7977.169",
       "electron_version": "44.11.2",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-3675616194/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-2878204162/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Insomnia",
@@ -220,15 +220,15 @@
     },
     {
       "app_name": "Joplin",
-      "app_version": "3.7.24",
-      "app_path": "/tmp/hunter-2544147002/extracted/Joplin 3.7.24-arm64/Joplin.app",
+      "app_version": "3.7.27",
+      "app_path": "/tmp/hunter-4204056563/extracted/Joplin 3.7.27-arm64/Joplin.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "148.0.7778.280",
       "electron_version": "42.11.18",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-2544147002/extracted/Joplin 3.7.24-arm64/Joplin.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-4204056563/extracted/Joplin 3.7.27-arm64/Joplin.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Kiro",
