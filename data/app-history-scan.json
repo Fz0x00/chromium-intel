@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:50:46Z",
+  "generated_at": "2026-12-22T13:15:19Z",
   "observations": [
     {
       "app_name": "Baidu Netdisk",
@@ -200,6 +200,16 @@
       "source": "inspect-list",
       "first_seen": "2026-12-05T14:56:04Z",
       "last_seen": "2026-12-05T14:56:04Z"
+    },
+    {
+      "app_name": "Beekeeper Studio",
+      "app_version": "6.3.6",
+      "electron_version": "44.9.1",
+      "chromium_version": "152.0.7977.167",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-22T13:15:13Z",
+      "last_seen": "2026-12-22T13:15:13Z"
     },
     {
       "app_name": "Bitwarden",
@@ -460,6 +470,16 @@
       "source": "inspect-list",
       "first_seen": "2026-12-19T11:15:06Z",
       "last_seen": "2026-12-19T11:15:06Z"
+    },
+    {
+      "app_name": "Claude",
+      "app_version": "19.39161.7",
+      "electron_version": "45.7.0",
+      "chromium_version": "156.0.8078.129",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-22T13:15:13Z",
+      "last_seen": "2026-12-22T13:15:13Z"
     },
     {
       "app_name": "Claude",
@@ -1085,7 +1105,7 @@
       "platform": "linux",
       "source": "inspect-list",
       "first_seen": "2026-09-09T10:26:00Z",
-      "last_seen": "2026-12-16T01:48:48Z"
+      "last_seen": "2026-12-22T13:15:13Z"
     },
     {
       "app_name": "GitHub Desktop",
@@ -1205,7 +1225,7 @@
       "platform": "linux",
       "source": "inspect-list",
       "first_seen": "2026-12-17T12:06:41Z",
-      "last_seen": "2026-12-21T13:50:42Z"
+      "last_seen": "2026-12-22T13:15:13Z"
     },
     {
       "app_name": "Insomnia",

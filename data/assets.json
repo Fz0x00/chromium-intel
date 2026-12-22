@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-21T13:50:46Z",
+  "scan_time": "2026-12-22T13:15:19Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
@@ -52,15 +52,15 @@
     },
     {
       "app_name": "Beekeeper Studio",
-      "app_version": "6.3.5",
-      "app_path": "/tmp/hunter-98185509/extracted/Beekeeper Studio.app",
+      "app_version": "6.3.6",
+      "app_path": "/tmp/hunter-4073240532/extracted/Beekeeper Studio.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "152.0.7977.167",
       "electron_version": "44.9.1",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-98185509/extracted/Beekeeper Studio.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-4073240532/extracted/Beekeeper Studio.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Bitwarden",
@@ -109,15 +109,15 @@
     },
     {
       "app_name": "Claude",
-      "app_version": "19.39161.4",
-      "app_path": "/tmp/hunter-3236555264/extracted/Claude.app",
+      "app_version": "19.39161.7",
+      "app_path": "/tmp/hunter-4277347717/extracted/Claude.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "156.0.8078.129",
       "electron_version": "45.7.0",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-3236555264/extracted/Claude.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-4277347717/extracted/Claude.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "CodeBuddy CN",
@@ -187,7 +187,7 @@
     {
       "app_name": "Feishu",
       "app_version": "147.0.7727.149",
-      "app_path": "/tmp/hunter-3547694043/extracted/飞书 Feishu/Lark.app",
+      "app_path": "/tmp/hunter-2646901331/extracted/飞书 Feishu/Lark.app",
       "framework": "electron_fork",
       "framework_name": "Lark Framework",
       "detection": "combined",
@@ -197,14 +197,14 @@
     {
       "app_name": "GitHub Desktop",
       "app_version": "4.0.1",
-      "app_path": "/tmp/hunter-2878204162/extracted/GitHub Desktop.app",
+      "app_path": "/tmp/hunter-595908708/extracted/GitHub Desktop.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
       "chromium_version": "152.0.7977.169",
       "electron_version": "44.11.2",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-2878204162/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-595908708/extracted/GitHub Desktop.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Insomnia",
