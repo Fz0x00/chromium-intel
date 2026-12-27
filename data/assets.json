@@ -1,19 +1,20 @@
 {
-  "scan_time": "2026-12-26T12:10:10Z",
+  "scan_time": "2026-12-27T12:22:57Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
   "apps": [
     {
       "app_name": "AFFiNE",
-      "app_version": "0.27.4",
-      "app_path": "/tmp/hunter-3982838339/extracted/AFFiNE.app",
+      "app_version": "0.27.5",
+      "app_path": "/tmp/hunter-2884047824/extracted/AFFiNE.app",
       "framework": "electron",
       "framework_name": "Electron Framework",
       "detection": "directory",
-      "chromium_version": "142.0.7444.265",
+      "chromium_version": "150.0.7871.250",
+      "electron_version": "43.8.3",
       "extraction_method": "binary_strings",
-      "binary_path": "/tmp/hunter-3982838339/extracted/AFFiNE.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
+      "binary_path": "/tmp/hunter-2884047824/extracted/AFFiNE.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework"
     },
     {
       "app_name": "Baidu Netdisk",

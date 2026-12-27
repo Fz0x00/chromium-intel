@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-26T12:10:10Z",
+  "generated_at": "2026-12-27T12:22:57Z",
   "observations": [
+    {
+      "app_name": "AFFiNE",
+      "app_version": "0.27.5",
+      "electron_version": "43.8.3",
+      "chromium_version": "150.0.7871.250",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-27T12:22:51Z",
+      "last_seen": "2026-12-27T12:22:51Z"
+    },
     {
       "app_name": "Baidu Netdisk",
       "app_version": "4.11.0",

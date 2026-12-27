@@ -1,10 +1,10 @@
 {
   "generator": "hunter osv-check 0.2.0",
-  "scan_time": "2026-12-26T12:10:05Z",
+  "scan_time": "2026-12-27T12:22:51Z",
   "source": "inspect-results.json",
-  "total_apps": 2,
-  "with_electron_version": 2,
-  "missing_electron_version": 1,
+  "total_apps": 1,
+  "with_electron_version": 1,
+  "missing_electron_version": 0,
   "checked": 1,
   "failed": 0,
   "with_cves": 0,
@@ -12,9 +12,9 @@
   "severity_counts": {},
   "apps": [
     {
-      "app_name": "Trilium Notes",
-      "app_version": "0.109.0",
-      "electron_version": "45.8.2",
+      "app_name": "AFFiNE",
+      "app_version": "0.27.5",
+      "electron_version": "43.8.3",
       "total_cves": 0,
       "cves": []
     }
