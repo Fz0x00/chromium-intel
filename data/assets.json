@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-30T13:25:48Z",
+  "scan_time": "2026-12-31T13:41:35Z",
   "source": "hunter-ci",
   "platform": "macos",
   "total_apps": 53,
@@ -167,8 +167,8 @@
     },
     {
       "app_name": "Doubao",
-      "app_version": "2.42.14",
-      "app_path": "/tmp/hunter-2616182617/extracted/豆包：你的 AI 智能助手/Doubao.app/Contents/Helpers/Doubao Browser.app",
+      "app_version": "2.43.6",
+      "app_path": "/tmp/hunter-189122609/extracted/豆包：你的 AI 智能助手/Doubao.app/Contents/Helpers/Doubao Browser.app",
       "framework": "electron_fork",
       "framework_name": "Doubao Browser Framework",
       "detection": "combined",
@@ -188,7 +188,7 @@
     {
       "app_name": "Feishu",
       "app_version": "147.0.7727.149",
-      "app_path": "/tmp/hunter-3335638748/extracted/飞书 Feishu/Lark.app",
+      "app_path": "/tmp/hunter-3946979959/extracted/飞书 Feishu/Lark.app",
       "framework": "electron_fork",
       "framework_name": "Lark Framework",
       "detection": "combined",

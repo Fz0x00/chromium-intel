@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:25:48Z",
+  "generated_at": "2026-12-31T13:41:35Z",
   "observations": [
     {
       "app_name": "AFFiNE",
@@ -1168,6 +1168,15 @@
       "last_seen": "2026-12-28T15:14:56Z"
     },
     {
+      "app_name": "Doubao",
+      "app_version": "2.43.6",
+      "chromium_version": "147.0.7727.149",
+      "platform": "linux",
+      "source": "inspect-list",
+      "first_seen": "2026-12-31T13:41:31Z",
+      "last_seen": "2026-12-31T13:41:31Z"
+    },
+    {
       "app_name": "Feishu",
       "app_version": "143.0.7499.203",
       "chromium_version": "143.0.7499.203",
@@ -1183,7 +1192,7 @@
       "platform": "linux",
       "source": "inspect-list",
       "first_seen": "2026-09-09T10:26:00Z",
-      "last_seen": "2026-12-29T14:16:41Z"
+      "last_seen": "2026-12-31T13:41:31Z"
     },
     {
       "app_name": "GitHub Desktop",
