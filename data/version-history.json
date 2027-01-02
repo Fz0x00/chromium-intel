@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:56:35.787625Z",
+  "generated_at": "2027-01-02T05:26:36.551354Z",
   "channels": [
     "extended",
     "stable",
@@ -7,7 +7,7 @@
     "dev",
     "canary"
   ],
-  "total_releases": 87977,
+  "total_releases": 87995,
   "version_history": {
     "extended": {
       "releases": [
@@ -448690,7 +448690,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "81",
+          "fractionGroup": "80",
           "pinnable": true,
           "rolloutData": []
         },
@@ -448702,7 +448702,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "80",
+          "fractionGroup": "81",
           "pinnable": true,
           "rolloutData": []
         },
@@ -452410,8 +452410,8 @@
           },
           "fraction": 1,
           "version": "97.0.4688.4",
-          "fractionGroup": "71",
-          "pinnable": true,
+          "fractionGroup": "70",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -452422,8 +452422,8 @@
           },
           "fraction": 1,
           "version": "97.0.4688.4",
-          "fractionGroup": "70",
-          "pinnable": false,
+          "fractionGroup": "71",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -455002,8 +455002,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "26",
-          "pinnable": false,
+          "fractionGroup": "20",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -455014,8 +455014,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "20",
-          "pinnable": true,
+          "fractionGroup": "26",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -455062,8 +455062,8 @@
           },
           "fraction": 1,
           "version": "76.0.3795.3",
-          "fractionGroup": "20",
-          "pinnable": true,
+          "fractionGroup": "22",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -455074,8 +455074,8 @@
           },
           "fraction": 1,
           "version": "76.0.3795.3",
-          "fractionGroup": "22",
-          "pinnable": false,
+          "fractionGroup": "20",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -457761,7 +457761,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "81",
+          "fractionGroup": "80",
           "pinnable": true,
           "rolloutData": []
         },
@@ -457773,7 +457773,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "80",
+          "fractionGroup": "81",
           "pinnable": true,
           "rolloutData": []
         },
@@ -461481,8 +461481,8 @@
           },
           "fraction": 1,
           "version": "97.0.4688.4",
-          "fractionGroup": "71",
-          "pinnable": true,
+          "fractionGroup": "70",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -461493,8 +461493,8 @@
           },
           "fraction": 1,
           "version": "97.0.4688.4",
-          "fractionGroup": "70",
-          "pinnable": false,
+          "fractionGroup": "71",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -464073,8 +464073,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "26",
-          "pinnable": false,
+          "fractionGroup": "20",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -464085,8 +464085,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "20",
-          "pinnable": true,
+          "fractionGroup": "26",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -464133,8 +464133,8 @@
           },
           "fraction": 1,
           "version": "76.0.3795.3",
-          "fractionGroup": "20",
-          "pinnable": true,
+          "fractionGroup": "22",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -464145,8 +464145,8 @@
           },
           "fraction": 1,
           "version": "76.0.3795.3",
-          "fractionGroup": "22",
-          "pinnable": false,
+          "fractionGroup": "20",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -466832,7 +466832,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "81",
+          "fractionGroup": "80",
           "pinnable": true,
           "rolloutData": []
         },
@@ -466844,7 +466844,7 @@
           },
           "fraction": 1,
           "version": "153.0.8003.0",
-          "fractionGroup": "80",
+          "fractionGroup": "81",
           "pinnable": true,
           "rolloutData": []
         },
@@ -470552,8 +470552,8 @@
           },
           "fraction": 1,
           "version": "97.0.4688.4",
-          "fractionGroup": "71",
-          "pinnable": true,
+          "fractionGroup": "70",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -470564,8 +470564,8 @@
           },
           "fraction": 1,
           "version": "97.0.4688.4",
-          "fractionGroup": "70",
-          "pinnable": false,
+          "fractionGroup": "71",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -473144,8 +473144,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "26",
-          "pinnable": false,
+          "fractionGroup": "20",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -473156,8 +473156,8 @@
           },
           "fraction": 1,
           "version": "76.0.3800.0",
-          "fractionGroup": "20",
-          "pinnable": true,
+          "fractionGroup": "26",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -473204,8 +473204,8 @@
           },
           "fraction": 1,
           "version": "76.0.3795.3",
-          "fractionGroup": "20",
-          "pinnable": true,
+          "fractionGroup": "22",
+          "pinnable": false,
           "rolloutData": []
         },
         {
@@ -473216,8 +473216,8 @@
           },
           "fraction": 1,
           "version": "76.0.3795.3",
-          "fractionGroup": "22",
-          "pinnable": false,
+          "fractionGroup": "20",
+          "pinnable": true,
           "rolloutData": []
         },
         {
@@ -475686,9 +475686,33 @@
     "canary": {
       "releases": [
         {
+          "name": "chrome/platforms/android/channels/canary/versions/162.0.8253.0/releases/1798822564",
+          "serving": {
+            "startTime": "2027-01-01T16:56:04.155748Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8253.0",
+          "fractionGroup": "1",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/android/channels/canary/versions/162.0.8252.0/releases/1798784651",
+          "serving": {
+            "startTime": "2027-01-01T06:24:11.253109Z",
+            "endTime": "2027-01-01T16:56:04.155748Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8252.0",
+          "fractionGroup": "1",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/android/channels/canary/versions/162.0.8251.0/releases/1798736639",
           "serving": {
-            "startTime": "2026-12-31T17:03:59.709381Z"
+            "startTime": "2026-12-31T17:03:59.709381Z",
+            "endTime": "2027-01-01T06:24:11.253109Z"
           },
           "fraction": 1,
           "version": "162.0.8251.0",
@@ -552087,9 +552111,33 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/ios/channels/canary/versions/162.0.8253.1/releases/1798825787",
+          "serving": {
+            "startTime": "2027-01-01T17:49:47.783285Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8253.1",
+          "fractionGroup": "1",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/ios/channels/canary/versions/162.0.8252.1/releases/1798786074",
+          "serving": {
+            "startTime": "2027-01-01T06:47:54.990604Z",
+            "endTime": "2027-01-01T17:49:47.783285Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8252.1",
+          "fractionGroup": "1",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/ios/channels/canary/versions/162.0.8251.1/releases/1798738830",
           "serving": {
-            "startTime": "2026-12-31T17:40:30.962412Z"
+            "startTime": "2026-12-31T17:40:30.962412Z",
+            "endTime": "2027-01-01T06:47:54.990604Z"
           },
           "fraction": 1,
           "version": "162.0.8251.1",
@@ -689663,9 +689711,33 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/linux/channels/canary/versions/162.0.8253.0/releases/1798841030",
+          "serving": {
+            "startTime": "2027-01-01T22:03:50.531327Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8253.0",
+          "fractionGroup": "0",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/linux/channels/canary/versions/162.0.8252.0/releases/1798793331",
+          "serving": {
+            "startTime": "2027-01-01T08:48:51.481775Z",
+            "endTime": "2027-01-01T22:03:50.531327Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8252.0",
+          "fractionGroup": "0",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/linux/channels/canary/versions/162.0.8251.0/releases/1798745856",
           "serving": {
-            "startTime": "2026-12-31T19:37:36.847768Z"
+            "startTime": "2026-12-31T19:37:36.847768Z",
+            "endTime": "2027-01-01T08:48:51.481775Z"
           },
           "fraction": 1,
           "version": "162.0.8251.0",
@@ -708274,9 +708346,33 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/mac/channels/canary/versions/162.0.8253.0/releases/1798834662",
+          "serving": {
+            "startTime": "2027-01-01T20:17:42.370350Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8253.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac/channels/canary/versions/162.0.8252.0/releases/1798794859",
+          "serving": {
+            "startTime": "2027-01-01T09:14:19.713397Z",
+            "endTime": "2027-01-01T20:17:42.370350Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8252.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/mac/channels/canary/versions/162.0.8251.0/releases/1798748259",
           "serving": {
-            "startTime": "2026-12-31T20:17:39.033766Z"
+            "startTime": "2026-12-31T20:17:39.033766Z",
+            "endTime": "2027-01-01T09:14:19.713397Z"
           },
           "fraction": 1,
           "version": "162.0.8251.0",
@@ -776793,9 +776889,33 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/mac_arm64/channels/canary/versions/162.0.8253.0/releases/1798834662",
+          "serving": {
+            "startTime": "2027-01-01T20:17:42.370350Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8253.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/mac_arm64/channels/canary/versions/162.0.8252.0/releases/1798794859",
+          "serving": {
+            "startTime": "2027-01-01T09:14:19.713397Z",
+            "endTime": "2027-01-01T20:17:42.370350Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8252.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/mac_arm64/channels/canary/versions/162.0.8251.0/releases/1798748259",
           "serving": {
-            "startTime": "2026-12-31T20:17:39.033766Z"
+            "startTime": "2026-12-31T20:17:39.033766Z",
+            "endTime": "2027-01-01T09:14:19.713397Z"
           },
           "fraction": 1,
           "version": "162.0.8251.0",
@@ -845312,9 +845432,33 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/webview/channels/canary/versions/162.0.8253.0/releases/1798822564",
+          "serving": {
+            "startTime": "2027-01-01T16:56:04.155748Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8253.0",
+          "fractionGroup": "1",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/webview/channels/canary/versions/162.0.8252.0/releases/1798784651",
+          "serving": {
+            "startTime": "2027-01-01T06:24:11.253109Z",
+            "endTime": "2027-01-01T16:56:04.155748Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8252.0",
+          "fractionGroup": "1",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/webview/channels/canary/versions/162.0.8251.0/releases/1798736639",
           "serving": {
-            "startTime": "2026-12-31T17:03:59.709381Z"
+            "startTime": "2026-12-31T17:03:59.709381Z",
+            "endTime": "2027-01-01T06:24:11.253109Z"
           },
           "fraction": 1,
           "version": "162.0.8251.0",
@@ -897931,9 +898075,33 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/win/channels/canary/versions/162.0.8253.0/releases/1798833338",
+          "serving": {
+            "startTime": "2027-01-01T19:55:38.346695Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8253.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/win/channels/canary/versions/162.0.8252.0/releases/1798794351",
+          "serving": {
+            "startTime": "2027-01-01T09:05:51.697944Z",
+            "endTime": "2027-01-01T19:55:38.346695Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8252.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/win/channels/canary/versions/162.0.8251.0/releases/1798746690",
           "serving": {
-            "startTime": "2026-12-31T19:51:30.582583Z"
+            "startTime": "2026-12-31T19:51:30.582583Z",
+            "endTime": "2027-01-01T09:05:51.697944Z"
           },
           "fraction": 1,
           "version": "162.0.8251.0",
@@ -969054,9 +969222,33 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/win64/channels/canary/versions/162.0.8253.0/releases/1798833338",
+          "serving": {
+            "startTime": "2027-01-01T19:55:38.346695Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8253.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/win64/channels/canary/versions/162.0.8252.0/releases/1798794351",
+          "serving": {
+            "startTime": "2027-01-01T09:05:51.697944Z",
+            "endTime": "2027-01-01T19:55:38.346695Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8252.0",
+          "fractionGroup": "2",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/win64/channels/canary/versions/162.0.8251.0/releases/1798746690",
           "serving": {
-            "startTime": "2026-12-31T19:51:30.582583Z"
+            "startTime": "2026-12-31T19:51:30.582583Z",
+            "endTime": "2027-01-01T09:05:51.697944Z"
           },
           "fraction": 1,
           "version": "162.0.8251.0",
@@ -1040717,9 +1040909,33 @@
           "rolloutData": []
         },
         {
+          "name": "chrome/platforms/win_arm64/channels/canary/versions/162.0.8253.0/releases/1798833338",
+          "serving": {
+            "startTime": "2027-01-01T19:55:38.346695Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8253.0",
+          "fractionGroup": "0",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
+          "name": "chrome/platforms/win_arm64/channels/canary/versions/162.0.8252.0/releases/1798796587",
+          "serving": {
+            "startTime": "2027-01-01T09:43:07.788447Z",
+            "endTime": "2027-01-01T19:55:38.346695Z"
+          },
+          "fraction": 1,
+          "version": "162.0.8252.0",
+          "fractionGroup": "0",
+          "pinnable": true,
+          "rolloutData": []
+        },
+        {
           "name": "chrome/platforms/win_arm64/channels/canary/versions/162.0.8251.0/releases/1798750139",
           "serving": {
-            "startTime": "2026-12-31T20:48:59.093194Z"
+            "startTime": "2026-12-31T20:48:59.093194Z",
+            "endTime": "2027-01-01T09:43:07.788447Z"
           },
           "fraction": 1,
           "version": "162.0.8251.0",
